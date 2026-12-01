@@ -47,5 +47,4 @@ Thumbs.db
 /public/
 
 # Don't Ignore translate
-!/public/translate/
-!/public/translate/**
+!/public/translate/de.json
