@@ -1,0 +1,410 @@
+{
+  "header": {
+    "language": "Choose language",
+    "theme": {
+      "dark": "Dark theme",
+      "light": "Light theme",
+      "enableDark": "Switch to dark theme",
+      "enableLight": "Switch to light theme"
+    }
+  },
+  "nav": {
+    "home": "RentServe — Home",
+    "mainNavigation": "Main navigation",
+    "materials": "Equipment",
+    "services": "Services",
+    "cart": "Cart",
+    "login": "Log in",
+    "account": {
+      "title": "My account",
+      "open": "Open {{name}}'s menu",
+      "welcome": "Welcome, {{name}}",
+      "close": "Close menu",
+      "menu": "User menu",
+      "profile": "My profile",
+      "myTools": "My equipment",
+      "myServices": "My services",
+      "balance": "My balance",
+      "logout": "Log out"
+    }
+  },
+  "footer": {
+    "home": "Home",
+    "brandDescription": "A platform designed to simplify your daily life through an intuitive, efficient and secure experience.",
+    "navigation": "Navigation",
+    "about": "About us",
+    "contact": "Contact us",
+    "helpCenter": "Help center",
+    "legalInformation": "Legal information",
+    "legalNotice": "Legal notice",
+    "privacyPolicy": "Privacy policy",
+    "cookieManagement": "Cookie management",
+    "terms": "Terms and conditions",
+    "contactDetails": "Contact details",
+    "company": "Company",
+    "email": "Email",
+    "phone": "Phone",
+    "companyNumber": "Company number",
+    "vatNumber": "VAT number",
+    "socialNetworks": "Social networks",
+    "followUs": "Follow us",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "copyright": "All rights reserved.",
+    "accessibility": "Accessibility",
+    "backToTop": "Back to top",
+    "backToTopAriaLabel": "Back to the top of the page",
+    "secondaryNavigation": "Secondary navigation",
+    "legalNavigation": "Legal information",
+    "complementaryNavigation": "Additional links",
+    "homeAriaLabel": "Home"
+  },
+  "login": {
+    "brandSubtitle": "Welcome back!",
+    "title": "Login",
+    "description": "Sign in to your RentServe account to continue.",
+    "username": "Username",
+    "usernamePlaceholder": "Your username",
+    "usernameRequired": "Please enter your username.",
+    "usernameMinLength": "Your username must contain at least 3 characters.",
+    "usernameMaxLength": "Your username cannot exceed 100 characters.",
+    "password": "Password",
+    "passwordPlaceholder": "Your password",
+    "passwordRequired": "Please enter your password.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submit": "Sign in",
+    "notification": {
+      "errorTitle": "Login failed",
+      "errorMessage": "The username or password is incorrect.",
+      "successTitle": "Login successful",
+      "successMessage": "You are now logged in.",
+      "close": "Close"
+    }
+  },
+  "register": {
+    "title": "Create an account",
+    "description": "Join RentServe to rent equipment and discover services near you.",
+
+    "fields": {
+      "name": {
+        "label": "Last name",
+        "placeholder": "Your last name",
+        "required": "Please enter your last name."
+      },
+      "firstName": {
+        "label": "First name",
+        "placeholder": "Your first name",
+        "required": "Please enter your first name."
+      },
+      "email": {
+        "label": "Email address",
+        "placeholder": "example@domain.com",
+        "required": "Please enter your email address.",
+        "invalid": "Please enter a valid email address."
+      },
+      "pseudo": {
+        "label": "Username",
+        "placeholder": "Choose a username",
+        "required": "Please choose a username.",
+        "minlength": "The username must contain at least 3 characters.",
+        "maxlength": "The username cannot exceed 100 characters."
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Choose a password",
+        "required": "Please enter a password.",
+        "show": "Show password",
+        "hide": "Hide password"
+      },
+      "birthdate": {
+        "label": "Date of birth",
+        "required": "Please select your date of birth."
+      },
+      "street": {
+        "label": "Street and number",
+        "placeholder": "E.g.: Station Street, 12",
+        "required": "Please enter your street and house number."
+      },
+      "city": {
+        "label": "City",
+        "placeholder": "Your city",
+        "required": "Please enter your city."
+      },
+      "zipCode": {
+        "label": "Postal code",
+        "placeholder": "E.g.: 5000",
+        "required": "Please enter your postal code."
+      }
+    },
+
+    "requiredNote": "All fields are required.",
+    "submit": "Create my account",
+
+    "notification": {
+      "success": "Registration successful",
+      "error": "Registration failed",
+      "successMessage": "Please check your email inbox to activate your account.",
+      "errorMessage": "An error occurred during registration. Please try again.",
+      "close": "Close"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Sharing for everyone",
+      "title": "The right equipment,",
+      "highlight": "at the right time.",
+      "description": "Need a tool for a project or equipment you rarely use? RentServe allows you to rent equipment from other individuals or offer your own for rent to generate additional income.",
+      "descriptionSecondary": "Save money, share and make the most of your equipment while encouraging mutual support within your community.",
+      "benefits": {
+        "savings": "Save money",
+        "trust": "Share with confidence",
+        "income": "Generate additional income"
+      },
+      "community": {
+        "title": "A community built on mutual support",
+        "description": "Give your equipment a second life and contribute to more responsible consumption."
+      }
+    },
+    "registration": {
+      "eyebrow": "Welcome to RentServe",
+      "title": "Join the community",
+      "description": "Create your account to start renting or offering your equipment."
+    },
+    "benefits": {
+      "eyebrow": "How does it work?",
+      "title": "Sharing that benefits",
+      "highlight": "everyone.",
+      "description": "Whether you want to rent equipment or make your own equipment profitable, RentServe makes it easier for individuals to exchange goods.",
+      "items": {
+        "equipment": {
+          "alt": "Illustration of tools and equipment",
+          "title": "Find the equipment you need",
+          "description": "Rent the tools and equipment you need for your projects without having to buy everything."
+        },
+        "sharing": {
+          "alt": "Illustration of mutual support and sharing",
+          "title": "Share with your community",
+          "description": "Make your equipment available to other individuals and contribute to a local sharing community."
+        },
+        "income": {
+          "alt": "Illustration of rental income",
+          "title": "Make the most of your equipment",
+          "description": "Rent out equipment you rarely use and generate additional income while extending its useful life."
+        }
+      }
+    },
+    "sharing": {
+      "eyebrow": "A different way to consume",
+      "title": "Buy less,",
+      "highlight": "share more.",
+      "description": "One piece of equipment can serve several people. Together, let's make sharing a simple and useful habit."
+    }
+  },
+  "dashboard": {
+    "title": "Welcome to RentServe",
+    "description": "Discover equipment for rent and services available near you.",
+    "categories": {
+      "ariaLabel": "Available categories"
+    }
+  },
+  "categoryMaterial": {
+    "search": {
+      "label": "Search a category",
+      "placeholder": "E.g.: drill, gardening..."
+    },
+    "table": {
+      "number": "No.",
+      "category": "Category",
+      "edit": "Edit",
+      "delete": "Delete",
+      "empty": "No categories found.",
+      "ariaLabel": "List of equipment categories"
+    },
+    "actions": {
+      "view": "View equipment in the {{name}} category",
+      "edit": "Edit the {{name}} category",
+      "delete": "Delete the {{name}} category"
+    },
+    "dialog": {
+      "title": "Delete confirmation",
+      "message": "Are you sure you want to delete this category?"
+    },
+    "errors": {
+      "emptyList": "The list is empty",
+      "load": "Error while loading categories"
+    }
+  },
+  "categoryFavor": {
+    "search": {
+      "label": "Search a category",
+      "placeholder": "E.g.: gardening, cleaning..."
+    },
+    "table": {
+      "number": "No.",
+      "category": "Category",
+      "edit": "Edit",
+      "delete": "Delete",
+      "empty": "No categories found.",
+      "ariaLabel": "List of service categories"
+    },
+    "actions": {
+      "view": "View services in the {{name}} category",
+      "edit": "Edit the {{name}} category",
+      "delete": "Delete the {{name}} category"
+    },
+    "dialog": {
+      "title": "Delete confirmation",
+      "message": "Are you sure you want to delete this category?"
+    },
+    "errors": {
+      "load": "Error while loading service categories"
+    }
+  },
+  "materialList": {
+    "breadcrumb": {
+      "home": "Home",
+      "materials": "Materials"
+    },
+    "header": {
+      "title": "Materials list",
+      "description": "View and manage the available material categories."
+    },
+    "search": {
+      "label": "Search for a material",
+      "placeholder": "E.g.: Computer, monitor...",
+      "ariaLabel": "Search for a material"
+    },
+    "sort": {
+      "label": "Sort by name",
+      "ascending": "Sort by name in ascending order",
+      "descending": "Sort by name in descending order"
+    },
+    "create": "Create a material",
+    "error": {
+      "load": "An error occurred while loading the materials."
+    },
+    "empty": {
+      "title": "No materials found",
+      "search": "No materials match your search. Try another term or create a material.",
+      "noData": "No materials are currently available."
+    },
+    "results": {
+      "singular": "material",
+      "plural": "materials"
+    },
+    "actions": {
+      "title": "Material actions",
+      "ariaLabel": "Open material actions",
+      "details": "View details",
+      "edit": "Edit",
+      "delete": "Delete",
+      "view": "View",
+      "viewAriaLabel": "View materials: {{name}}"
+    },
+    "pagination": {
+      "ariaLabel": "Materials pagination"
+    }
+  },
+  "materialById": {
+    "catalogue": "CATALOG",
+    "title": "Material details",
+    "category": "CATEGORY",
+    "material": "MATERIAL",
+    "availability": "AVAILABILITY",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "loading": "Loading material information..."
+  },
+  "materialEdit": {
+    "page": {
+      "eyebrow": "INVENTORY MANAGEMENT",
+      "title": "Edit material",
+      "description": "Edit your material information and manage its availability."
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "materials": "Materials list",
+      "edit": "Edit material"
+    },
+    "card": {
+      "title": "Material information",
+      "description": "Fill in the information below."
+    },
+    "category": {
+      "label": "Category",
+      "placeholder": "Select a category",
+      "hint": "Select the category to which this material belongs.",
+      "empty": "No category found."
+    },
+    "name": {
+      "label": "Material name",
+      "placeholder": "E.g.: Laptop",
+      "hint": "Enter a clear name to identify the material."
+    },
+    "availability": {
+      "title": "Material available",
+      "description": "Allow users to view this material."
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "save": "Save changes"
+    },
+    "notification": {
+      "success": "Success",
+      "error": "Error",
+      "close": "Close"
+    },
+    "messages": {
+      "required": "Please correctly fill in all required fields.",
+      "success": "Changes have been saved successfully.",
+      "updateError": "An error occurred while updating the material.",
+      "categoryError": "An error occurred while loading categories."
+    }
+  },
+  "materialDelete": {
+    "title": "Delete material",
+    "description": "Manage your inventory with ease.",
+    "confirmationTitle": "Confirm deletion",
+    "confirmationDescription": "Are you sure you want to permanently delete this material from your inventory?",
+    "informationLabel": "MATERIAL TO DELETE",
+    "loading": "Loading...",
+    "warning": "This action is irreversible. Deleted material cannot be recovered.",
+    "actions": {
+      "back": "Back",
+      "delete": "Delete",
+      "close": "Close"
+    },
+    "breadcrumbs": {
+      "home": "Home page",
+      "materials": "Materials list",
+      "delete": "Delete material"
+    },
+    "notifications": {
+      "successTitle": "Operation successful",
+      "errorTitle": "Error",
+      "invalidId": "Invalid material ID.",
+      "getError": "Unable to retrieve material information.",
+      "deleteSuccess": "The material was successfully deleted.",
+      "deleteError": "An error occurred while deleting the material."
+    }
+  },
+  "userMaterialList": {
+    "title": "Available equipment",
+    "description": "Discover the equipment available for rent.",
+    "materialCount": "item(s)",
+    "imageAlt": "Photo of equipment {{id}}",
+    "rentalPrice": "Rental price",
+    "perHour": "€ / hour",
+    "detail": "Detail",
+    "rent": "Rent",
+    "emptyTitle": "No equipment available",
+    "emptyDescription": "No equipment is currently available in this category.",
+    "loadingError": "Unable to load the equipment. Please try again.",
+    "breadcrumbs": {
+      "home": "Home",
+      "materials": "Equipment",
+      "availableMaterials": "Available equipment"
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "header": {
+    "language": "Sprache auswählen",
+    "theme": {
+      "dark": "Dunkles Design",
+      "light": "Helles Design",
+      "enableDark": "Dunkles Design aktivieren",
+      "enableLight": "Helles Design aktivieren"
+    }
+  },
+  "nav": {
+    "home": "RentServe — Startseite",
+    "mainNavigation": "Hauptnavigation",
+    "materials": "Ausrüstung",
+    "services": "Dienstleistungen",
+    "cart": "Warenkorb",
+    "login": "Anmelden",
+    "account": {
+      "title": "Mein Konto",
+      "open": "Menü von {{name}} öffnen",
+      "welcome": "Willkommen, {{name}}",
+      "close": "Menü schließen",
+      "menu": "Benutzermenü",
+      "profile": "Mein Profil",
+      "myTools": "Meine Ausrüstung",
+      "myServices": "Meine Dienstleistungen",
+      "balance": "Mein Guthaben",
+      "logout": "Abmelden"
+    }
+  },
+  "footer": {
+    "home": "Startseite",
+    "brandDescription": "Eine Plattform, die Ihren Alltag durch eine intuitive, leistungsstarke und sichere Benutzererfahrung vereinfacht.",
+    "navigation": "Navigation",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "helpCenter": "Hilfezentrum",
+    "legalInformation": "Rechtliche Informationen",
+    "legalNotice": "Impressum",
+    "privacyPolicy": "Datenschutzerklärung",
+    "cookieManagement": "Cookie-Verwaltung",
+    "terms": "Allgemeine Geschäftsbedingungen",
+    "contactDetails": "Kontaktdaten",
+    "company": "Unternehmen",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "companyNumber": "Unternehmensnummer",
+    "vatNumber": "Umsatzsteuer-ID",
+    "socialNetworks": "Soziale Netzwerke",
+    "followUs": "Folgen Sie uns",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "copyright": "Alle Rechte vorbehalten.",
+    "accessibility": "Barrierefreiheit",
+    "backToTop": "Nach oben",
+    "backToTopAriaLabel": "Zurück zum Seitenanfang",
+    "secondaryNavigation": "Sekundäre Navigation",
+    "legalNavigation": "Rechtliche Informationen",
+    "complementaryNavigation": "Weitere Links",
+    "homeAriaLabel": "Startseite"
+  },
+  "login": {
+    "brandSubtitle": "Schön, Sie wiederzusehen!",
+    "title": "Anmelden",
+    "description": "Melden Sie sich bei Ihrem RentServe-Konto an, um fortzufahren.",
+    "username": "Benutzername",
+    "usernamePlaceholder": "Ihr Benutzername",
+    "usernameRequired": "Bitte geben Sie Ihren Benutzernamen ein.",
+    "usernameMinLength": "Ihr Benutzername muss mindestens 3 Zeichen enthalten.",
+    "usernameMaxLength": "Ihr Benutzername darf maximal 100 Zeichen enthalten.",
+    "password": "Passwort",
+    "passwordPlaceholder": "Ihr Passwort",
+    "passwordRequired": "Bitte geben Sie Ihr Passwort ein.",
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort verbergen",
+    "submit": "Anmelden",
+    "notification": {
+      "errorTitle": "Anmeldung fehlgeschlagen",
+      "errorMessage": "Der Benutzername oder das Passwort ist falsch.",
+      "successTitle": "Anmeldung erfolgreich",
+      "successMessage": "Sie sind jetzt angemeldet.",
+      "close": "Schließen"
+    }
+  },
+  "register": {
+    "title": "Konto erstellen",
+    "description": "Werde Teil von RentServe, um Ausrüstung zu mieten und Dienstleistungen in deiner Nähe zu entdecken.",
+
+    "fields": {
+      "name": {
+        "label": "Nachname",
+        "placeholder": "Dein Nachname",
+        "required": "Bitte gib deinen Nachnamen ein."
+      },
+      "firstName": {
+        "label": "Vorname",
+        "placeholder": "Dein Vorname",
+        "required": "Bitte gib deinen Vornamen ein."
+      },
+      "email": {
+        "label": "E-Mail-Adresse",
+        "placeholder": "beispiel@domain.de",
+        "required": "Bitte gib deine E-Mail-Adresse ein.",
+        "invalid": "Bitte gib eine gültige E-Mail-Adresse ein."
+      },
+      "pseudo": {
+        "label": "Benutzername",
+        "placeholder": "Wähle einen Benutzernamen",
+        "required": "Bitte wähle einen Benutzernamen.",
+        "minlength": "Der Benutzername muss mindestens 3 Zeichen enthalten.",
+        "maxlength": "Der Benutzername darf maximal 100 Zeichen enthalten."
+      },
+      "password": {
+        "label": "Passwort",
+        "placeholder": "Wähle ein Passwort",
+        "required": "Bitte gib ein Passwort ein.",
+        "show": "Passwort anzeigen",
+        "hide": "Passwort verbergen"
+      },
+      "birthdate": {
+        "label": "Geburtsdatum",
+        "required": "Bitte wähle dein Geburtsdatum aus."
+      },
+      "street": {
+        "label": "Straße und Hausnummer",
+        "placeholder": "Z. B.: Bahnhofstraße, 12",
+        "required": "Bitte gib deine Straße und Hausnummer ein."
+      },
+      "city": {
+        "label": "Stadt",
+        "placeholder": "Deine Stadt",
+        "required": "Bitte gib deine Stadt ein."
+      },
+      "zipCode": {
+        "label": "Postleitzahl",
+        "placeholder": "Z. B.: 5000",
+        "required": "Bitte gib deine Postleitzahl ein."
+      }
+    },
+
+    "requiredNote": "Alle Felder sind Pflichtfelder.",
+    "submit": "Mein Konto erstellen",
+
+    "notification": {
+      "success": "Registrierung erfolgreich",
+      "error": "Registrierung fehlgeschlagen",
+      "successMessage": "Bitte überprüfe deinen E-Mail-Posteingang, um dein Konto zu aktivieren.",
+      "errorMessage": "Bei der Registrierung ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+      "close": "Schließen"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Teilen für alle",
+      "title": "Die richtige Ausrüstung,",
+      "highlight": "zum richtigen Zeitpunkt.",
+      "description": "Benötigen Sie ein Werkzeug für ein Projekt oder eine Ausrüstung, die Sie nur selten verwenden? Mit RentServe können Sie Ausrüstung von anderen Privatpersonen mieten oder Ihre eigene zur Vermietung anbieten, um zusätzliche Einnahmen zu erzielen.",
+      "descriptionSecondary": "Sparen Sie Geld, teilen Sie Ihre Ausrüstung und nutzen Sie sie optimal, während Sie den Zusammenhalt in Ihrer Gemeinschaft fördern.",
+      "benefits": {
+        "savings": "Geld sparen",
+        "trust": "Vertrauensvoll teilen",
+        "income": "Zusätzliche Einnahmen erzielen"
+      },
+      "community": {
+        "title": "Eine Gemeinschaft, die auf gegenseitiger Hilfe basiert",
+        "description": "Geben Sie Ihrer Ausrüstung ein zweites Leben und tragen Sie zu einem verantwortungsvolleren Konsum bei."
+      }
+    },
+    "registration": {
+      "eyebrow": "Willkommen bei RentServe",
+      "title": "Werden Sie Teil der Gemeinschaft",
+      "description": "Erstellen Sie Ihr Konto, um Ausrüstung zu mieten oder selbst anzubieten."
+    },
+    "benefits": {
+      "eyebrow": "Wie funktioniert es?",
+      "title": "Teilen, von dem",
+      "highlight": "alle profitieren.",
+      "description": "Ganz gleich, ob Sie Ausrüstung mieten oder Ihre eigene Ausrüstung rentabel nutzen möchten: RentServe erleichtert den Austausch zwischen Privatpersonen.",
+      "items": {
+        "equipment": {
+          "alt": "Illustration von Werkzeugen und Ausrüstung",
+          "title": "Finden Sie die benötigte Ausrüstung",
+          "description": "Mieten Sie die Werkzeuge und Ausrüstung, die Sie für Ihre Projekte benötigen, ohne alles selbst kaufen zu müssen."
+        },
+        "sharing": {
+          "alt": "Illustration von gegenseitiger Hilfe und Teilen",
+          "title": "Teilen Sie mit Ihrer Gemeinschaft",
+          "description": "Stellen Sie Ihre Ausrüstung anderen Privatpersonen zur Verfügung und fördern Sie die gegenseitige Hilfe vor Ort."
+        },
+        "income": {
+          "alt": "Illustration von Mieteinnahmen",
+          "title": "Nutzen Sie Ihre Ausrüstung optimal",
+          "description": "Vermieten Sie Ausrüstung, die Sie selten verwenden, und erzielen Sie zusätzliche Einnahmen, während Sie ihre Nutzungsdauer verlängern."
+        }
+      }
+    },
+    "sharing": {
+      "eyebrow": "Eine andere Art zu konsumieren",
+      "title": "Weniger kaufen,",
+      "highlight": "mehr teilen.",
+      "description": "Eine Ausrüstung kann von mehreren Personen genutzt werden. Lassen Sie uns gemeinsam das Teilen zu einer einfachen und sinnvollen Gewohnheit machen."
+    }
+  },
+  "dashboard": {
+    "title": "Willkommen bei RentServe",
+    "description": "Entdecken Sie Mietgeräte und verfügbare Dienstleistungen in Ihrer Nähe.",
+    "categories": {
+      "ariaLabel": "Verfügbare Kategorien"
+    }
+  },
+  "categoryMaterial": {
+    "search": {
+      "label": "Kategorie suchen",
+      "placeholder": "Z. B.: Bohrmaschine, Gartenarbeit..."
+    },
+    "table": {
+      "number": "Nr.",
+      "category": "Kategorie",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "empty": "Keine Kategorien gefunden.",
+      "ariaLabel": "Liste der Materialkategorien"
+    },
+    "actions": {
+      "view": "Material der Kategorie {{name}} anzeigen",
+      "edit": "Kategorie {{name}} bearbeiten",
+      "delete": "Kategorie {{name}} löschen"
+    },
+    "dialog": {
+      "title": "Löschbestätigung",
+      "message": "Möchten Sie diese Kategorie wirklich löschen?"
+    },
+    "errors": {
+      "emptyList": "Die Liste ist leer",
+      "load": "Fehler beim Laden der Kategorien"
+    }
+  },
+  "categoryFavor": {
+    "search": {
+      "label": "Kategorie suchen",
+      "placeholder": "Z. B.: Gartenarbeit, Reinigung..."
+    },
+    "table": {
+      "number": "Nr.",
+      "category": "Kategorie",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "empty": "Keine Kategorien gefunden.",
+      "ariaLabel": "Liste der Dienstleistungskategorien"
+    },
+    "actions": {
+      "view": "Dienstleistungen der Kategorie {{name}} anzeigen",
+      "edit": "Kategorie {{name}} bearbeiten",
+      "delete": "Kategorie {{name}} löschen"
+    },
+    "dialog": {
+      "title": "Löschbestätigung",
+      "message": "Möchten Sie diese Kategorie wirklich löschen?"
+    },
+    "errors": {
+      "load": "Fehler beim Laden der Dienstleistungskategorien"
+    }
+  },
+  "materialList": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "materials": "Materialien"
+    },
+    "header": {
+      "title": "Materialliste",
+      "description": "Zeigen und verwalten Sie die verfügbaren Materialkategorien."
+    },
+    "search": {
+      "label": "Material suchen",
+      "placeholder": "Z. B.: Computer, Monitor...",
+      "ariaLabel": "Material suchen"
+    },
+    "sort": {
+      "label": "Nach Namen sortieren",
+      "ascending": "Nach Namen aufsteigend sortieren",
+      "descending": "Nach Namen absteigend sortieren"
+    },
+    "create": "Material erstellen",
+    "error": {
+      "load": "Beim Laden der Materialien ist ein Fehler aufgetreten."
+    },
+    "empty": {
+      "title": "Keine Materialien gefunden",
+      "search": "Es wurden keine Materialien gefunden, die Ihrer Suche entsprechen. Versuchen Sie einen anderen Begriff oder erstellen Sie ein Material.",
+      "noData": "Derzeit sind keine Materialien verfügbar."
+    },
+    "results": {
+      "singular": "Material",
+      "plural": "Materialien"
+    },
+    "actions": {
+      "title": "Materialaktionen",
+      "ariaLabel": "Materialaktionen öffnen",
+      "details": "Details anzeigen",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "view": "Anzeigen",
+      "viewAriaLabel": "Materialien anzeigen: {{name}}"
+    },
+    "pagination": {
+      "ariaLabel": "Seitennavigation der Materialien"
+    }
+  },
+  "materialById": {
+    "catalogue": "KATALOG",
+    "title": "Materialdetails",
+    "category": "KATEGORIE",
+    "material": "MATERIAL",
+    "availability": "VERFÜGBARKEIT",
+    "available": "Verfügbar",
+    "unavailable": "Nicht verfügbar",
+    "loading": "Materialinformationen werden geladen..."
+  },
+  "materialEdit": {
+    "page": {
+      "eyebrow": "LAGERBESTANDSVERWALTUNG",
+      "title": "Material bearbeiten",
+      "description": "Bearbeiten Sie die Materialinformationen und verwalten Sie die Verfügbarkeit."
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "materials": "Materialliste",
+      "edit": "Material bearbeiten"
+    },
+    "card": {
+      "title": "Materialinformationen",
+      "description": "Geben Sie die folgenden Informationen ein."
+    },
+    "category": {
+      "label": "Kategorie",
+      "placeholder": "Wählen Sie eine Kategorie aus",
+      "hint": "Wählen Sie die Kategorie aus, zu der dieses Material gehört.",
+      "empty": "Keine Kategorie gefunden."
+    },
+    "name": {
+      "label": "Materialname",
+      "placeholder": "Z. B.: Laptop",
+      "hint": "Geben Sie einen eindeutigen Namen zur Identifizierung des Materials ein."
+    },
+    "availability": {
+      "title": "Material verfügbar",
+      "description": "Erlauben Sie Benutzern, dieses Material anzusehen."
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "save": "Änderungen speichern"
+    },
+    "notification": {
+      "success": "Erfolg",
+      "error": "Fehler",
+      "close": "Schließen"
+    },
+    "messages": {
+      "required": "Bitte füllen Sie alle Pflichtfelder korrekt aus.",
+      "success": "Die Änderungen wurden erfolgreich gespeichert.",
+      "updateError": "Beim Bearbeiten des Materials ist ein Fehler aufgetreten.",
+      "categoryError": "Beim Laden der Kategorien ist ein Fehler aufgetreten."
+    }
+  },
+  "materialDelete": {
+    "title": "Material löschen",
+    "description": "Verwalten Sie Ihr Inventar ganz einfach.",
+    "confirmationTitle": "Löschen bestätigen",
+    "confirmationDescription": "Sind Sie sicher, dass Sie dieses Material endgültig aus Ihrem Inventar löschen möchten?",
+    "informationLabel": "BETROFFENES MATERIAL",
+    "loading": "Wird geladen...",
+    "warning": "Diese Aktion ist unwiderruflich. Gelöschtes Material kann nicht wiederhergestellt werden.",
+    "actions": {
+      "back": "Zurück",
+      "delete": "Löschen",
+      "close": "Schließen"
+    },
+    "breadcrumbs": {
+      "home": "Startseite",
+      "materials": "Materialliste",
+      "delete": "Material löschen"
+    },
+    "notifications": {
+      "successTitle": "Vorgang erfolgreich",
+      "errorTitle": "Fehler",
+      "invalidId": "Ungültige Material-ID.",
+      "getError": "Die Materialinformationen konnten nicht abgerufen werden.",
+      "deleteSuccess": "Das Material wurde erfolgreich gelöscht.",
+      "deleteError": "Beim Löschen des Materials ist ein Fehler aufgetreten."
+    }
+  },
+  "userMaterialList": {
+    "title": "Verfügbare Ausrüstung",
+    "description": "Entdecken Sie die zur Vermietung angebotene Ausrüstung.",
+    "materialCount": "Artikel",
+    "imageAlt": "Foto des Materials {{id}}",
+    "rentalPrice": "Mietpreis",
+    "perHour": "€ / Stunde",
+    "detail": "Details",
+    "rent": "Mieten",
+    "emptyTitle": "Keine Ausrüstung verfügbar",
+    "emptyDescription": "In dieser Kategorie ist derzeit keine Ausrüstung verfügbar.",
+    "loadingError": "Die Ausrüstung konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
+    "breadcrumbs": {
+      "home": "Startseite",
+      "materials": "Material",
+      "availableMaterials": "Verfügbare Ausrüstung"
+    }
+  }
+}

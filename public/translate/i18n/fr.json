@@ -1,0 +1,410 @@
+{
+  "header": {
+    "language": "Choisir la langue",
+    "theme": {
+      "dark": "Thème sombre",
+      "light": "Thème clair",
+      "enableDark": "Activer le thème sombre",
+      "enableLight": "Activer le thème clair"
+    }
+  },
+  "nav": {
+    "home": "RentServe — Accueil",
+    "mainNavigation": "Navigation principale",
+    "materials": "Matériels",
+    "services": "Services",
+    "cart": "Panier",
+    "login": "Connexion",
+    "account": {
+      "title": "Mon compte",
+      "open": "Ouvrir le menu de {{name}}",
+      "welcome": "Bienvenue, {{name}}",
+      "close": "Fermer le menu",
+      "menu": "Menu utilisateur",
+      "profile": "Mon profil",
+      "myTools": "Mes outils",
+      "myServices": "Mes services",
+      "balance": "Mon solde",
+      "logout": "Déconnexion"
+    }
+  },
+  "footer": {
+    "home": "Accueil",
+    "brandDescription": "Une plateforme pensée pour simplifier votre quotidien, grâce à une expérience intuitive, performante et sécurisée.",
+    "navigation": "Navigation",
+    "about": "À propos",
+    "contact": "Nous contacter",
+    "helpCenter": "Centre d'aide",
+    "legalInformation": "Informations légales",
+    "legalNotice": "Mentions légales",
+    "privacyPolicy": "Politique de confidentialité",
+    "cookieManagement": "Gestion des cookies",
+    "terms": "Conditions générales",
+    "contactDetails": "Coordonnées",
+    "company": "Entreprise",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "companyNumber": "N° d'entreprise (BCE)",
+    "vatNumber": "N° TVA",
+    "socialNetworks": "Réseaux sociaux",
+    "followUs": "Suivez-nous",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "copyright": "Tous droits réservés.",
+    "accessibility": "Accessibilité",
+    "backToTop": "Retour en haut",
+    "backToTopAriaLabel": "Revenir en haut de la page",
+    "secondaryNavigation": "Navigation secondaire",
+    "legalNavigation": "Informations légales",
+    "complementaryNavigation": "Liens complémentaires",
+    "homeAriaLabel": "Accueil"
+  },
+  "login": {
+    "brandSubtitle": "Heureux de vous retrouver !",
+    "title": "Connexion",
+    "description": "Connectez-vous à votre compte RentServe pour continuer.",
+    "username": "Nom d'utilisateur",
+    "usernamePlaceholder": "Votre pseudo",
+    "usernameRequired": "Veuillez saisir votre nom d'utilisateur.",
+    "usernameMinLength": "Votre pseudo doit contenir au moins 3 caractères.",
+    "usernameMaxLength": "Votre pseudo ne peut pas dépasser 100 caractères.",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Votre mot de passe",
+    "passwordRequired": "Veuillez saisir votre mot de passe.",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "submit": "Se connecter",
+    "notification": {
+      "errorTitle": "Connexion impossible",
+      "errorMessage": "Le nom d'utilisateur ou le mot de passe est incorrect.",
+      "successTitle": "Connexion réussie",
+      "successMessage": "Vous êtes maintenant connecté.",
+      "close": "Fermer"
+    }
+  },
+  "register": {
+    "title": "Créer un compte",
+    "description": "Rejoignez RentServe pour louer du matériel et découvrir des services près de chez vous.",
+
+    "fields": {
+      "name": {
+        "label": "Nom",
+        "placeholder": "Votre nom",
+        "required": "Veuillez saisir votre nom."
+      },
+      "firstName": {
+        "label": "Prénom",
+        "placeholder": "Votre prénom",
+        "required": "Veuillez saisir votre prénom."
+      },
+      "email": {
+        "label": "Adresse e-mail",
+        "placeholder": "exemple@domaine.be",
+        "required": "Veuillez saisir votre adresse e-mail.",
+        "invalid": "Veuillez saisir une adresse e-mail valide."
+      },
+      "pseudo": {
+        "label": "Pseudo",
+        "placeholder": "Choisissez un pseudo",
+        "required": "Veuillez choisir un pseudo.",
+        "minlength": "Le pseudo doit contenir au moins 3 caractères.",
+        "maxlength": "Le pseudo ne peut pas dépasser 100 caractères."
+      },
+      "password": {
+        "label": "Mot de passe",
+        "placeholder": "Choisissez un mot de passe",
+        "required": "Veuillez saisir un mot de passe.",
+        "show": "Afficher le mot de passe",
+        "hide": "Masquer le mot de passe"
+      },
+      "birthdate": {
+        "label": "Date de naissance",
+        "required": "Veuillez sélectionner votre date de naissance."
+      },
+      "street": {
+        "label": "Rue et numéro",
+        "placeholder": "Ex. : Rue de la Gare, 12",
+        "required": "Veuillez saisir votre rue et votre numéro."
+      },
+      "city": {
+        "label": "Ville",
+        "placeholder": "Votre ville",
+        "required": "Veuillez saisir votre ville."
+      },
+      "zipCode": {
+        "label": "Code postal",
+        "placeholder": "Ex. : 5000",
+        "required": "Veuillez saisir votre code postal."
+      }
+    },
+
+    "requiredNote": "Tous les champs sont obligatoires.",
+    "submit": "Créer mon compte",
+
+    "notification": {
+      "success": "Inscription réussie",
+      "error": "Inscription impossible",
+      "successMessage": "Veuillez vérifier votre boîte e-mail pour activer votre compte.",
+      "errorMessage": "Une erreur est survenue lors de l'inscription. Veuillez réessayer.",
+      "close": "Fermer"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Le partage au service de tous",
+      "title": "Le bon équipement,",
+      "highlight": "au bon moment.",
+      "description": "Vous avez besoin d'un outil pour un projet ou du matériel que vous utilisez rarement ? RentServe vous permet de louer des équipements auprès d'autres particuliers ou de proposer les vôtres à la location pour générer des revenus complémentaires.",
+      "descriptionSecondary": "Économisez, partagez et valorisez vos équipements tout en favorisant l'entraide au sein de votre communauté.",
+      "benefits": {
+        "savings": "Faites des économies",
+        "trust": "Partagez en toute confiance",
+        "income": "Générez des revenus complémentaires"
+      },
+      "community": {
+        "title": "Une communauté basée sur l'entraide",
+        "description": "Donnez une seconde vie à vos équipements et contribuez à une consommation plus responsable."
+      }
+    },
+    "registration": {
+      "eyebrow": "Bienvenue sur RentServe",
+      "title": "Rejoignez la communauté",
+      "description": "Créez votre compte pour commencer à louer ou à proposer votre matériel."
+    },
+    "benefits": {
+      "eyebrow": "Comment ça fonctionne ?",
+      "title": "Le partage qui profite",
+      "highlight": "à tout le monde.",
+      "description": "Que vous souhaitiez louer un équipement ou rentabiliser votre matériel, RentServe simplifie les échanges entre particuliers.",
+      "items": {
+        "equipment": {
+          "alt": "Illustration d'outils et d'équipements",
+          "title": "Trouvez le matériel nécessaire",
+          "description": "Louez les outils et les équipements dont vous avez besoin pour réaliser vos projets sans devoir tout acheter."
+        },
+        "sharing": {
+          "alt": "Illustration de l'entraide et du partage",
+          "title": "Partagez avec votre communauté",
+          "description": "Mettez vos équipements à disposition d'autres particuliers et participez à une dynamique d'entraide locale."
+        },
+        "income": {
+          "alt": "Illustration des revenus issus de la location",
+          "title": "Valorisez vos équipements",
+          "description": "Louez le matériel que vous utilisez peu et générez des revenus complémentaires tout en prolongeant sa durée d'utilisation."
+        }
+      }
+    },
+    "sharing": {
+      "eyebrow": "Une autre façon de consommer",
+      "title": "Moins acheter,",
+      "highlight": "mieux partager.",
+      "description": "Un équipement peut servir à plusieurs personnes. Ensemble, faisons du partage un réflexe simple et utile."
+    }
+  },
+  "dashboard": {
+    "title": "Bienvenue sur RentServe",
+    "description": "Découvrez le matériel à louer et les services disponibles près de chez vous.",
+    "categories": {
+      "ariaLabel": "Catégories disponibles"
+    }
+  },
+  "categoryMaterial": {
+    "search": {
+      "label": "Rechercher une catégorie",
+      "placeholder": "Ex. : perceuse, jardinage..."
+    },
+    "table": {
+      "number": "N°",
+      "category": "Catégorie",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "empty": "Aucune catégorie trouvée.",
+      "ariaLabel": "Liste des catégories de matériel"
+    },
+    "actions": {
+      "view": "Voir les matériels de la catégorie {{name}}",
+      "edit": "Modifier la catégorie {{name}}",
+      "delete": "Supprimer la catégorie {{name}}"
+    },
+    "dialog": {
+      "title": "Confirmation de suppression",
+      "message": "Voulez-vous vraiment supprimer cette catégorie ?"
+    },
+    "errors": {
+      "emptyList": "La liste est vide",
+      "load": "Erreur lors du chargement des catégories"
+    }
+  },
+  "categoryFavor": {
+    "search": {
+      "label": "Rechercher une catégorie",
+      "placeholder": "Ex. : jardinage, nettoyage..."
+    },
+    "table": {
+      "number": "N°",
+      "category": "Catégorie",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "empty": "Aucune catégorie trouvée.",
+      "ariaLabel": "Liste des catégories de services"
+    },
+    "actions": {
+      "view": "Voir les services de la catégorie {{name}}",
+      "edit": "Modifier la catégorie {{name}}",
+      "delete": "Supprimer la catégorie {{name}}"
+    },
+    "dialog": {
+      "title": "Confirmation de suppression",
+      "message": "Voulez-vous vraiment supprimer cette catégorie ?"
+    },
+    "errors": {
+      "load": "Erreur lors du chargement des catégories de services"
+    }
+  },
+  "materialList": {
+    "breadcrumb": {
+      "home": "Accueil",
+      "materials": "Matériels"
+    },
+    "header": {
+      "title": "Liste des matériels",
+      "description": "Consultez et gérez les catégories de matériels disponibles."
+    },
+    "search": {
+      "label": "Rechercher un matériel",
+      "placeholder": "Ex. : Ordinateur, écran...",
+      "ariaLabel": "Rechercher un matériel"
+    },
+    "sort": {
+      "label": "Trier par nom",
+      "ascending": "Trier par nom croissant",
+      "descending": "Trier par nom décroissant"
+    },
+    "create": "Créer un matériel",
+    "error": {
+      "load": "Une erreur est survenue lors du chargement des matériels."
+    },
+    "empty": {
+      "title": "Aucun matériel trouvé",
+      "search": "Aucun matériel ne correspond à votre recherche. Essayez avec un autre terme ou créez un matériel.",
+      "noData": "Aucun matériel n'est disponible pour le moment."
+    },
+    "results": {
+      "singular": "matériel",
+      "plural": "matériels"
+    },
+    "actions": {
+      "title": "Actions du matériel",
+      "ariaLabel": "Ouvrir les actions du matériel",
+      "details": "Consulter les détails",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "view": "Voir",
+      "viewAriaLabel": "Voir les matériels : {{name}}"
+    },
+    "pagination": {
+      "ariaLabel": "Pagination des matériels"
+    }
+  },
+  "materialById": {
+    "catalogue": "CATALOGUE",
+    "title": "Détails du matériau",
+    "category": "CATÉGORIE",
+    "material": "MATÉRIAU",
+    "availability": "DISPONIBILITÉ",
+    "available": "Disponible",
+    "unavailable": "Indisponible",
+    "loading": "Chargement des informations du matériau..."
+  },
+  "materialEdit": {
+    "page": {
+      "eyebrow": "GESTION DU STOCK",
+      "title": "Modification",
+      "description": "Modifiez les informations de votre matériel et gérez sa disponibilité."
+    },
+    "breadcrumb": {
+      "home": "Page d'accueil",
+      "materials": "Liste des matériels",
+      "edit": "Modifier un matériel"
+    },
+    "card": {
+      "title": "Informations du matériel",
+      "description": "Renseignez les informations ci-dessous."
+    },
+    "category": {
+      "label": "Catégorie",
+      "placeholder": "Sélectionnez une catégorie",
+      "hint": "Sélectionnez la catégorie à laquelle appartient ce matériel.",
+      "empty": "Aucune catégorie trouvée."
+    },
+    "name": {
+      "label": "Nom du matériel",
+      "placeholder": "Ex. : Ordinateur portable",
+      "hint": "Indiquez un nom clair pour identifier le matériel."
+    },
+    "availability": {
+      "title": "Matériel disponible",
+      "description": "Autoriser la consultation de ce matériel par les utilisateurs."
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "save": "Enregistrer les modifications"
+    },
+    "notification": {
+      "success": "Succès",
+      "error": "Erreur",
+      "close": "Fermer"
+    },
+    "messages": {
+      "required": "Veuillez renseigner correctement tous les champs obligatoires.",
+      "success": "Les modifications ont été enregistrées avec succès.",
+      "updateError": "Une erreur est survenue lors de la modification du matériel.",
+      "categoryError": "Une erreur est survenue lors du chargement des catégories."
+    }
+  },
+  "materialDelete": {
+    "title": "Suppression du matériel",
+    "description": "Gérez votre inventaire en toute simplicité.",
+    "confirmationTitle": "Confirmer la suppression",
+    "confirmationDescription": "Êtes-vous sûr de vouloir supprimer définitivement ce matériel de votre inventaire ?",
+    "informationLabel": "MATÉRIEL CONCERNÉ",
+    "loading": "Chargement...",
+    "warning": "Cette action est irréversible. Le matériel supprimé ne pourra plus être récupéré.",
+    "actions": {
+      "back": "Retour",
+      "delete": "Supprimer",
+      "close": "Fermer"
+    },
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "materials": "Liste des matériels",
+      "delete": "Suppression du matériel"
+    },
+    "notifications": {
+      "successTitle": "Opération réussie",
+      "errorTitle": "Erreur",
+      "invalidId": "Identifiant du matériel invalide.",
+      "getError": "Impossible de récupérer les informations du matériel.",
+      "deleteSuccess": "Le matériel a été supprimé avec succès.",
+      "deleteError": "Une erreur est survenue lors de la suppression du matériel."
+    }
+  },
+  "userMaterialList": {
+    "title": "Matériels disponibles",
+    "description": "Découvrez les matériels proposés à la location.",
+    "materialCount": "matériel(s)",
+    "imageAlt": "Photo du matériel {{id}}",
+    "rentalPrice": "Tarif de location",
+    "perHour": "€ / heure",
+    "detail": "Détail",
+    "rent": "Louer",
+    "emptyTitle": "Aucun matériel disponible",
+    "emptyDescription": "Aucun matériel n'est actuellement disponible dans cette catégorie.",
+    "loadingError": "Impossible de charger les matériels. Veuillez réessayer.",
+    "breadcrumbs": {
+      "home": "Accueil",
+      "materials": "Matériels",
+      "availableMaterials": "Matériels disponibles"
+    }
+  }
+}

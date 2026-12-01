@@ -1,0 +1,410 @@
+{
+  "header": {
+    "language": "Taal kiezen",
+    "theme": {
+      "dark": "Donker thema",
+      "light": "Licht thema",
+      "enableDark": "Donker thema inschakelen",
+      "enableLight": "Licht thema inschakelen"
+    }
+  },
+  "nav": {
+    "home": "RentServe — Home",
+    "mainNavigation": "Hoofdnavigatie",
+    "materials": "Materiaal",
+    "services": "Diensten",
+    "cart": "Winkelmand",
+    "login": "Inloggen",
+    "account": {
+      "title": "Mijn account",
+      "open": "Menu van {{name}} openen",
+      "welcome": "Welkom, {{name}}",
+      "close": "Menu sluiten",
+      "menu": "Gebruikersmenu",
+      "profile": "Mijn profiel",
+      "myTools": "Mijn materiaal",
+      "myServices": "Mijn diensten",
+      "balance": "Mijn saldo",
+      "logout": "Uitloggen"
+    }
+  },
+  "footer": {
+    "home": "Home",
+    "brandDescription": "Een platform dat ontworpen is om uw dagelijks leven eenvoudiger te maken dankzij een intuïtieve, efficiënte en veilige ervaring.",
+    "navigation": "Navigatie",
+    "about": "Over ons",
+    "contact": "Contacteer ons",
+    "helpCenter": "Helpcentrum",
+    "legalInformation": "Juridische informatie",
+    "legalNotice": "Wettelijke vermeldingen",
+    "privacyPolicy": "Privacybeleid",
+    "cookieManagement": "Cookiebeheer",
+    "terms": "Algemene voorwaarden",
+    "contactDetails": "Contactgegevens",
+    "company": "Onderneming",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "companyNumber": "Ondernemingsnummer (KBO)",
+    "vatNumber": "Btw-nummer",
+    "socialNetworks": "Sociale netwerken",
+    "followUs": "Volg ons",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "copyright": "Alle rechten voorbehouden.",
+    "accessibility": "Toegankelijkheid",
+    "backToTop": "Terug naar boven",
+    "backToTopAriaLabel": "Terug naar de bovenkant van de pagina",
+    "secondaryNavigation": "Secundaire navigatie",
+    "legalNavigation": "Juridische informatie",
+    "complementaryNavigation": "Aanvullende links",
+    "homeAriaLabel": "Home"
+  },
+  "login": {
+    "brandSubtitle": "Fijn u weer te zien!",
+    "title": "Inloggen",
+    "description": "Log in op uw RentServe-account om verder te gaan.",
+    "username": "Gebruikersnaam",
+    "usernamePlaceholder": "Uw gebruikersnaam",
+    "usernameRequired": "Voer uw gebruikersnaam in.",
+    "usernameMinLength": "Uw gebruikersnaam moet minstens 3 tekens bevatten.",
+    "usernameMaxLength": "Uw gebruikersnaam mag niet langer zijn dan 100 tekens.",
+    "password": "Wachtwoord",
+    "passwordPlaceholder": "Uw wachtwoord",
+    "passwordRequired": "Voer uw wachtwoord in.",
+    "showPassword": "Wachtwoord tonen",
+    "hidePassword": "Wachtwoord verbergen",
+    "submit": "Inloggen",
+    "notification": {
+      "errorTitle": "Inloggen mislukt",
+      "errorMessage": "De gebruikersnaam of het wachtwoord is onjuist.",
+      "successTitle": "Inloggen geslaagd",
+      "successMessage": "U bent nu ingelogd.",
+      "close": "Sluiten"
+    }
+  },
+  "register": {
+    "title": "Account aanmaken",
+    "description": "Word lid van RentServe om materiaal te huren en diensten bij jou in de buurt te ontdekken.",
+
+    "fields": {
+      "name": {
+        "label": "Achternaam",
+        "placeholder": "Je achternaam",
+        "required": "Vul je achternaam in."
+      },
+      "firstName": {
+        "label": "Voornaam",
+        "placeholder": "Je voornaam",
+        "required": "Vul je voornaam in."
+      },
+      "email": {
+        "label": "E-mailadres",
+        "placeholder": "voorbeeld@domein.be",
+        "required": "Vul je e-mailadres in.",
+        "invalid": "Vul een geldig e-mailadres in."
+      },
+      "pseudo": {
+        "label": "Gebruikersnaam",
+        "placeholder": "Kies een gebruikersnaam",
+        "required": "Kies een gebruikersnaam.",
+        "minlength": "De gebruikersnaam moet minstens 3 tekens bevatten.",
+        "maxlength": "De gebruikersnaam mag maximaal 100 tekens bevatten."
+      },
+      "password": {
+        "label": "Wachtwoord",
+        "placeholder": "Kies een wachtwoord",
+        "required": "Vul een wachtwoord in.",
+        "show": "Wachtwoord tonen",
+        "hide": "Wachtwoord verbergen"
+      },
+      "birthdate": {
+        "label": "Geboortedatum",
+        "required": "Selecteer je geboortedatum."
+      },
+      "street": {
+        "label": "Straat en huisnummer",
+        "placeholder": "Bijv.: Stationsstraat, 12",
+        "required": "Vul je straat en huisnummer in."
+      },
+      "city": {
+        "label": "Stad",
+        "placeholder": "Je stad",
+        "required": "Vul je stad in."
+      },
+      "zipCode": {
+        "label": "Postcode",
+        "placeholder": "Bijv.: 5000",
+        "required": "Vul je postcode in."
+      }
+    },
+
+    "requiredNote": "Alle velden zijn verplicht.",
+    "submit": "Mijn account aanmaken",
+
+    "notification": {
+      "success": "Registratie geslaagd",
+      "error": "Registratie mislukt",
+      "successMessage": "Controleer je e-mail om je account te activeren.",
+      "errorMessage": "Er is een fout opgetreden tijdens de registratie. Probeer het opnieuw.",
+      "close": "Sluiten"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Delen voor iedereen",
+      "title": "Het juiste materiaal,",
+      "highlight": "op het juiste moment.",
+      "description": "Heb je gereedschap nodig voor een project of materiaal dat je zelden gebruikt? Met RentServe kun je materiaal huren van andere particulieren of je eigen materiaal te huur aanbieden om extra inkomsten te genereren.",
+      "descriptionSecondary": "Bespaar geld, deel en benut je materiaal optimaal en stimuleer tegelijkertijd de onderlinge hulp binnen je gemeenschap.",
+      "benefits": {
+        "savings": "Bespaar geld",
+        "trust": "Deel met vertrouwen",
+        "income": "Genereer extra inkomsten"
+      },
+      "community": {
+        "title": "Een gemeenschap gebaseerd op wederzijdse hulp",
+        "description": "Geef je materiaal een tweede leven en draag bij aan duurzamer consumeren."
+      }
+    },
+    "registration": {
+      "eyebrow": "Welkom bij RentServe",
+      "title": "Word lid van de gemeenschap",
+      "description": "Maak je account aan om materiaal te huren of zelf aan te bieden."
+    },
+    "benefits": {
+      "eyebrow": "Hoe werkt het?",
+      "title": "Delen waar",
+      "highlight": "iedereen voordeel bij heeft.",
+      "description": "Of je nu materiaal wilt huren of je eigen materiaal rendabel wilt maken, RentServe vereenvoudigt het uitwisselen tussen particulieren.",
+      "items": {
+        "equipment": {
+          "alt": "Illustratie van gereedschap en materiaal",
+          "title": "Vind het materiaal dat je nodig hebt",
+          "description": "Huur het gereedschap en materiaal dat je nodig hebt voor je projecten zonder alles zelf te hoeven kopen."
+        },
+        "sharing": {
+          "alt": "Illustratie van wederzijdse hulp en delen",
+          "title": "Deel met je gemeenschap",
+          "description": "Stel je materiaal beschikbaar aan andere particulieren en draag bij aan een lokale gemeenschap waarin mensen elkaar helpen."
+        },
+        "income": {
+          "alt": "Illustratie van inkomsten uit verhuur",
+          "title": "Haal meer uit je materiaal",
+          "description": "Verhuur materiaal dat je weinig gebruikt en genereer extra inkomsten terwijl je de levensduur ervan verlengt."
+        }
+      }
+    },
+    "sharing": {
+      "eyebrow": "Een andere manier van consumeren",
+      "title": "Minder kopen,",
+      "highlight": "meer delen.",
+      "description": "Eén apparaat kan door meerdere mensen worden gebruikt. Laten we samen van delen een eenvoudige en nuttige gewoonte maken."
+    }
+  },
+  "dashboard": {
+    "title": "Welkom bij RentServe",
+    "description": "Ontdek materiaal dat te huur is en beschikbare diensten bij jou in de buurt.",
+    "categories": {
+      "ariaLabel": "Beschikbare categorieën"
+    }
+  },
+  "categoryMaterial": {
+    "search": {
+      "label": "Categorie zoeken",
+      "placeholder": "Bijv.: boormachine, tuinieren..."
+    },
+    "table": {
+      "number": "Nr.",
+      "category": "Categorie",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "empty": "Geen categorieën gevonden.",
+      "ariaLabel": "Lijst met materiaalcategorieën"
+    },
+    "actions": {
+      "view": "Materiaal in de categorie {{name}} bekijken",
+      "edit": "Categorie {{name}} bewerken",
+      "delete": "Categorie {{name}} verwijderen"
+    },
+    "dialog": {
+      "title": "Bevestiging van verwijdering",
+      "message": "Weet u zeker dat u deze categorie wilt verwijderen?"
+    },
+    "errors": {
+      "emptyList": "De lijst is leeg",
+      "load": "Fout bij het laden van de categorieën"
+    }
+  },
+  "categoryFavor": {
+    "search": {
+      "label": "Categorie zoeken",
+      "placeholder": "Bijv.: tuinieren, schoonmaken..."
+    },
+    "table": {
+      "number": "Nr.",
+      "category": "Categorie",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "empty": "Geen categorieën gevonden.",
+      "ariaLabel": "Lijst met dienstencategorieën"
+    },
+    "actions": {
+      "view": "Diensten in de categorie {{name}} bekijken",
+      "edit": "Categorie {{name}} bewerken",
+      "delete": "Categorie {{name}} verwijderen"
+    },
+    "dialog": {
+      "title": "Bevestiging van verwijdering",
+      "message": "Weet u zeker dat u deze categorie wilt verwijderen?"
+    },
+    "errors": {
+      "load": "Fout bij het laden van de dienstencategorieën"
+    }
+  },
+  "materialList": {
+    "breadcrumb": {
+      "home": "Home",
+      "materials": "Materialen"
+    },
+    "header": {
+      "title": "Materialenlijst",
+      "description": "Bekijk en beheer de beschikbare materiaalcategorieën."
+    },
+    "search": {
+      "label": "Zoek een materiaal",
+      "placeholder": "Bijv.: Computer, monitor...",
+      "ariaLabel": "Zoek een materiaal"
+    },
+    "sort": {
+      "label": "Sorteren op naam",
+      "ascending": "Sorteren op naam in oplopende volgorde",
+      "descending": "Sorteren op naam in aflopende volgorde"
+    },
+    "create": "Materiaal aanmaken",
+    "error": {
+      "load": "Er is een fout opgetreden bij het laden van de materialen."
+    },
+    "empty": {
+      "title": "Geen materialen gevonden",
+      "search": "Er komen geen materialen overeen met je zoekopdracht. Probeer een andere term of maak een materiaal aan.",
+      "noData": "Er zijn momenteel geen materialen beschikbaar."
+    },
+    "results": {
+      "singular": "materiaal",
+      "plural": "materialen"
+    },
+    "actions": {
+      "title": "Materiaalacties",
+      "ariaLabel": "Materiaalacties openen",
+      "details": "Details bekijken",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "view": "Bekijken",
+      "viewAriaLabel": "Materialen bekijken: {{name}}"
+    },
+    "pagination": {
+      "ariaLabel": "Paginering van materialen"
+    }
+  },
+  "materialById": {
+    "catalogue": "CATALOGUS",
+    "title": "Materiaaldetails",
+    "category": "CATEGORIE",
+    "material": "MATERIAAL",
+    "availability": "BESCHIKBAARHEID",
+    "available": "Beschikbaar",
+    "unavailable": "Niet beschikbaar",
+    "loading": "Materiaalinformatie wordt geladen..."
+  },
+  "materialEdit": {
+    "page": {
+      "eyebrow": "VOORRAADBEHEER",
+      "title": "Materiaal wijzigen",
+      "description": "Wijzig de gegevens van uw materiaal en beheer de beschikbaarheid."
+    },
+    "breadcrumb": {
+      "home": "Startpagina",
+      "materials": "Materialenlijst",
+      "edit": "Materiaal wijzigen"
+    },
+    "card": {
+      "title": "Materiaalgegevens",
+      "description": "Vul de onderstaande gegevens in."
+    },
+    "category": {
+      "label": "Categorie",
+      "placeholder": "Selecteer een categorie",
+      "hint": "Selecteer de categorie waartoe dit materiaal behoort.",
+      "empty": "Geen categorie gevonden."
+    },
+    "name": {
+      "label": "Materiaalnaam",
+      "placeholder": "Bijv.: Laptop",
+      "hint": "Geef een duidelijke naam om het materiaal te identificeren."
+    },
+    "availability": {
+      "title": "Materiaal beschikbaar",
+      "description": "Sta gebruikers toe dit materiaal te bekijken."
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "save": "Wijzigingen opslaan"
+    },
+    "notification": {
+      "success": "Succes",
+      "error": "Fout",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "required": "Vul alle verplichte velden correct in.",
+      "success": "De wijzigingen zijn succesvol opgeslagen.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van het materiaal.",
+      "categoryError": "Er is een fout opgetreden bij het laden van de categorieën."
+    }
+  },
+  "materialDelete": {
+    "title": "Materiaal verwijderen",
+    "description": "Beheer uw inventaris eenvoudig.",
+    "confirmationTitle": "Verwijdering bevestigen",
+    "confirmationDescription": "Weet u zeker dat u dit materiaal definitief uit uw inventaris wilt verwijderen?",
+    "informationLabel": "TE VERWIJDEREN MATERIAAL",
+    "loading": "Laden...",
+    "warning": "Deze actie is onomkeerbaar. Verwijderd materiaal kan niet worden hersteld.",
+    "actions": {
+      "back": "Terug",
+      "delete": "Verwijderen",
+      "close": "Sluiten"
+    },
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "materials": "Materialenlijst",
+      "delete": "Materiaal verwijderen"
+    },
+    "notifications": {
+      "successTitle": "Bewerking geslaagd",
+      "errorTitle": "Fout",
+      "invalidId": "Ongeldig materiaal-ID.",
+      "getError": "Kan de materiaalgegevens niet ophalen.",
+      "deleteSuccess": "Het materiaal is succesvol verwijderd.",
+      "deleteError": "Er is een fout opgetreden bij het verwijderen van het materiaal."
+    }
+  },
+  "userMaterialList": {
+    "title": "Beschikbaar materiaal",
+    "description": "Ontdek het materiaal dat te huur wordt aangeboden.",
+    "materialCount": "item(s)",
+    "imageAlt": "Foto van materiaal {{id}}",
+    "rentalPrice": "Huurprijs",
+    "perHour": "€ / uur",
+    "detail": "Details",
+    "rent": "Huren",
+    "emptyTitle": "Geen materiaal beschikbaar",
+    "emptyDescription": "Er is momenteel geen materiaal beschikbaar in deze categorie.",
+    "loadingError": "Het materiaal kan niet worden geladen. Probeer het opnieuw.",
+    "breadcrumbs": {
+      "home": "Home",
+      "materials": "Materiaal",
+      "availableMaterials": "Beschikbaar materiaal"
+    }
+  }
+}

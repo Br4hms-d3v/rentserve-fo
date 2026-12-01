@@ -46,5 +46,8 @@ Thumbs.db
 # Ignore pictures
 /public/*
 
-# Don't Ignore translate
-!/public/translate/de.json
+# Don't ignore translate folder
+!/public/translate/
+
+# Don't ignore translation files
+!/public/translate/**
