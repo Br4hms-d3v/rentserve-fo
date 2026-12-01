@@ -32,6 +32,7 @@ import { TuiItem } from '@taiga-ui/cdk';
 import { TuiPopout } from '@taiga-ui/experimental';
 
 import { MaterialById } from '../material-by-id/material-by-id';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-material-list',
@@ -54,6 +55,7 @@ import { MaterialById } from '../material-by-id/material-by-id';
     TuiItem,
     TuiPopout,
     MaterialById,
+    TranslocoDirective,
   ],
   templateUrl: './material-list.html',
   styleUrl: './material-list.less',
@@ -63,6 +65,7 @@ export class MaterialList implements OnInit {
   private readonly themeService = inject(ThemeService);
   private readonly materialService = inject(MaterialService);
   private readonly cdr = inject(ChangeDetectorRef);
+  private readonly translocoService = inject(TranslocoService);
 
   // Thème clair / sombre
   readonly isDarkMode = signal(false);
@@ -84,11 +87,11 @@ export class MaterialList implements OnInit {
   // Fil d'Ariane
   readonly links = [
     {
-      caption: 'Accueil',
+      caption: 'materialList.breadcrumb.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Matériels',
+      caption: 'materialList.breadcrumb.materials',
       routerLink: '/material/all-materials',
     },
   ];
@@ -123,14 +126,12 @@ export class MaterialList implements OnInit {
         this.applyFilterAndSort();
         this.cdr.detectChanges();
       },
-
       error: (error) => {
         this.messageError =
-          error?.error?.message ??
-          'Une erreur est survenue lors du chargement des matériels.';
+          error?.error?.message ?? this.translocoService.translate('materialList.error.load');
 
         this.cdr.detectChanges();
-      },
+      }
     });
   }
 
@@ -157,18 +158,14 @@ export class MaterialList implements OnInit {
    */
   private applyFilterAndSort(): void {
     this.searchedMaterial = this.materialsList.filter((material) =>
-      (material.nameMaterial ?? '')
-        .toLowerCase()
-        .includes(this.searchMaterial),
+      (material.nameMaterial ?? '').toLowerCase().includes(this.searchMaterial),
     );
 
     this.searchedMaterial.sort((a, b) => {
       const nameA = (a.nameMaterial ?? '').toLowerCase();
       const nameB = (b.nameMaterial ?? '').toLowerCase();
 
-      return this.sortDescending
-        ? nameB.localeCompare(nameA)
-        : nameA.localeCompare(nameB);
+      return this.sortDescending ? nameB.localeCompare(nameA) : nameA.localeCompare(nameB);
     });
 
     this.index = 0;
@@ -188,9 +185,7 @@ export class MaterialList implements OnInit {
    * Calcule le nombre de pages.
    */
   protected updatePagination(): void {
-    this.length = Math.ceil(
-      this.searchedMaterial.length / this.size,
-    );
+    this.length = Math.ceil(this.searchedMaterial.length / this.size);
   }
 
   /**

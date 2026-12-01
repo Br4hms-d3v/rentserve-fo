@@ -1,7 +1,7 @@
-
 <div
   class="userMaterial-container"
   [ngClass]="isDarkMode ? 'dark-mode' : 'light-mode'"
+  *transloco="let t"
 >
   <!-- En-tête -->
   <header class="page-header">
@@ -13,22 +13,23 @@
           tuiLink
           [routerLink]="link.routerLink"
         >
-          {{ link.caption }}
+          {{ t(link.caption) }}
         </a>
       }
     </tui-breadcrumbs>
 
     <div class="header-content">
       <div>
-        <h1>Matériels disponibles</h1>
+        <h1>{{ t('userMaterialList.title') }}</h1>
+
         <p class="page-description">
-          Découvrez les matériels proposés à la location.
+          {{ t('userMaterialList.description') }}
         </p>
       </div>
 
       <div class="results-count">
         {{ userMaterialsByMaterial.length }}
-        matériel(s)
+        {{ t('userMaterialList.materialCount') }}
       </div>
     </div>
 
@@ -52,7 +53,7 @@
             <div class="image-container">
               <img
                 [src]="'/userMaterials/' + userMaterial.picture"
-                [alt]="'Photo du matériel ' + userMaterial.id"
+                [alt]="t('userMaterialList.imageAlt', { id: userMaterial.id })"
                 loading="lazy"
               />
             </div>
@@ -62,12 +63,12 @@
 
               <div class="price-container">
                 <span class="price-label">
-                  Tarif de location
+                  {{ t('userMaterialList.rentalPrice') }}
                 </span>
 
                 <div class="price">
                   {{ userMaterial.priceHourMaterial }}
-                  <span>€ / heure</span>
+                  <span>{{ t('userMaterialList.perHour') }}</span>
                 </div>
               </div>
 
@@ -87,7 +88,7 @@
                   ]"
                 >
                   <tui-icon icon="@tui.info"></tui-icon>
-                  Détails
+                  {{ t('userMaterialList.detail') }}
                 </button>
 
                 <button
@@ -99,7 +100,7 @@
                   (click)="goToRental(userMaterial.id)"
                 >
                   <tui-icon icon="@tui.calendar"></tui-icon>
-                  Louer
+                  {{ t('userMaterialList.rent') }}
                 </button>
 
               </div>
@@ -127,11 +128,10 @@
       <div class="empty-state">
         <tui-icon icon="@tui.package-open"></tui-icon>
 
-        <h2>Aucun matériel disponible</h2>
+        <h2>{{ t('userMaterialList.emptyTitle') }}</h2>
 
         <p>
-          Aucun matériel n'est actuellement disponible
-          dans cette catégorie.
+          {{ t('userMaterialList.emptyDescription') }}
         </p>
       </div>
 

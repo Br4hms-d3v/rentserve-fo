@@ -9,14 +9,14 @@ import {
   TuiButton,
   TuiDropdown,
   TuiFilterByInputPipe, TuiIcon,
-  TuiInput,
+  TuiInput, TuiLink,
   TuiNotification,
   TuiTextfield,
 } from '@taiga-ui/core';
 import { TuiItem } from '@taiga-ui/cdk';
 import { MaterialDetailModel } from '../model/material-detail';
 import { MaterialForm } from '../model/material-form';
-import { NgClass } from '@angular/common';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-material-edit',
@@ -34,6 +34,8 @@ import { NgClass } from '@angular/common';
     TuiButton,
     TuiNotification,
     TuiIcon,
+    TuiLink,
+    TranslocoPipe,
   ],
   templateUrl: './material-edit.html',
   styleUrl: './material-edit.less',
@@ -44,6 +46,7 @@ export class MaterialEdit implements OnInit {
   private readonly _categoryService = inject(CategoryService); // Service to call list of category
   private readonly _router = inject(Router); // Tool to navigate
   private readonly _route = inject(ActivatedRoute); // Get the id of the material (by url)s
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
@@ -54,7 +57,7 @@ export class MaterialEdit implements OnInit {
   categoriesList: string[] = []; // Get a list of categories
   protected messageError = '';
   protected messageSuccess = '';
-  title = 'Modification';
+  title = '';
 
   // Breadcrumbs
   protected links = [
@@ -76,6 +79,8 @@ export class MaterialEdit implements OnInit {
     this.getMaterial();
     this.getCategories();
     this.changeTheme();
+
+    this.title = this.translocoService.translate('materialEdit.page.title');
   }
 
   protected editMaterialForm = new FormGroup({
@@ -109,7 +114,7 @@ export class MaterialEdit implements OnInit {
     this.editMaterialForm.markAllAsTouched();
 
     if (this.editMaterialForm.invalid) {
-      this.messageError = 'Veuillez renseigner correctement tous les champs obligatoires.';
+      this.messageError = this.translocoService.translate('materialEdit.messages.required');
 
       this.isSuccess.set(false);
       this.show.set(true);
@@ -122,7 +127,7 @@ export class MaterialEdit implements OnInit {
         next: (data) => {
           this.editMaterialForm.patchValue(data);
 
-          this.messageSuccess = 'Les modifications ont été enregistrées avec succès.';
+          this.messageSuccess = this.translocoService.translate('materialEdit.messages.success');
 
           this.isSuccess.set(true);
           this.show.set(true);
@@ -132,8 +137,7 @@ export class MaterialEdit implements OnInit {
           }, 2000);
         },
         error: (err) => {
-          this.messageError =
-            err.error?.message ?? 'Une erreur est survenue lors de la modification du matériel.';
+          this.translocoService.translate('materialEdit.messages.updateError');
 
           this.isSuccess.set(false);
           this.show.set(true);
@@ -155,7 +159,9 @@ export class MaterialEdit implements OnInit {
         } else if (err.error?.message) {
           this.messageError = err.error.message;
         } else {
-          this.messageError = "Erreur d'inscription";
+          this.messageError = this.translocoService.translate(
+            'materialEdit.messages.categoryError',
+          );
         }
       },
     });

@@ -3,6 +3,7 @@
   class="dashboard"
   [class.dark-mode]="isDarkMode()"
   [class.light-mode]="!isDarkMode()"
+  *transloco="let t"
 >
   <!-- Fil d'Ariane -->
   <tui-breadcrumbs>
@@ -12,17 +13,17 @@
         tuiLink
         [routerLink]="link.routerLink"
       >
-        {{ link.caption }}
+        {{ t(link.caption) }}
       </a>
     }
   </tui-breadcrumbs>
 
-  <!-- En-tête de la page -->
+  <!-- En-tête -->
   <header class="page-header">
-    <h1>Liste des matériels</h1>
+    <h1>{{ t('materialList.header.title') }}</h1>
 
     <p class="page-description">
-      Consultez et gérez les catégories de matériels disponibles.
+      {{ t('materialList.header.description') }}
     </p>
   </header>
 
@@ -32,15 +33,17 @@
       class="inputSearch"
       iconEnd="@tui.search"
     >
-      <label tuiLabel>Rechercher un matériel</label>
+      <label tuiLabel>
+        {{ t('materialList.search.label') }}
+      </label>
 
       <input
         tuiInput
         type="search"
-        placeholder="Ex. : Ordinateur, écran..."
+        [placeholder]="t('materialList.search.placeholder')"
         [value]="searchMaterial"
         (input)="onSearch($event)"
-        aria-label="Rechercher un matériel"
+        [attr.aria-label]="t('materialList.search.ariaLabel')"
       />
     </tui-textfield>
 
@@ -57,11 +60,11 @@
       (click)="onSort()"
       [attr.aria-label]="
         sortDescending
-          ? 'Trier par nom croissant'
-          : 'Trier par nom décroissant'
+          ? t('materialList.sort.ascending')
+          : t('materialList.sort.descending')
       "
     >
-      Trier par nom
+      {{ t('materialList.sort.label') }}
     </button>
 
     <button
@@ -72,7 +75,7 @@
       type="button"
       [routerLink]="['/material', 'create', 'new-material']"
     >
-      Créer un matériel
+      {{ t('materialList.create') }}
     </button>
   </div>
 
@@ -90,14 +93,16 @@
         <tui-icon icon="@tui.search"></tui-icon>
       </div>
 
-      <h2>Aucun matériel trouvé</h2>
+      <h2>{{ t('materialList.empty.title') }}</h2>
 
       <p>
         @if (searchMaterial) {
-          Aucun matériel ne correspond à votre recherche.
-            Essayez avec un autre terme ou créer un <a [routerLink]="['/material', 'create', 'new-material']">ici</a>.
+          {{ t('materialList.empty.search') }}
+          <a [routerLink]="['/material', 'create', 'new-material']">
+            {{ t('materialList.create') }}
+          </a>.
         } @else {
-          Aucun matériel n'est disponible pour le moment.
+          {{ t('materialList.empty.noData') }}
         }
       </p>
     </div>
@@ -109,7 +114,11 @@
       <div class="results-header">
         <span class="results-count">
           {{ searchedMaterial.length }}
-          {{ searchedMaterial.length > 1 ? 'matériels' : 'matériel' }}
+          {{
+            searchedMaterial.length > 1
+              ? t('materialList.results.plural')
+              : t('materialList.results.singular')
+          }}
         </span>
       </div>
 
@@ -120,12 +129,10 @@
             appearance="floating"
             class="cards-material-category"
           >
-            <!-- Nom du matériel -->
             <h2 tuiTitle>
               {{ material.nameMaterial }}
             </h2>
 
-            <!-- Actions -->
             <div class="card-actions">
               @if (role === 'ADMIN' || role === 'MODERATOR') {
                 <button
@@ -133,8 +140,8 @@
                   appearance="flat"
                   type="button"
                   iconStart="@tui.ellipsis"
-                  title="Actions du matériel"
-                  aria-label="Ouvrir les actions du matériel"
+                  [title]="t('materialList.actions.title')"
+                  [attr.aria-label]="t('materialList.actions.ariaLabel')"
                   [tuiDropdown]="sousMenuMaterial"
                   [tuiDropdownOpen]="openMaterialId === material.id"
                   (click)="toggleDropdown(material.id)"
@@ -147,7 +154,7 @@
                       type="button"
                       (click)="close(); openDetailPopout(material.id)"
                     >
-                      Consulter les détails
+                      {{ t('materialList.actions.details') }}
                     </button>
 
                     <button
@@ -156,7 +163,7 @@
                       [routerLink]="['/material', material.id, 'edit']"
                       (click)="close()"
                     >
-                      Modifier
+                      {{ t('materialList.actions.edit') }}
                     </button>
 
                     <button
@@ -169,7 +176,7 @@
                       ]"
                       (click)="close()"
                     >
-                      Supprimer
+                      {{ t('materialList.actions.delete') }}
                     </button>
                   </tui-data-list>
                 </ng-template>
@@ -186,9 +193,13 @@
                   'list',
                   material.nameMaterial
                 ]"
-                [attr.aria-label]="'Voir les matériels : ' + material.nameMaterial"
+                [attr.aria-label]="
+                  t('materialList.actions.viewAriaLabel', {
+                    name: material.nameMaterial
+                  })
+                "
               >
-                Voir
+                {{ t('materialList.actions.view') }}
               </button>
             </div>
           </article>
@@ -203,7 +214,7 @@
       <tui-pagination
         [length]="length"
         [(index)]="index"
-        aria-label="Pagination des matériels"
+        [attr.aria-label]="t('materialList.pagination.ariaLabel')"
       ></tui-pagination>
     </div>
   }

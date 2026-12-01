@@ -7,7 +7,7 @@ import { TuiButton, TuiIcon, TuiLink } from '@taiga-ui/core';
 import { NgClass } from '@angular/common';
 import { TuiItem } from '@taiga-ui/cdk';
 import { UserMaterialModel } from '../model/userMaterial';
-import { TuiCard } from '@taiga-ui/layout';
+import { TranslocoDirective } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-material-list',
@@ -18,9 +18,9 @@ import { TuiCard } from '@taiga-ui/layout';
     NgClass,
     TuiItem,
     RouterLink,
-    TuiCard,
     TuiButton,
     TuiIcon,
+    TranslocoDirective,
   ],
   templateUrl: './user-material-list.html',
   styleUrl: './user-material-list.less',
@@ -40,15 +40,15 @@ export class UserMaterialList implements OnInit {
   // Breadcrumbs
   protected links = [
     {
-      caption: 'Accueil',
+      caption: 'userMaterialList.breadcrumbs.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Matériels',
+      caption: 'userMaterialList.breadcrumbs.materials',
       routerLink: '/material/all-materials',
     },
     {
-      caption: 'Matériels disponibles',
+      caption: 'userMaterialList.breadcrumbs.availableMaterials',
     },
   ];
 

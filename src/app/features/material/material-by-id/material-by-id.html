@@ -28,9 +28,7 @@
         <div class="section-divider"></div>
 
         <div class="material-section">
-
           <div class="material-heading">
-
             <div class="material-information">
               <span class="section-label">MATÉRIAU</span>
               <h3>{{ item.nameMaterial }}</h3>
@@ -39,27 +37,21 @@
             <div class="material-icon">
               <tui-icon icon="@tui.package"></tui-icon>
             </div>
-
           </div>
-
         </div>
 
         <div class="section-divider"></div>
 
         <div class="availability-section">
-
           <span class="section-label">DISPONIBILITÉ</span>
-
           <div class="availability-content">
             <span
               class="availability-indicator"
               [class.available]="item.isAvailable"
               [class.unavailable]="!item.isAvailable">
             </span>
-
             <p>{{ item.isAvailable }}</p>
           </div>
-
         </div>
 
       </section>

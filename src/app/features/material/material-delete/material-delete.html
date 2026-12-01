@@ -1,5 +1,6 @@
 
 <div
+  *transloco="let t"
   class="delete-container"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
@@ -12,16 +13,19 @@
         tuiLink
         [routerLink]="link.routerLink"
       >
-        {{ link.caption }}
+        {{ t(link.caption) }}
       </a>
     }
   </tui-breadcrumbs>
 
   <!-- Titre -->
   <header class="page-header">
-    <h1 class="page-title">{{ title }}</h1>
+    <h1 class="page-title">
+      {{ t('materialDelete.title') }}
+    </h1>
+
     <p class="page-description">
-      Gérez votre inventaire en toute simplicité.
+      {{ t('materialDelete.description') }}
     </p>
   </header>
 
@@ -32,41 +36,36 @@
       <div class="warning-icon">
         <tui-icon
           icon="@tui.alert-triangle"
-          [style.font-size.rem]="1.7"
-        />
+          [style.font-size.rem]="1.7"></tui-icon>
       </div>
 
       <h2 class="card-title">
-        Confirmer la suppression
+        {{ t('materialDelete.confirmationTitle') }}
       </h2>
 
       <p class="card-description">
-        Êtes-vous sûr de vouloir supprimer définitivement
-        ce matériel de votre inventaire ?
+        {{ t('materialDelete.confirmationDescription') }}
       </p>
 
       <!-- Informations du matériel -->
       <div class="material-information">
 
         <span class="information-label">
-          MATÉRIEL CONCERNÉ
+          {{ t('materialDelete.informationLabel') }}
         </span>
 
         <span class="material-name">
-          {{ nameMaterial || 'Chargement...' }}
+          {{ nameMaterial || t('materialDelete.loading') }}
         </span>
 
       </div>
 
       <!-- Message d'avertissement -->
       <div class="warning-message">
-        <tui-icon
-          icon="@tui.info"
-        />
+        <tui-icon icon="@tui.info"></tui-icon>
 
         <p>
-          Cette action est irréversible.
-          Le matériel supprimé ne pourra plus être récupéré.
+          {{ t('materialDelete.warning') }}
         </p>
       </div>
 
@@ -80,8 +79,8 @@
           class="cancel-button"
           [routerLink]="['/material', 'all-materials']"
         >
-          <tui-icon icon="@tui.arrow-left" />
-          Retour
+          <tui-icon icon="@tui.arrow-left"></tui-icon>
+          {{ t('materialDelete.actions.back') }}
         </button>
 
         <button
@@ -89,11 +88,11 @@
           type="button"
           appearance="destructive"
           class="delete-button"
-          [disabled]="!nameMaterial"
+          [disabled]="!nameMaterial || isDeleting()"
           (click)="deleteMaterial()"
         >
-          <tui-icon icon="@tui.trash-2" />
-          Supprimer
+          <tui-icon icon="@tui.trash-2"></tui-icon>
+          {{ t('materialDelete.actions.delete') }}
         </button>
 
       </div>
@@ -104,8 +103,11 @@
 
 <!-- Notification -->
 <ng-template
+  *transloco="let t"
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Opération réussie' : 'Erreur',
+    label: isSuccess()
+      ? t('materialDelete.notifications.successTitle')
+      : t('materialDelete.notifications.errorTitle'),
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -122,6 +124,6 @@
     appearance="flat"
     (click)="show.set(false)"
   >
-    Fermer
+    {{ t('materialDelete.actions.close') }}
   </button>
 </ng-template>
