@@ -7,8 +7,8 @@ import {
   OnChanges,
   SimpleChanges,
   inject,
-  DOCUMENT,
 } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
 
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { TuiIcon } from '@taiga-ui/core';
