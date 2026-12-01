@@ -15,6 +15,7 @@ import { TuiItem } from '@taiga-ui/cdk';
 import { TuiButton, TuiIcon, TuiLink, TuiNotificationTemplate } from '@taiga-ui/core';
 import { FormsModule } from '@angular/forms';
 import { Subject, takeUntil } from 'rxjs';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-material-delete',
@@ -27,6 +28,7 @@ import { Subject, takeUntil } from 'rxjs';
     TuiLink,
     TuiNotificationTemplate,
     FormsModule,
+    TranslocoDirective,
   ],
   templateUrl: './material-delete.html',
   styleUrl: './material-delete.less',
@@ -38,6 +40,7 @@ export class MaterialDelete implements OnInit {
   private readonly _router = inject(Router); // Tool to navigate
   private readonly _themeService = inject(ThemeService); // Call the service to change color theme
   private readonly cdr = inject(ChangeDetectorRef); // Checks if something has changed in the HTML
+  private readonly translocoService = inject(TranslocoService);
 
   private readonly destroy$ = new Subject<void>();
   protected isDarkMode = false; // Change theme from light to dark
@@ -46,30 +49,33 @@ export class MaterialDelete implements OnInit {
   protected readonly isDeleting = signal(false);
   protected messageError = '';
   protected messageSuccess = '';
-  protected title = 'Suppression du matériel';
   protected materialId!: number;
   protected nameMaterial!: string;
 
   // Breadcrumbs
   protected links = [
     {
-      caption: "Page d\'accueil",
+      caption: 'materialDelete.breadcrumbs.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Liste materiels',
+      caption: 'materialDelete.breadcrumbs.materials',
       routerLink: '/material/all-materials',
     },
     {
-      caption: 'Suppression matériel',
+      caption: 'materialDelete.breadcrumbs.delete',
     },
   ];
+
+  protected get title(): string {
+    return this.translocoService.translate('materialDelete.title');
+  }
 
   ngOnInit(): void {
     this.materialId = Number(this._route.snapshot.paramMap.get('id'));
 
     if (!Number.isInteger(this.materialId) || this.materialId <= 0) {
-      this.messageError = 'Identifiant du matériel invalide.';
+      this.messageError = this.translocoService.translate('materialDelete.notifications.invalidId');
       this.isSuccess.set(false);
       this.show.set(true);
       return;
@@ -90,8 +96,9 @@ export class MaterialDelete implements OnInit {
         },
 
         error: () => {
-          this.messageError = 'Impossible de récupérer les informations du matériel.';
-
+          this.messageError = this.translocoService.translate(
+            'materialDelete.notifications.getError',
+          );
           this.isSuccess.set(false);
           this.show.set(true);
           this.cdr.markForCheck();
@@ -111,26 +118,25 @@ export class MaterialDelete implements OnInit {
       .pipe(takeUntil(this.destroy$))
       .subscribe({
         next: () => {
-          this.messageSuccess = 'Le matériel a été supprimé avec succès.';
-
+          this.messageSuccess = this.translocoService.translate(
+            'materialDelete.notifications.deleteSuccess',
+          );
           this.isSuccess.set(true);
           this.show.set(true);
           this.isDeleting.set(false);
-
           this.cdr.markForCheck();
-
           setTimeout(() => {
             this._router.navigate(['/material/all-materials']);
           }, 2000);
         },
 
         error: () => {
-          this.messageError = 'Une erreur est survenue lors de la suppression du matériel.';
-
+          this.messageError = this.translocoService.translate(
+            'materialDelete.notifications.deleteError',
+          );
           this.isSuccess.set(false);
           this.show.set(true);
           this.isDeleting.set(false);
-
           this.cdr.markForCheck();
         },
       });
