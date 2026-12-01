@@ -44,7 +44,7 @@ __screenshots__/
 Thumbs.db
 
 # Ignore pictures
-/public/
+/public/*
 
 # Don't Ignore translate
 !/public/translate/de.json
