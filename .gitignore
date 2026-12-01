@@ -45,3 +45,7 @@ Thumbs.db
 
 # Ignore pictures
 /public/
+
+# Don't Ignore translate
+!/public/translate/
+!/public/translate/**
