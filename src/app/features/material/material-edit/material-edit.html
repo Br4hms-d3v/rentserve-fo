@@ -1,4 +1,3 @@
-
 <div
   class="edit-material-page"
   [class.dark-mode]="isDarkMode"
@@ -7,12 +6,8 @@
   <!-- Breadcrumbs -->
   <tui-breadcrumbs class="page-breadcrumbs">
     @for (link of links; track link) {
-      <a
-        *tuiItem
-        tuiLink
-        [routerLink]="link.routerLink"
-      >
-        {{ link.caption }}
+      <a *tuiItem tuiLink [routerLink]="link.routerLink">
+        {{ link.caption | transloco }}
       </a>
     }
   </tui-breadcrumbs>
@@ -20,30 +15,37 @@
   <!-- Page heading -->
   <header class="page-header">
     <div class="header-content">
-      <span class="page-eyebrow">GESTION DU STOCK</span>
+      <span class="page-eyebrow">
+        {{ 'materialEdit.page.eyebrow' | transloco }}
+      </span>
 
-      <h1 class="page-title">{{ title }}</h1>
+      <h1 class="page-title">
+        {{ 'materialEdit.page.title' | transloco }}
+      </h1>
 
       <p class="page-description">
-        Modifiez les informations de votre matériel et gérez
-        sa disponibilité.
+        {{ 'materialEdit.page.description' | transloco }}
       </p>
     </div>
   </header>
 
   <!-- Form card -->
   <main class="content-wrapper">
-
     <section class="material-card">
 
       <div class="card-heading">
         <div class="card-icon">
-          <tui-icon icon="@tui.package" />
+          <tui-icon icon="@tui.package"></tui-icon>
         </div>
 
         <div>
-          <h2>Informations du matériel</h2>
-          <p>Renseignez les informations ci-dessous.</p>
+          <h2>
+            {{ 'materialEdit.card.title' | transloco }}
+          </h2>
+
+          <p>
+            {{ 'materialEdit.card.description' | transloco }}
+          </p>
         </div>
       </div>
 
@@ -58,7 +60,7 @@
         <!-- Category -->
         <div class="form-field">
           <label class="field-label">
-            Catégorie
+            {{ 'materialEdit.category.label' | transloco }}
             <span class="required">*</span>
           </label>
 
@@ -66,7 +68,7 @@
             <input
               #input
               tuiInput
-              placeholder="Sélectionnez une catégorie"
+              [placeholder]="'materialEdit.category.placeholder' | transloco"
               formControlName="category"
             />
 
@@ -82,20 +84,20 @@
 
             <ng-template #emptyCategory>
               <div class="empty-list">
-                Aucune catégorie trouvée.
+                {{ 'materialEdit.category.empty' | transloco }}
               </div>
             </ng-template>
           </tui-textfield>
 
           <span class="field-hint">
-            Sélectionnez la catégorie à laquelle appartient ce matériel.
+            {{ 'materialEdit.category.hint' | transloco }}
           </span>
         </div>
 
         <!-- Material name -->
         <div class="form-field">
           <label class="field-label">
-            Nom du matériel
+            {{ 'materialEdit.name.label' | transloco }}
             <span class="required">*</span>
           </label>
 
@@ -103,13 +105,13 @@
             <input
               tuiInput
               type="text"
-              placeholder="Ex. : Ordinateur portable"
+              [placeholder]="'materialEdit.name.placeholder' | transloco"
               formControlName="nameMaterial"
             />
           </tui-textfield>
 
           <span class="field-hint">
-            Indiquez un nom clair pour identifier le matériel.
+            {{ 'materialEdit.name.hint' | transloco }}
           </span>
         </div>
 
@@ -117,16 +119,16 @@
         <div class="availability-box">
           <div class="availability-content">
             <div class="availability-icon">
-              <tui-icon icon="@tui.globe" />
+              <tui-icon icon="@tui.globe"></tui-icon>
             </div>
 
             <div class="availability-text">
               <span class="availability-title">
-                Matériel disponible
+                {{ 'materialEdit.availability.title' | transloco }}
               </span>
 
               <span class="availability-description">
-                Autoriser la consultation de ce matériel par les utilisateurs.
+                {{ 'materialEdit.availability.description' | transloco }}
               </span>
             </div>
           </div>
@@ -148,7 +150,7 @@
             size="l"
             [routerLink]="'/material/all-materials'"
           >
-            Annuler
+            {{ 'materialEdit.actions.cancel' | transloco }}
           </button>
 
           <button
@@ -157,12 +159,12 @@
             appearance="primary"
             size="l"
           >
-            <tui-icon icon="@tui.check" />
-            Enregistrer les modifications
+            <tui-icon icon="@tui.check"></tui-icon>
+
+            {{ 'materialEdit.actions.save' | transloco }}
           </button>
 
         </div>
-
       </form>
     </section>
   </main>
@@ -171,7 +173,11 @@
 <!-- Notification -->
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Succès' : 'Erreur',
+    label: (
+      isSuccess()
+        ? 'materialEdit.notification.success'
+        : 'materialEdit.notification.error'
+    ) | transloco,
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -188,6 +194,6 @@
     appearance="secondary"
     (click)="show.set(false)"
   >
-    Fermer
+    {{ 'materialEdit.notification.close' | transloco }}
   </button>
 </ng-template>
