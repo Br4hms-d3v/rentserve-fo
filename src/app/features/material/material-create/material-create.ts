@@ -5,7 +5,7 @@ import {
   TuiDropdown,
   TuiFilterByInputPipe,
   TuiIcon,
-  TuiInput,
+  TuiInput, TuiLink,
   TuiNotification,
   TuiTextfield,
 } from '@taiga-ui/core';
@@ -34,6 +34,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
     TuiButton,
     TuiIcon,
     TuiNotification,
+    TuiLink,
   ],
   templateUrl: './material-create.html',
   styleUrl: './material-create.less',
