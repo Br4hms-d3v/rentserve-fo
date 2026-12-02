@@ -389,6 +389,57 @@
       "deleteError": "An error occurred while deleting the material."
     }
   },
+  "materialCreate": {
+    "title": "New material",
+    "description": "Add new material to your inventory by filling in the information below.",
+
+    "breadcrumbs": {
+      "home": "Home page",
+      "materials": "Materials list",
+      "create": "Create material"
+    },
+
+    "form": {
+      "title": "Material information",
+      "requiredInfo": "Fields marked with an asterisk are required."
+    },
+
+    "fields": {
+      "category": "Category",
+      "name": "Material name",
+      "available": "Make this material public",
+      "availableDescription": "Allow users to view this material."
+    },
+
+    "placeholders": {
+      "category": "Select a category",
+      "name": "E.g.: Laptop"
+    },
+
+    "emptyCategory": "No category found.",
+
+    "validation": {
+      "category": "Please select a category.",
+      "name": "Please enter the material name."
+    },
+
+    "actions": {
+      "reset": "Reset",
+      "save": "Save material",
+      "close": "Close"
+    },
+
+    "notifications": {
+      "successTitle": "Operation successful",
+      "errorTitle": "An error occurred",
+      "success": "The material has been successfully saved.",
+      "error": "An error occurred while saving the material."
+    },
+
+    "errors": {
+      "categories": "Unable to retrieve the category list."
+    }
+  },
   "userMaterialList": {
     "title": "Available equipment",
     "description": "Discover the equipment available for rent.",

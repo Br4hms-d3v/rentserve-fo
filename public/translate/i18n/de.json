@@ -389,6 +389,57 @@
       "deleteError": "Beim Löschen des Materials ist ein Fehler aufgetreten."
     }
   },
+  "materialCreate": {
+    "title": "Neues Material",
+    "description": "Fügen Sie Ihrem Inventar neues Material hinzu, indem Sie die folgenden Informationen ausfüllen.",
+
+    "breadcrumbs": {
+      "home": "Startseite",
+      "materials": "Materialliste",
+      "create": "Material erstellen"
+    },
+
+    "form": {
+      "title": "Materialinformationen",
+      "requiredInfo": "Mit einem Sternchen markierte Felder sind Pflichtfelder."
+    },
+
+    "fields": {
+      "category": "Kategorie",
+      "name": "Materialname",
+      "available": "Dieses Material öffentlich machen",
+      "availableDescription": "Benutzern erlauben, dieses Material anzusehen."
+    },
+
+    "placeholders": {
+      "category": "Kategorie auswählen",
+      "name": "Z. B.: Laptop"
+    },
+
+    "emptyCategory": "Keine Kategorie gefunden.",
+
+    "validation": {
+      "category": "Bitte wählen Sie eine Kategorie aus.",
+      "name": "Bitte geben Sie den Materialnamen ein."
+    },
+
+    "actions": {
+      "reset": "Zurücksetzen",
+      "save": "Material speichern",
+      "close": "Schließen"
+    },
+
+    "notifications": {
+      "successTitle": "Vorgang erfolgreich",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "success": "Das Material wurde erfolgreich gespeichert.",
+      "error": "Beim Speichern des Materials ist ein Fehler aufgetreten."
+    },
+
+    "errors": {
+      "categories": "Die Kategorienliste konnte nicht abgerufen werden."
+    }
+  },
   "userMaterialList": {
     "title": "Verfügbare Ausrüstung",
     "description": "Entdecken Sie die zur Vermietung angebotene Ausrüstung.",

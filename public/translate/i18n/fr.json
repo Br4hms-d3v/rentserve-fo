@@ -389,6 +389,57 @@
       "deleteError": "Une erreur est survenue lors de la suppression du matériel."
     }
   },
+  "materialCreate": {
+    "title": "Nouveau matériel",
+    "description": "Ajoutez un nouveau matériel à votre inventaire en renseignant les informations ci-dessous.",
+
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "materials": "Liste des matériels",
+      "create": "Créer un matériel"
+    },
+
+    "form": {
+      "title": "Informations du matériel",
+      "requiredInfo": "Les champs marqués d'un astérisque sont obligatoires."
+    },
+
+    "fields": {
+      "category": "Catégorie",
+      "name": "Nom du matériel",
+      "available": "Rendre ce matériel public",
+      "availableDescription": "Autoriser les utilisateurs à consulter ce matériel."
+    },
+
+    "placeholders": {
+      "category": "Sélectionner une catégorie",
+      "name": "Ex. : Ordinateur portable"
+    },
+
+    "emptyCategory": "Aucune catégorie trouvée.",
+
+    "validation": {
+      "category": "Veuillez sélectionner une catégorie.",
+      "name": "Veuillez renseigner le nom du matériel."
+    },
+
+    "actions": {
+      "reset": "Réinitialiser",
+      "save": "Enregistrer le matériel",
+      "close": "Fermer"
+    },
+
+    "notifications": {
+      "successTitle": "Opération réussie",
+      "errorTitle": "Une erreur est survenue",
+      "success": "Le matériel a été enregistré avec succès.",
+      "error": "Une erreur est survenue lors de l'enregistrement du matériel."
+    },
+
+    "errors": {
+      "categories": "Impossible de récupérer la liste des catégories."
+    }
+  },
   "userMaterialList": {
     "title": "Matériels disponibles",
     "description": "Découvrez les matériels proposés à la location.",

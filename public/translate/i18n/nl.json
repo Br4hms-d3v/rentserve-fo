@@ -389,6 +389,57 @@
       "deleteError": "Er is een fout opgetreden bij het verwijderen van het materiaal."
     }
   },
+  "materialCreate": {
+    "title": "Nieuw materiaal",
+    "description": "Voeg nieuw materiaal toe aan uw inventaris door de onderstaande gegevens in te vullen.",
+
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "materials": "Materialenlijst",
+      "create": "Materiaal aanmaken"
+    },
+
+    "form": {
+      "title": "Materiaalgegevens",
+      "requiredInfo": "Velden met een sterretje zijn verplicht."
+    },
+
+    "fields": {
+      "category": "Categorie",
+      "name": "Naam van het materiaal",
+      "available": "Dit materiaal openbaar maken",
+      "availableDescription": "Gebruikers toestaan dit materiaal te bekijken."
+    },
+
+    "placeholders": {
+      "category": "Selecteer een categorie",
+      "name": "Bijv.: Laptop"
+    },
+
+    "emptyCategory": "Geen categorie gevonden.",
+
+    "validation": {
+      "category": "Selecteer een categorie.",
+      "name": "Voer de naam van het materiaal in."
+    },
+
+    "actions": {
+      "reset": "Opnieuw instellen",
+      "save": "Materiaal opslaan",
+      "close": "Sluiten"
+    },
+
+    "notifications": {
+      "successTitle": "Bewerking geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "success": "Het materiaal is succesvol opgeslagen.",
+      "error": "Er is een fout opgetreden bij het opslaan van het materiaal."
+    },
+
+    "errors": {
+      "categories": "De categorielijst kan niet worden opgehaald."
+    }
+  },
   "userMaterialList": {
     "title": "Beschikbaar materiaal",
     "description": "Ontdek het materiaal dat te huur wordt aangeboden.",

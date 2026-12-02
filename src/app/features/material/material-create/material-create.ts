@@ -17,6 +17,7 @@ import { MaterialForm } from '../model/material-form';
 import { TuiBreadcrumbs, TuiDataListWrapper, TuiSwitch } from '@taiga-ui/kit';
 import { TuiItem } from '@taiga-ui/cdk';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-material-create',
@@ -34,6 +35,10 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
     TuiButton,
     TuiIcon,
     TuiNotification,
+<<<<<<< HEAD
+=======
+    TranslocoPipe,
+>>>>>>> 8d0eee2 (Translate the material create page into English, Dutch, and German)
     TuiLink,
   ],
   templateUrl: './material-create.html',
@@ -44,6 +49,7 @@ export class MaterialCreate implements OnInit {
   private themeService = inject(ThemeService);
   private readonly _categoryService = inject(CategoryService);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
@@ -56,15 +62,15 @@ export class MaterialCreate implements OnInit {
   // Breadcrumbs
   protected links = [
     {
-      caption: "Page d\'accueil",
+      key: 'materialCreate.breadcrumbs.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Liste materiels',
+      key: 'materialCreate.breadcrumbs.materials',
       routerLink: '/material/all-materials',
     },
     {
-      caption: 'Créer un materiel',
+      key: 'materialCreate.breadcrumbs.create',
       routerLink: '/material/create/new-material',
     },
   ];
@@ -88,6 +94,7 @@ export class MaterialCreate implements OnInit {
   ngOnInit() {
     this.getCategories();
     this.changeTheme();
+    this.changeLanguage();
   }
 
   private changeTheme(): void {
@@ -127,7 +134,9 @@ export class MaterialCreate implements OnInit {
       next: () => {
         this.isSuccess.set(true);
 
-        this.messageSuccess = 'Le matériel a été enregistré avec succès.';
+        this.messageSuccess = this.translocoService.translate(
+          'materialCreate.notifications.success',
+        );
 
         this.messageError = '';
 
@@ -144,12 +153,40 @@ export class MaterialCreate implements OnInit {
         this.isSuccess.set(false);
 
         this.messageError =
-          err.error?.message ?? "Une erreur est survenue lors de l'enregistrement du matériel.";
+          err.error?.message ??
+          this.translocoService.translate('materialCreate.notifications.error');
 
         this.messageSuccess = '';
 
         this.show.set(true);
       },
+    });
+  }
+
+  protected resetForm(): void {
+    this.newMaterialForm.reset({
+      category: '',
+      nameMaterial: '',
+      isAvailable: false,
+    });
+  }
+
+  private sortCategories(): void {
+    this.categoriesList.sort((a, b) => a.localeCompare(b, this.translocoService.getActiveLang()));
+  }
+
+  private updateTranslations(): void {
+    this.title = this.translocoService.translate('materialCreate.title');
+  }
+
+  private changeLanguage(): void {
+    this.updateTranslations();
+
+    this.translocoService.langChanges$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(() => {
+      this.updateTranslations();
+
+      // Re-sort categories according to active language
+      this.sortCategories();
     });
   }
 }
