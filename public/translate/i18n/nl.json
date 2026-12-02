@@ -457,5 +457,50 @@
       "materials": "Materiaal",
       "availableMaterials": "Beschikbaar materiaal"
     }
+  },
+  "favorList": {
+    "breadcrumb": {
+      "home": "Home",
+      "services": "Diensten"
+    },
+    "header": {
+      "title": "Dienstenlijst",
+      "description": "Bekijk en beheer de beschikbare diensten."
+    },
+    "search": {
+      "label": "Een dienst zoeken",
+      "placeholder": "Bijv.: IT, onderhoud..."
+    },
+    "sort": {
+      "label": "Sorteren op naam",
+      "ascending": "Sorteren op naam in oplopende volgorde",
+      "descending": "Sorteren op naam in aflopende volgorde"
+    },
+    "actions": {
+      "create": "Een dienst aanmaken",
+      "serviceActions": "Dienstacties",
+      "openActions": "Dienstacties openen",
+      "details": "Details bekijken",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "view": "Bekijken",
+      "viewElements": "Onderdelen van de dienst bekijken: {{name}}"
+    },
+    "empty": {
+      "title": "Geen diensten gevonden",
+      "search": "Er komen geen diensten overeen met uw zoekopdracht. Probeer een andere zoekterm of maak er een aan",
+      "available": "Er zijn momenteel geen diensten beschikbaar.",
+      "here": "hier"
+    },
+    "results": {
+      "service": "dienst",
+      "services": "diensten"
+    },
+    "pagination": {
+      "label": "Paginering van diensten"
+    },
+    "errors": {
+      "load": "Er is een fout opgetreden bij het laden van de diensten."
+    }
   }
 }

@@ -457,5 +457,50 @@
       "materials": "Material",
       "availableMaterials": "Verfügbare Ausrüstung"
     }
+  },
+  "favorList": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "services": "Dienstleistungen"
+    },
+    "header": {
+      "title": "Dienstleistungsliste",
+      "description": "Verwalten und überprüfen Sie die verfügbaren Dienstleistungen."
+    },
+    "search": {
+      "label": "Dienstleistung suchen",
+      "placeholder": "Z. B.: IT, Wartung..."
+    },
+    "sort": {
+      "label": "Nach Namen sortieren",
+      "ascending": "Nach Namen aufsteigend sortieren",
+      "descending": "Nach Namen absteigend sortieren"
+    },
+    "actions": {
+      "create": "Dienstleistung erstellen",
+      "serviceActions": "Dienstleistungsaktionen",
+      "openActions": "Dienstleistungsaktionen öffnen",
+      "details": "Details anzeigen",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "view": "Anzeigen",
+      "viewElements": "Elemente der Dienstleistung anzeigen: {{name}}"
+    },
+    "empty": {
+      "title": "Keine Dienstleistungen gefunden",
+      "search": "Keine Dienstleistungen entsprechen Ihrer Suche. Versuchen Sie einen anderen Suchbegriff oder erstellen Sie eine neue Dienstleistung",
+      "available": "Derzeit sind keine Dienstleistungen verfügbar.",
+      "here": "hier"
+    },
+    "results": {
+      "service": "Dienstleistung",
+      "services": "Dienstleistungen"
+    },
+    "pagination": {
+      "label": "Seitennummerierung der Dienstleistungen"
+    },
+    "errors": {
+      "load": "Beim Laden der Dienstleistungen ist ein Fehler aufgetreten."
+    }
   }
 }

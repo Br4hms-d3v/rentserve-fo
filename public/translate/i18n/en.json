@@ -457,5 +457,50 @@
       "materials": "Equipment",
       "availableMaterials": "Available equipment"
     }
+  },
+  "favorList": {
+    "breadcrumb": {
+      "home": "Home",
+      "services": "Services"
+    },
+    "header": {
+      "title": "Services list",
+      "description": "View and manage available services."
+    },
+    "search": {
+      "label": "Search for a service",
+      "placeholder": "E.g.: IT, maintenance..."
+    },
+    "sort": {
+      "label": "Sort by name",
+      "ascending": "Sort by name in ascending order",
+      "descending": "Sort by name in descending order"
+    },
+    "actions": {
+      "create": "Create a service",
+      "serviceActions": "Service actions",
+      "openActions": "Open service actions",
+      "details": "View details",
+      "edit": "Edit",
+      "delete": "Delete",
+      "view": "View",
+      "viewElements": "View service items: {{name}}"
+    },
+    "empty": {
+      "title": "No services found",
+      "search": "No services match your search. Try another term or create one",
+      "available": "No services are currently available.",
+      "here": "here"
+    },
+    "results": {
+      "service": "service",
+      "services": "services"
+    },
+    "pagination": {
+      "label": "Services pagination"
+    },
+    "errors": {
+      "load": "An error occurred while loading services."
+    }
   }
 }

@@ -457,5 +457,50 @@
       "materials": "Matériels",
       "availableMaterials": "Matériels disponibles"
     }
+  },
+  "favorList": {
+    "breadcrumb": {
+      "home": "Accueil",
+      "services": "Services"
+    },
+    "header": {
+      "title": "Liste des services",
+      "description": "Consultez et gérez les services disponibles."
+    },
+    "search": {
+      "label": "Rechercher un service",
+      "placeholder": "Ex. : Informatique, maintenance..."
+    },
+    "sort": {
+      "label": "Trier par nom",
+      "ascending": "Trier par nom croissant",
+      "descending": "Trier par nom décroissant"
+    },
+    "actions": {
+      "create": "Créer un service",
+      "serviceActions": "Actions du service",
+      "openActions": "Ouvrir les actions du service",
+      "details": "Consulter les détails",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "view": "Voir",
+      "viewElements": "Voir les éléments du service : {{name}}"
+    },
+    "empty": {
+      "title": "Aucun service trouvé",
+      "search": "Aucun service ne correspond à votre recherche. Essayez avec un autre terme ou créez-en un",
+      "available": "Aucun service n'est disponible pour le moment.",
+      "here": "ici"
+    },
+    "results": {
+      "service": "service",
+      "services": "services"
+    },
+    "pagination": {
+      "label": "Pagination des services"
+    },
+    "errors": {
+      "load": "Une erreur est survenue lors du chargement des services."
+    }
   }
 }
