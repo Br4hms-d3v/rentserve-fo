@@ -502,5 +502,50 @@
     "errors": {
       "load": "Une erreur est survenue lors du chargement des services."
     }
+  },
+  "favorCreate": {
+    "breadcrumb": {
+      "home": "Page d'accueil",
+      "services": "Liste des services",
+      "create": "Création du service"
+    },
+    "header": {
+      "eyebrow": "GESTION DES SERVICES",
+      "title": "Nouveau service",
+      "description": "Ajoutez un nouveau service en renseignant les informations nécessaires ci-dessous."
+    },
+    "form": {
+      "title": "Informations du service",
+      "description": "Les champs marqués sont obligatoires.",
+      "required": "Les champs marqués d'un astérisque sont obligatoires."
+    },
+    "fields": {
+      "category": "Catégorie",
+      "categoryPlaceholder": "Sélectionnez une catégorie",
+      "categoryEmpty": "Aucune catégorie trouvée.",
+      "name": "Nom du service",
+      "namePlaceholder": "Ex. : Assistance informatique",
+      "availability": "Rendre ce service public",
+      "availabilityDescription": "Autoriser les autres utilisateurs à consulter ce service."
+    },
+    "validation": {
+      "categoryRequired": "Veuillez sélectionner une catégorie.",
+      "nameRequired": "Veuillez renseigner le nom du service.",
+      "nameMaxLength": "Le nom du service ne doit pas dépasser 100 caractères."
+    },
+    "actions": {
+      "save": "Enregistrer le service",
+      "saving": "Enregistrement..."
+    },
+    "notification": {
+      "successTitle": "Opération réussie",
+      "errorTitle": "Une erreur est survenue",
+      "successMessage": "Votre service a été enregistré avec succès.",
+      "errorMessage": "Une erreur est survenue lors de l'enregistrement du service."
+    },
+    "errors": {
+      "categories": "Impossible de récupérer la liste des catégories.",
+      "invalidForm": "Veuillez remplir correctement tous les champs obligatoires."
+    }
   }
 }

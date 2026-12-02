@@ -1,4 +1,6 @@
+
 <div
+  *transloco="let t"
   class="newFavor-container"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
@@ -12,7 +14,7 @@
         tuiLink
         [routerLink]="link.routerLink"
       >
-        {{ link.caption }}
+        {{ t(link.caption) }}
       </a>
     }
   </tui-breadcrumbs>
@@ -20,16 +22,19 @@
   <!-- Page header -->
   <header class="page-header">
     <div class="header-content">
-      <span class="page-eyebrow">GESTION DES SERVICES</span>
+
+      <span class="page-eyebrow">
+        {{ t('favorCreate.header.eyebrow') }}
+      </span>
 
       <h1 class="titleCreateFavor">
-        {{ title }}
+        {{ t('favorCreate.header.title') }}
       </h1>
 
       <p class="page-description">
-        Ajoutez un nouveau service en renseignant les informations
-        nécessaires ci-dessous.
+        {{ t('favorCreate.header.description') }}
       </p>
+
     </div>
   </header>
 
@@ -38,15 +43,23 @@
 
     <section class="form-card">
 
+      <!-- Form header -->
       <div class="form-card-header">
+
         <div class="header-icon">
           <tui-icon icon="@tui.file-plus"></tui-icon>
         </div>
 
         <div>
-          <h2>Informations du service</h2>
-          <p>Les champs marqués sont obligatoires.</p>
+          <h2>
+            {{ t('favorCreate.form.title') }}
+          </h2>
+
+          <p>
+            {{ t('favorCreate.form.description') }}
+          </p>
         </div>
+
       </div>
 
       <div class="form-divider"></div>
@@ -60,8 +73,9 @@
 
         <!-- Category -->
         <div class="form-field">
+
           <label class="field-label" for="category">
-            Catégorie
+            {{ t('favorCreate.fields.category') }}
             <span class="required">*</span>
           </label>
 
@@ -72,7 +86,7 @@
               id="category"
               tuiInput
               formControlName="category"
-              placeholder="Sélectionnez une catégorie"
+              [placeholder]="t('favorCreate.fields.categoryPlaceholder')"
               autocomplete="off"
             />
 
@@ -88,7 +102,7 @@
 
             <ng-template #emptyCategory>
               <div class="empty-list">
-                Aucune catégorie trouvée.
+                {{ t('favorCreate.fields.categoryEmpty') }}
               </div>
             </ng-template>
 
@@ -99,16 +113,17 @@
             newFavorForm.controls.category.invalid
             ) {
             <span class="field-error">
-              Veuillez sélectionner une catégorie.
+              {{ t('favorCreate.validation.categoryRequired') }}
             </span>
           }
+
         </div>
 
         <!-- Service name -->
         <div class="form-field">
 
           <label class="field-label" for="nameFavor">
-            Nom du service
+            {{ t('favorCreate.fields.name') }}
             <span class="required">*</span>
           </label>
 
@@ -119,7 +134,7 @@
               tuiInput
               type="text"
               formControlName="nameFavor"
-              placeholder="Ex. : Assistance informatique"
+              [placeholder]="t('favorCreate.fields.namePlaceholder')"
             />
 
           </tui-textfield>
@@ -129,7 +144,15 @@
             newFavorForm.controls.nameFavor.invalid
             ) {
             <span class="field-error">
-              Veuillez renseigner le nom du service.
+
+              @if (newFavorForm.controls.nameFavor.hasError('required')) {
+                {{ t('favorCreate.validation.nameRequired') }}
+              }
+
+              @else if (newFavorForm.controls.nameFavor.hasError('maxlength')) {
+                {{ t('favorCreate.validation.nameMaxLength') }}
+              }
+
             </span>
           }
 
@@ -139,20 +162,22 @@
         <div class="availability-section">
 
           <div class="availability-info">
+
             <span class="availability-title">
-              Rendre ce service public
+              {{ t('favorCreate.fields.availability') }}
             </span>
 
             <span class="availability-description">
-              Autoriser les autres utilisateurs à consulter ce service.
+              {{ t('favorCreate.fields.availabilityDescription') }}
             </span>
+
           </div>
 
           <input
             tuiSwitch
             type="checkbox"
             formControlName="isAvailable"
-            aria-label="Rendre ce service public"
+            [attr.aria-label]="t('favorCreate.fields.availability')"
           />
 
         </div>
@@ -167,7 +192,11 @@
             size="l"
             [disabled]="isSubmitting"
           >
-            {{ isSubmitting ? 'Enregistrement...' : 'Enregistrer le service' }}
+            {{
+              isSubmitting
+                ? t('favorCreate.actions.saving')
+                : t('favorCreate.actions.save')
+            }}
           </button>
 
         </div>
@@ -176,9 +205,10 @@
 
     </section>
 
+    <!-- Form footer -->
     <p class="form-footer">
       <span class="required">*</span>
-      Les champs marqués d'un astérisque sont obligatoires.
+      {{ t('favorCreate.form.required') }}
     </p>
 
   </main>
@@ -188,7 +218,9 @@
 <!-- Notification -->
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Opération réussie' : 'Une erreur est survenue',
+    label: isSuccess()
+      ? translate('favorCreate.notification.successTitle')
+      : translate('favorCreate.notification.errorTitle'),
     autoClose: 5000,
     closable: true,
     appearance: isSuccess() ? 'positive' : 'negative'

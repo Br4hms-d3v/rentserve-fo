@@ -502,5 +502,50 @@
     "errors": {
       "load": "Er is een fout opgetreden bij het laden van de diensten."
     }
+  },
+  "favorCreate": {
+    "breadcrumb": {
+      "home": "Startpagina",
+      "services": "Dienstenlijst",
+      "create": "Dienst aanmaken"
+    },
+    "header": {
+      "eyebrow": "DIENSTENBEHEER",
+      "title": "Nieuwe dienst",
+      "description": "Voeg een nieuwe dienst toe door hieronder de nodige informatie in te vullen."
+    },
+    "form": {
+      "title": "Dienstinformatie",
+      "description": "Gemarkeerde velden zijn verplicht.",
+      "required": "Velden met een sterretje zijn verplicht."
+    },
+    "fields": {
+      "category": "Categorie",
+      "categoryPlaceholder": "Selecteer een categorie",
+      "categoryEmpty": "Geen categorie gevonden.",
+      "name": "Naam van de dienst",
+      "namePlaceholder": "Bijv.: IT-ondersteuning",
+      "availability": "Maak deze dienst openbaar",
+      "availabilityDescription": "Sta andere gebruikers toe deze dienst te bekijken."
+    },
+    "validation": {
+      "categoryRequired": "Selecteer een categorie.",
+      "nameRequired": "Vul de naam van de dienst in.",
+      "nameMaxLength": "De naam van de dienst mag maximaal 100 tekens bevatten."
+    },
+    "actions": {
+      "save": "Dienst opslaan",
+      "saving": "Opslaan..."
+    },
+    "notification": {
+      "successTitle": "Bewerking geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "successMessage": "Uw dienst is succesvol opgeslagen.",
+      "errorMessage": "Er is een fout opgetreden bij het opslaan van de dienst."
+    },
+    "errors": {
+      "categories": "De categorielijst kan niet worden opgehaald.",
+      "invalidForm": "Vul alle verplichte velden correct in."
+    }
   }
 }

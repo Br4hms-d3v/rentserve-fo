@@ -502,5 +502,50 @@
     "errors": {
       "load": "Beim Laden der Dienstleistungen ist ein Fehler aufgetreten."
     }
+  },
+  "favorCreate": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "services": "Dienstleistungen",
+      "create": "Dienstleistung erstellen"
+    },
+    "header": {
+      "eyebrow": "DIENSTLEISTUNGSVERWALTUNG",
+      "title": "Neue Dienstleistung",
+      "description": "Fügen Sie eine neue Dienstleistung hinzu, indem Sie die erforderlichen Informationen unten eingeben."
+    },
+    "form": {
+      "title": "Informationen zur Dienstleistung",
+      "description": "Gekennzeichnete Felder sind Pflichtfelder.",
+      "required": "Mit einem Sternchen gekennzeichnete Felder sind Pflichtfelder."
+    },
+    "fields": {
+      "category": "Kategorie",
+      "categoryPlaceholder": "Kategorie auswählen",
+      "categoryEmpty": "Keine Kategorie gefunden.",
+      "name": "Name der Dienstleistung",
+      "namePlaceholder": "Z. B.: IT-Unterstützung",
+      "availability": "Diese Dienstleistung öffentlich machen",
+      "availabilityDescription": "Anderen Benutzern erlauben, diese Dienstleistung anzusehen."
+    },
+    "validation": {
+      "categoryRequired": "Bitte wählen Sie eine Kategorie aus.",
+      "nameRequired": "Bitte geben Sie den Namen der Dienstleistung ein.",
+      "nameMaxLength": "Der Name der Dienstleistung darf höchstens 100 Zeichen enthalten."
+    },
+    "actions": {
+      "save": "Dienstleistung speichern",
+      "saving": "Speichern..."
+    },
+    "notification": {
+      "successTitle": "Vorgang erfolgreich",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "successMessage": "Ihre Dienstleistung wurde erfolgreich gespeichert.",
+      "errorMessage": "Beim Speichern der Dienstleistung ist ein Fehler aufgetreten."
+    },
+    "errors": {
+      "categories": "Die Kategorienliste konnte nicht abgerufen werden.",
+      "invalidForm": "Bitte füllen Sie alle Pflichtfelder korrekt aus."
+    }
   }
 }

@@ -502,5 +502,50 @@
     "errors": {
       "load": "An error occurred while loading services."
     }
+  },
+  "favorCreate": {
+    "breadcrumb": {
+      "home": "Home",
+      "services": "Services list",
+      "create": "Create service"
+    },
+    "header": {
+      "eyebrow": "SERVICE MANAGEMENT",
+      "title": "New service",
+      "description": "Add a new service by providing the necessary information below."
+    },
+    "form": {
+      "title": "Service information",
+      "description": "Marked fields are required.",
+      "required": "Fields marked with an asterisk are required."
+    },
+    "fields": {
+      "category": "Category",
+      "categoryPlaceholder": "Select a category",
+      "categoryEmpty": "No category found.",
+      "name": "Service name",
+      "namePlaceholder": "E.g.: IT support",
+      "availability": "Make this service public",
+      "availabilityDescription": "Allow other users to view this service."
+    },
+    "validation": {
+      "categoryRequired": "Please select a category.",
+      "nameRequired": "Please enter the service name.",
+      "nameMaxLength": "The service name must not exceed 100 characters."
+    },
+    "actions": {
+      "save": "Save service",
+      "saving": "Saving..."
+    },
+    "notification": {
+      "successTitle": "Operation successful",
+      "errorTitle": "An error occurred",
+      "successMessage": "Your service has been successfully saved.",
+      "errorMessage": "An error occurred while saving the service."
+    },
+    "errors": {
+      "categories": "Unable to retrieve the category list.",
+      "invalidForm": "Please correctly complete all required fields."
+    }
   }
 }
