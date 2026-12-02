@@ -35,10 +35,7 @@ import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
     TuiButton,
     TuiIcon,
     TuiNotification,
-<<<<<<< HEAD
-=======
     TranslocoPipe,
->>>>>>> 8d0eee2 (Translate the material create page into English, Dutch, and German)
     TuiLink,
   ],
   templateUrl: './material-create.html',
