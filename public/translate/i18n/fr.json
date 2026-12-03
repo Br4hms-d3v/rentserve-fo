@@ -549,6 +549,31 @@
       "maxLength": "Vous pouvez ajouter un maximum de {{ max }} images."
     }
   },
+  "userMaterialDelete": {
+    "title": "Supprimer mon matériel",
+    "subtitle": "Vous êtes sur le point de supprimer définitivement ce matériel.",
+    "warning": {
+      "title": "Avant de continuer",
+      "description": "Assurez-vous que vous êtes bien le propriétaire de ce matériel et que les informations associées sont correctes."
+    },
+    "information": {
+      "paragraph1": "Une fois la suppression confirmée, votre matériel sera retiré de votre espace RentServe et ne sera plus disponible à la location sur la plateforme.",
+      "paragraph2": "Cette action est définitive et ne pourra pas être annulée."
+    },
+    "thankYou": "Nous vous remercions d'avoir partagé votre matériel et d'avoir contribué à la communauté RentServe. Votre participation permet à chacun de découvrir et de louer facilement du matériel auprès d'autres utilisateurs.",
+    "actions": {
+      "back": "Retour",
+      "delete": "Supprimer définitivement",
+      "deleting": "Suppression en cours...",
+      "close": "Fermer"
+    },
+    "notification": {
+      "successTitle": "Suppression réussie",
+      "errorTitle": "Erreur de suppression",
+      "successMessage": "Votre matériel a été supprimé avec succès.",
+      "errorMessage": "Une erreur est survenue lors de la suppression de votre matériel. Veuillez réessayer."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Accueil",

@@ -549,6 +549,31 @@
       "maxLength": "U kunt maximaal {{ max }} afbeeldingen toevoegen."
     }
   },
+  "userMaterialDelete": {
+    "title": "Mijn materiaal verwijderen",
+    "subtitle": "U staat op het punt dit materiaal definitief te verwijderen.",
+    "warning": {
+      "title": "Voordat u verdergaat",
+      "description": "Controleer of u de eigenaar bent van dit materiaal en of de bijbehorende informatie correct is."
+    },
+    "information": {
+      "paragraph1": "Zodra de verwijdering is bevestigd, wordt uw materiaal uit uw RentServe-account verwijderd en is het niet langer beschikbaar voor verhuur op het platform.",
+      "paragraph2": "Deze actie is definitief en kan niet ongedaan worden gemaakt."
+    },
+    "thankYou": "Bedankt dat u uw materiaal hebt gedeeld en hebt bijgedragen aan de RentServe-community. Dankzij uw deelname kan iedereen gemakkelijk materiaal van andere gebruikers ontdekken en huren.",
+    "actions": {
+      "back": "Terug",
+      "delete": "Definitief verwijderen",
+      "deleting": "Bezig met verwijderen...",
+      "close": "Sluiten"
+    },
+    "notification": {
+      "successTitle": "Verwijderen geslaagd",
+      "errorTitle": "Fout bij het verwijderen",
+      "successMessage": "Uw materiaal is succesvol verwijderd.",
+      "errorMessage": "Er is een fout opgetreden bij het verwijderen van uw materiaal. Probeer het opnieuw."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",

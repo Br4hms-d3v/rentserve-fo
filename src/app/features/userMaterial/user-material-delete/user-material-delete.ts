@@ -5,10 +5,11 @@ import { TuiButton, TuiIcon, TuiNotificationTemplate } from '@taiga-ui/core';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { timer } from 'rxjs';
+import { TranslocoDirective } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-material-delete',
-  imports: [TuiButton, TuiNotificationTemplate, TuiIcon],
+  imports: [TuiButton, TuiNotificationTemplate, TuiIcon, TranslocoDirective],
   templateUrl: './user-material-delete.html',
   styleUrl: './user-material-delete.less',
 })
@@ -25,8 +26,6 @@ export class UserMaterialDelete implements OnInit {
   protected readonly isDeleting = signal(false);
 
   userMaterialId!: number;
-  protected messageError = '';
-  protected messageSuccess = '';
 
   ngOnInit(): void {
     const id = Number(this._route.snapshot.paramMap.get('id'));
@@ -52,16 +51,11 @@ export class UserMaterialDelete implements OnInit {
 
     this.isDeleting.set(true);
 
-    this.messageError = '';
-    this.messageSuccess = '';
-
     this._userMaterialService
       .deleteUserMaterial(this.userMaterialId)
       .pipe(takeUntilDestroyed(this._destroyRef))
       .subscribe({
         next: () => {
-          this.messageSuccess = 'Votre matériel a été supprimé avec succès.';
-
           this.isSuccess.set(true);
           this.isDeleting.set(false);
           this.show.set(true);
@@ -70,18 +64,18 @@ export class UserMaterialDelete implements OnInit {
           timer(2000)
             .pipe(takeUntilDestroyed(this._destroyRef))
             .subscribe(() => {
-              this._router.navigate(['/user-material', 'my-user-material']);
+              this._router.navigate([
+                '/user-material',
+                'my-user-material'
+              ]);
             });
         },
 
         error: () => {
-          this.messageError =
-            'Une erreur est survenue lors de la suppression de votre matériel. Veuillez réessayer.';
-
           this.isSuccess.set(false);
           this.isDeleting.set(false);
           this.show.set(true);
-        },
+        }
       });
   }
 

@@ -549,6 +549,31 @@
       "maxLength": "You can add a maximum of {{ max }} images."
     }
   },
+  "userMaterialDelete": {
+    "title": "Delete my equipment",
+    "subtitle": "You are about to permanently delete this equipment.",
+    "warning": {
+      "title": "Before continuing",
+      "description": "Make sure that you are the owner of this equipment and that the associated information is correct."
+    },
+    "information": {
+      "paragraph1": "Once the deletion is confirmed, your equipment will be removed from your RentServe account and will no longer be available for rent on the platform.",
+      "paragraph2": "This action is permanent and cannot be undone."
+    },
+    "thankYou": "Thank you for sharing your equipment and contributing to the RentServe community. Your participation allows everyone to easily discover and rent equipment from other users.",
+    "actions": {
+      "back": "Back",
+      "delete": "Delete permanently",
+      "deleting": "Deleting...",
+      "close": "Close"
+    },
+    "notification": {
+      "successTitle": "Successfully deleted",
+      "errorTitle": "Deletion error",
+      "successMessage": "Your equipment has been successfully deleted.",
+      "errorMessage": "An error occurred while deleting your equipment. Please try again."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",

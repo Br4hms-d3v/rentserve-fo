@@ -549,6 +549,31 @@
       "maxLength": "Sie können maximal {{ max }} Bilder hinzufügen."
     }
   },
+  "userMaterialDelete": {
+    "title": "Mein Material löschen",
+    "subtitle": "Sie sind dabei, dieses Material endgültig zu löschen.",
+    "warning": {
+      "title": "Bevor Sie fortfahren",
+      "description": "Vergewissern Sie sich, dass Sie der Eigentümer dieses Materials sind und dass die zugehörigen Informationen korrekt sind."
+    },
+    "information": {
+      "paragraph1": "Sobald die Löschung bestätigt wurde, wird Ihr Material aus Ihrem RentServe-Konto entfernt und steht auf der Plattform nicht mehr zur Vermietung zur Verfügung.",
+      "paragraph2": "Diese Aktion ist endgültig und kann nicht rückgängig gemacht werden."
+    },
+    "thankYou": "Vielen Dank, dass Sie Ihr Material geteilt und zur RentServe-Community beigetragen haben. Durch Ihre Teilnahme können alle ganz einfach Material von anderen Nutzern entdecken und mieten.",
+    "actions": {
+      "back": "Zurück",
+      "delete": "Endgültig löschen",
+      "deleting": "Wird gelöscht...",
+      "close": "Schließen"
+    },
+    "notification": {
+      "successTitle": "Erfolgreich gelöscht",
+      "errorTitle": "Fehler beim Löschen",
+      "successMessage": "Ihr Material wurde erfolgreich gelöscht.",
+      "errorMessage": "Beim Löschen Ihres Materials ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Startseite",

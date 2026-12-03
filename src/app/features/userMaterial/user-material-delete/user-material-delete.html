@@ -1,4 +1,5 @@
 <div
+  *transloco="let t"
   class="deleteUserMaterial-container"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
@@ -11,10 +12,10 @@
         <tui-icon icon="@tui.trash-2"></tui-icon>
       </div>
 
-      <h1>Supprimer mon matériel</h1>
+      <h1>{{ t('userMaterialDelete.title') }}</h1>
 
       <p class="subtitle">
-        Vous êtes sur le point de supprimer définitivement ce matériel.
+        {{ t('userMaterialDelete.subtitle') }}
       </p>
     </header>
 
@@ -25,24 +26,21 @@
         <tui-icon icon="@tui.info"></tui-icon>
 
         <div>
-          <h2>Avant de continuer</h2>
+          <h2>{{ t('userMaterialDelete.warning.title') }}</h2>
 
           <p>
-            Assurez-vous que vous êtes bien le propriétaire de ce matériel
-            et que les informations associées sont correctes.
+            {{ t('userMaterialDelete.warning.description') }}
           </p>
         </div>
       </div>
 
       <div class="information">
         <p>
-          Une fois la suppression confirmée, votre matériel sera retiré
-          de votre espace RentServe et ne sera plus disponible à la
-          location sur la plateforme.
+          {{ t('userMaterialDelete.information.paragraph1') }}
         </p>
 
         <p>
-          Cette action est définitive et ne pourra pas être annulée.
+          {{ t('userMaterialDelete.information.paragraph2') }}
         </p>
       </div>
 
@@ -50,10 +48,7 @@
         <tui-icon icon="@tui.heart"></tui-icon>
 
         <p>
-          Nous vous remercions d'avoir partagé votre matériel et
-          d'avoir contribué à la communauté RentServe.
-          Votre participation permet à chacun de découvrir et de
-          louer facilement du matériel auprès d'autres utilisateurs.
+          {{ t('userMaterialDelete.thankYou') }}
         </p>
       </div>
 
@@ -70,7 +65,7 @@
         (click)="goBack()"
       >
         <tui-icon icon="@tui.arrow-left"></tui-icon>
-        Retour
+        {{ t('userMaterialDelete.actions.back') }}
       </button>
 
       <button
@@ -83,7 +78,11 @@
       >
         <tui-icon icon="@tui.trash-2"></tui-icon>
 
-        {{ isDeleting() ? 'Suppression en cours...' : 'Supprimer définitivement' }}
+        {{
+          isDeleting()
+            ? t('userMaterialDelete.actions.deleting')
+            : t('userMaterialDelete.actions.delete')
+        }}
       </button>
 
     </footer>
@@ -93,8 +92,11 @@
 
 <!-- Notification -->
 <ng-template
+  *transloco="let t"
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Suppression réussie' : 'Erreur de suppression',
+    label: isSuccess()
+      ? t('userMaterialDelete.notification.successTitle')
+      : t('userMaterialDelete.notification.errorTitle'),
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -102,7 +104,10 @@
   [(tuiNotification)]="show"
 >
   <span tuiSubtitle>
-    {{ messageSuccess || messageError }}
+    {{ isSuccess()
+    ? t('userMaterialDelete.notification.successMessage')
+    : t('userMaterialDelete.notification.errorMessage')
+    }}
   </span>
 
   <button
@@ -111,6 +116,6 @@
     appearance="secondary"
     (click)="show.set(false)"
   >
-    Fermer
+    {{ t('userMaterialDelete.actions.close') }}
   </button>
 </ng-template>
