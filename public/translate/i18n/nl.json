@@ -490,6 +490,65 @@
       "description": "De informatie over dit materiaal is niet beschikbaar."
     }
   },
+  "userMaterialCreate": {
+    "title": "Mijn materiaal toevoegen",
+    "description": "Voeg materiaal toe aan uw inventaris en stel de kenmerken ervan in.",
+    "sections": {
+      "general": {
+        "title": "Algemene informatie",
+        "description": "Identificeer het materiaal dat u wilt toevoegen."
+      },
+      "characteristics": {
+        "title": "Materiaalkenmerken",
+        "description": "Stel de staat, prijs en beschikbaarheid in."
+      },
+      "pictures": {
+        "title": "Foto's van het materiaal",
+        "description": "Voeg afbeeldingen toe om uw materiaal te presenteren."
+      }
+    },
+    "fields": {
+      "material": "Naam van het materiaal *",
+      "materialPlaceholder": "Zoek of selecteer materiaal",
+      "noMaterial": "Geen materiaal gevonden.",
+      "description": "Beschrijving *",
+      "descriptionPlaceholder": "Beschrijf uw materiaal, de kenmerken of de gebruiksvoorwaarden...",
+      "descriptionHint": "Voeg een duidelijke beschrijving toe zodat gebruikers uw materiaal beter begrijpen.",
+      "state": "Staat van het materiaal *",
+      "statePlaceholder": "Selecteer een staat",
+      "price": "Prijs per uur *",
+      "priceHint": "Uurtarief voor verhuur.",
+      "availability": "Beschikbaarheid",
+      "availabilityDescription": "Verhuur toestaan",
+      "available": "Beschikbaar",
+      "unavailable": "Niet beschikbaar"
+    },
+    "pictures": {
+      "title": "Foto's toevoegen",
+      "description": "Selecteer maximaal 6 afbeeldingen in een formaat dat door uw browser wordt ondersteund.",
+      "maxFiles": "U kunt maximaal {{ max }} afbeeldingen toevoegen."
+    },
+    "required": "* Verplichte velden",
+    "buttons": {
+      "back": "Terug",
+      "reset": "Opnieuw instellen",
+      "submit": "Materiaal toevoegen"
+    },
+    "notifications": {
+      "success": "Succes",
+      "error": "Fout",
+      "materialsLoadError": "De materiaallijst kan niet worden opgehaald.",
+      "requiredFields": "Vul alle verplichte velden in.",
+      "selectMaterial": "Selecteer materiaal uit de lijst.",
+      "createSuccess": "Uw materiaal is succesvol toegevoegd.",
+      "createError": "Er is een fout opgetreden bij het aanmaken van het materiaal."
+    },
+    "validation": {
+      "required": "Dit veld is verplicht.",
+      "min": "De minimaal toegestane waarde is {{ min }}.",
+      "maxLength": "U kunt maximaal {{ max }} afbeeldingen toevoegen."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",
@@ -671,5 +730,10 @@
       "service": "Dienst",
       "list": "Dienstenlijst"
     }
+  },
+  "states": {
+    "GOOD_STATE": "Goede staat",
+    "BAD_STATE": "Slechte staat",
+    "DAMAGED_STATE": "Beschadigd"
   }
 }

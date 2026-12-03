@@ -490,6 +490,65 @@
       "description": "The information for this equipment is not available."
     }
   },
+  "userMaterialCreate": {
+    "title": "Add my equipment",
+    "description": "Add equipment to your inventory and define its characteristics.",
+    "sections": {
+      "general": {
+        "title": "General information",
+        "description": "Identify the equipment you want to add."
+      },
+      "characteristics": {
+        "title": "Equipment characteristics",
+        "description": "Define its condition, price and availability."
+      },
+      "pictures": {
+        "title": "Equipment photos",
+        "description": "Add images to showcase your equipment."
+      }
+    },
+    "fields": {
+      "material": "Equipment name *",
+      "materialPlaceholder": "Search or select equipment",
+      "noMaterial": "No equipment found.",
+      "description": "Description *",
+      "descriptionPlaceholder": "Describe your equipment, its features or conditions of use...",
+      "descriptionHint": "Add a clear description to help users better understand your equipment.",
+      "state": "Equipment condition *",
+      "statePlaceholder": "Select a condition",
+      "price": "Price per hour *",
+      "priceHint": "Hourly rental rate.",
+      "availability": "Availability",
+      "availabilityDescription": "Allow rentals",
+      "available": "Available",
+      "unavailable": "Unavailable"
+    },
+    "pictures": {
+      "title": "Add photos",
+      "description": "Select up to 6 images in a format supported by your browser.",
+      "maxFiles": "You can add a maximum of {{ max }} images."
+    },
+    "required": "* Required fields",
+    "buttons": {
+      "back": "Back",
+      "reset": "Reset",
+      "submit": "Add equipment"
+    },
+    "notifications": {
+      "success": "Success",
+      "error": "Error",
+      "materialsLoadError": "Unable to retrieve the equipment list.",
+      "requiredFields": "Please fill in all required fields.",
+      "selectMaterial": "Please select equipment from the list.",
+      "createSuccess": "Your equipment has been successfully added.",
+      "createError": "An error occurred while creating the equipment."
+    },
+    "validation": {
+      "required": "This field is required.",
+      "min": "The minimum allowed value is {{ min }}.",
+      "maxLength": "You can add a maximum of {{ max }} images."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",
@@ -671,5 +730,10 @@
       "service": "Service",
       "list": "Services list"
     }
+  },
+  "states": {
+    "GOOD_STATE": "Good condition",
+    "BAD_STATE": "Poor condition",
+    "DAMAGED_STATE": "Damaged"
   }
 }

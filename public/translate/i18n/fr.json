@@ -490,6 +490,65 @@
       "description": "Les informations de ce matériel ne sont pas disponibles."
     }
   },
+  "userMaterialCreate": {
+    "title": "Ajouter mon matériel",
+    "description": "Ajoutez un équipement à votre inventaire et définissez ses caractéristiques.",
+    "sections": {
+      "general": {
+        "title": "Informations générales",
+        "description": "Identifiez le matériel que vous souhaitez ajouter."
+      },
+      "characteristics": {
+        "title": "Caractéristiques du matériel",
+        "description": "Définissez son état, son tarif et sa disponibilité."
+      },
+      "pictures": {
+        "title": "Photos du matériel",
+        "description": "Ajoutez des images pour présenter votre équipement."
+      }
+    },
+    "fields": {
+      "material": "Nom du matériel *",
+      "materialPlaceholder": "Rechercher ou sélectionner un matériel",
+      "noMaterial": "Aucun matériel trouvé.",
+      "description": "Description *",
+      "descriptionPlaceholder": "Décrivez votre matériel, ses caractéristiques ou ses conditions d'utilisation...",
+      "descriptionHint": "Ajoutez une description claire pour aider les utilisateurs à mieux comprendre votre matériel.",
+      "state": "État du matériel *",
+      "statePlaceholder": "Sélectionner un état",
+      "price": "Prix par heure *",
+      "priceHint": "Tarif horaire de location.",
+      "availability": "Disponibilité",
+      "availabilityDescription": "Autoriser la location",
+      "available": "Disponible",
+      "unavailable": "Indisponible"
+    },
+    "pictures": {
+      "title": "Ajouter des photos",
+      "description": "Sélectionnez jusqu'à 6 images au format accepté par votre navigateur.",
+      "maxFiles": "Vous pouvez ajouter un maximum de {{ max }} images."
+    },
+    "required": "* Champs obligatoires",
+    "buttons": {
+      "back": "Retour",
+      "reset": "Réinitialiser",
+      "submit": "Ajouter le matériel"
+    },
+    "notifications": {
+      "success": "Succès",
+      "error": "Erreur",
+      "materialsLoadError": "Impossible de récupérer la liste des matériels.",
+      "requiredFields": "Veuillez renseigner tous les champs obligatoires.",
+      "selectMaterial": "Veuillez sélectionner un matériel dans la liste.",
+      "createSuccess": "Votre matériel a été ajouté avec succès.",
+      "createError": "Une erreur est survenue lors de la création du matériel."
+    },
+    "validation": {
+      "required": "Ce champ est obligatoire.",
+      "min": "La valeur minimale autorisée est de {{ min }}.",
+      "maxLength": "Vous pouvez ajouter un maximum de {{ max }} images."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Accueil",
@@ -671,5 +730,10 @@
       "service": "Service",
       "list": "Liste des services"
     }
+  },
+  "states": {
+    "GOOD_STATE": "Bon état",
+    "BAD_STATE": "Mauvais état",
+    "DAMAGED_STATE": "Endommagé"
   }
 }

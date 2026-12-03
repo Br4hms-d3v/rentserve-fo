@@ -490,6 +490,65 @@
       "description": "Die Informationen zu diesem Gerät sind nicht verfügbar."
     }
   },
+  "userMaterialCreate": {
+    "title": "Mein Gerät hinzufügen",
+    "description": "Fügen Sie ein Gerät zu Ihrem Inventar hinzu und legen Sie seine Eigenschaften fest.",
+    "sections": {
+      "general": {
+        "title": "Allgemeine Informationen",
+        "description": "Identifizieren Sie das Gerät, das Sie hinzufügen möchten."
+      },
+      "characteristics": {
+        "title": "Geräteeigenschaften",
+        "description": "Legen Sie Zustand, Preis und Verfügbarkeit fest."
+      },
+      "pictures": {
+        "title": "Gerätefotos",
+        "description": "Fügen Sie Bilder hinzu, um Ihr Gerät zu präsentieren."
+      }
+    },
+    "fields": {
+      "material": "Gerätename *",
+      "materialPlaceholder": "Gerät suchen oder auswählen",
+      "noMaterial": "Kein Gerät gefunden.",
+      "description": "Beschreibung *",
+      "descriptionPlaceholder": "Beschreiben Sie Ihr Gerät, seine Eigenschaften oder Nutzungsbedingungen...",
+      "descriptionHint": "Fügen Sie eine klare Beschreibung hinzu, damit Benutzer Ihr Gerät besser verstehen.",
+      "state": "Gerätezustand *",
+      "statePlaceholder": "Zustand auswählen",
+      "price": "Preis pro Stunde *",
+      "priceHint": "Stündlicher Mietpreis.",
+      "availability": "Verfügbarkeit",
+      "availabilityDescription": "Vermietung ermöglichen",
+      "available": "Verfügbar",
+      "unavailable": "Nicht verfügbar"
+    },
+    "pictures": {
+      "title": "Fotos hinzufügen",
+      "description": "Wählen Sie bis zu 6 Bilder in einem von Ihrem Browser unterstützten Format aus.",
+      "maxFiles": "Sie können maximal {{ max }} Bilder hinzufügen."
+    },
+    "required": "* Pflichtfelder",
+    "buttons": {
+      "back": "Zurück",
+      "reset": "Zurücksetzen",
+      "submit": "Gerät hinzufügen"
+    },
+    "notifications": {
+      "success": "Erfolg",
+      "error": "Fehler",
+      "materialsLoadError": "Die Geräteliste konnte nicht abgerufen werden.",
+      "requiredFields": "Bitte füllen Sie alle Pflichtfelder aus.",
+      "selectMaterial": "Bitte wählen Sie ein Gerät aus der Liste aus.",
+      "createSuccess": "Ihr Gerät wurde erfolgreich hinzugefügt.",
+      "createError": "Beim Erstellen des Geräts ist ein Fehler aufgetreten."
+    },
+    "validation": {
+      "required": "Dieses Feld ist erforderlich.",
+      "min": "Der zulässige Mindestwert beträgt {{ min }}.",
+      "maxLength": "Sie können maximal {{ max }} Bilder hinzufügen."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Startseite",
@@ -671,5 +730,10 @@
       "service": "Dienst",
       "list": "Diensteliste"
     }
+  },
+  "states": {
+    "GOOD_STATE": "Guter Zustand",
+    "BAD_STATE": "Schlechter Zustand",
+    "DAMAGED_STATE": "Beschädigt"
   }
 }
