@@ -625,6 +625,59 @@
       "loadError": "De materiaalgegevens kunnen niet worden opgehaald."
     }
   },
+  "userMaterialReturn": {
+    "title": "Materiaal retourneren",
+    "description": "Vul de informatie in over het retourneren van het materiaal dat aan u ter beschikking is gesteld.",
+    "verification": {
+      "title": "Controles vóór bevestiging",
+      "description": "Controleer voordat u de retour registreert of de volgende punten zijn nagekeken.",
+      "complete": {
+        "title": "Compleet materiaal",
+        "description": "Controleer of alle onderdelen en accessoires die bij het materiaal zijn geleverd aanwezig zijn."
+      },
+      "condition": {
+        "title": "Staat van het materiaal",
+        "description": "Controleer of het materiaal geen schade of tekenen van slijtage vertoont."
+      },
+      "documents": {
+        "title": "Complete documenten",
+        "description": "Controleer of alle benodigde documenten aanwezig en correct ingevuld zijn."
+      },
+      "warning": "Meld eventuele afwijkingen voordat u de retour van het materiaal bevestigt."
+    },
+    "form": {
+      "title": "Retourinformatie",
+      "description": "Vul onderstaande informatie in om de retour van het materiaal af te ronden.",
+      "required": "Verplichte velden"
+    },
+    "fields": {
+      "availability": {
+        "label": "Beschikbaarheid van het materiaal",
+        "available": "Beschikbaar",
+        "unavailable": "Niet beschikbaar",
+        "hint": "Geef aan of het materiaal opnieuw gebruikt kan worden."
+      },
+      "state": {
+        "label": "Staat van het materiaal",
+        "placeholder": "Selecteer een staat",
+        "required": "Selecteer de staat van het materiaal."
+      }
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "save": "Retour registreren",
+      "close": "Sluiten"
+    },
+    "validation": {
+      "requiredFields": "Vul alle verplichte velden in.",
+      "invalidId": "Het betreffende materiaal kan niet worden geïdentificeerd."
+    },
+    "notification": {
+      "title": "Materiaal retourneren",
+      "success": "De retour van het materiaal is succesvol geregistreerd.",
+      "error": "Er is een fout opgetreden bij het bijwerken van het materiaal. Probeer het opnieuw."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",

@@ -625,6 +625,59 @@
       "loadError": "Unable to retrieve the equipment information."
     }
   },
+  "userMaterialReturn": {
+    "title": "Equipment return",
+    "description": "Provide the information regarding the return of the equipment made available to you.",
+    "verification": {
+      "title": "Checks before confirmation",
+      "description": "Before registering the return, please make sure that the following points have been checked.",
+      "complete": {
+        "title": "Complete equipment",
+        "description": "Check that all items and accessories supplied with the equipment are present."
+      },
+      "condition": {
+        "title": "Equipment condition",
+        "description": "Make sure that the equipment has no damage or signs of deterioration."
+      },
+      "documents": {
+        "title": "Complete documents",
+        "description": "Check that all required documents are present and correctly completed."
+      },
+      "warning": "If you notice any issue, please report it before confirming the equipment return."
+    },
+    "form": {
+      "title": "Return information",
+      "description": "Complete the information below to finalize the equipment return.",
+      "required": "Required fields"
+    },
+    "fields": {
+      "availability": {
+        "label": "Equipment availability",
+        "available": "Available",
+        "unavailable": "Unavailable",
+        "hint": "Indicate whether the equipment can be used again."
+      },
+      "state": {
+        "label": "Equipment condition",
+        "placeholder": "Select a condition",
+        "required": "Please select the equipment condition."
+      }
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "save": "Register return",
+      "close": "Close"
+    },
+    "validation": {
+      "requiredFields": "Please complete all required fields.",
+      "invalidId": "Unable to identify the relevant equipment."
+    },
+    "notification": {
+      "title": "Equipment return",
+      "success": "The equipment return has been successfully registered.",
+      "error": "An error occurred while updating the equipment. Please try again."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",

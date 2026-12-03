@@ -625,6 +625,59 @@
       "loadError": "Die Materialinformationen konnten nicht abgerufen werden."
     }
   },
+  "userMaterialReturn": {
+    "title": "Materialrückgabe",
+    "description": "Geben Sie die Informationen zur Rückgabe des Ihnen zur Verfügung gestellten Materials ein.",
+    "verification": {
+      "title": "Prüfungen vor der Bestätigung",
+      "description": "Bitte stellen Sie vor der Registrierung der Rückgabe sicher, dass die folgenden Punkte überprüft wurden.",
+      "complete": {
+        "title": "Vollständiges Material",
+        "description": "Überprüfen Sie, ob alle mit dem Material gelieferten Teile und Zubehörteile vorhanden sind."
+      },
+      "condition": {
+        "title": "Zustand des Materials",
+        "description": "Stellen Sie sicher, dass das Material keine Schäden oder Abnutzungserscheinungen aufweist."
+      },
+      "documents": {
+        "title": "Vollständige Dokumente",
+        "description": "Überprüfen Sie, ob alle erforderlichen Dokumente vorhanden und korrekt ausgefüllt sind."
+      },
+      "warning": "Melden Sie eventuelle Auffälligkeiten, bevor Sie die Rückgabe des Materials bestätigen."
+    },
+    "form": {
+      "title": "Rückgabeinformationen",
+      "description": "Füllen Sie die folgenden Informationen aus, um die Rückgabe des Materials abzuschließen.",
+      "required": "Pflichtfelder"
+    },
+    "fields": {
+      "availability": {
+        "label": "Verfügbarkeit des Materials",
+        "available": "Verfügbar",
+        "unavailable": "Nicht verfügbar",
+        "hint": "Geben Sie an, ob das Material erneut verwendet werden kann."
+      },
+      "state": {
+        "label": "Zustand des Materials",
+        "placeholder": "Zustand auswählen",
+        "required": "Bitte wählen Sie den Zustand des Materials aus."
+      }
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "save": "Rückgabe registrieren",
+      "close": "Schließen"
+    },
+    "validation": {
+      "requiredFields": "Bitte füllen Sie alle Pflichtfelder aus.",
+      "invalidId": "Das betreffende Material kann nicht identifiziert werden."
+    },
+    "notification": {
+      "title": "Materialrückgabe",
+      "success": "Die Rückgabe des Materials wurde erfolgreich registriert.",
+      "error": "Beim Aktualisieren des Materials ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Startseite",
@@ -808,6 +861,7 @@
     }
   },
   "states": {
+    "STATE": "État",
     "GOOD_STATE": "Guter Zustand",
     "BAD_STATE": "Schlechter Zustand",
     "DAMAGED_STATE": "Beschädigt"

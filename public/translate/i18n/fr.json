@@ -625,6 +625,59 @@
       "loadError": "Impossible de récupérer les informations du matériel."
     }
   },
+  "userMaterialReturn": {
+    "title": "Retour du matériel",
+    "description": "Renseignez les informations relatives au retour du matériel mis à votre disposition.",
+    "verification": {
+      "title": "Vérifications avant validation",
+      "description": "Avant d'enregistrer le retour, veuillez vous assurer que les points suivants ont été vérifiés.",
+      "complete": {
+        "title": "Matériel complet",
+        "description": "Vérifiez que tous les éléments et accessoires fournis avec le matériel sont présents."
+      },
+      "condition": {
+        "title": "État du matériel",
+        "description": "Assurez-vous que le matériel ne présente aucun dommage ni signe de détérioration."
+      },
+      "documents": {
+        "title": "Documents complets",
+        "description": "Vérifiez que tous les documents nécessaires sont présents et correctement renseignés."
+      },
+      "warning": "En cas d'anomalie, veuillez la signaler avant de valider le retour du matériel."
+    },
+    "form": {
+      "title": "Informations du retour",
+      "description": "Complétez les informations ci-dessous pour finaliser le retour du matériel.",
+      "required": "Champs obligatoires"
+    },
+    "fields": {
+      "availability": {
+        "label": "Disponibilité du matériel",
+        "available": "Disponible",
+        "unavailable": "Indisponible",
+        "hint": "Indiquez si le matériel peut être réutilisé."
+      },
+      "state": {
+        "label": "État du matériel",
+        "placeholder": "Sélectionner un état",
+        "required": "Veuillez sélectionner un état du matériel."
+      }
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "save": "Enregistrer le retour",
+      "close": "Fermer"
+    },
+    "validation": {
+      "requiredFields": "Veuillez renseigner tous les champs obligatoires.",
+      "invalidId": "Impossible d'identifier le matériel concerné."
+    },
+    "notification": {
+      "title": "Retour du matériel",
+      "success": "Le retour du matériel a bien été enregistré.",
+      "error": "Une erreur est survenue lors de la mise à jour du matériel. Veuillez réessayer."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Accueil",
