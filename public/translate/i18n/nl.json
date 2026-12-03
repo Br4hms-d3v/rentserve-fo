@@ -547,5 +547,45 @@
       "categories": "De categorielijst kan niet worden opgehaald.",
       "invalidForm": "Vul alle verplichte velden correct in."
     }
+  },
+  "common": {
+    "home": "Startpagina",
+    "cancel": "Annuleren",
+    "success": "Succes",
+    "error": "Fout",
+    "close": "Sluiten"
+  },
+  "favorEdit": {
+    "title": "Wijzigen",
+    "description": "Wijzig de informatie en zichtbaarheidsinstellingen van uw dienst.",
+    "breadcrumb": {
+      "list": "Lijst met diensten",
+      "edit": "Dienst wijzigen"
+    },
+    "information": {
+      "title": "Dienstinformatie",
+      "subtitle": "Vul de informatie van uw dienst in."
+    },
+    "fields": {
+      "category": "Categorie",
+      "categoryPlaceholder": "Selecteer een categorie",
+      "noCategory": "Geen categorie gevonden.",
+      "serviceName": "Naam van de dienst",
+      "serviceNamePlaceholder": "Bijv.: Webontwikkeling"
+    },
+    "visibility": {
+      "title": "Zichtbaarheid van de dienst",
+      "description": "Schakel deze optie in om uw dienst toegankelijk te maken voor andere gebruikers.",
+      "ariaLabel": "De dienst openbaar maken"
+    },
+    "actions": {
+      "save": "Wijzigingen opslaan"
+    },
+    "notifications": {
+      "registrationError": "Registratiefout",
+      "validationError": "Controleer de verplichte velden van het formulier.",
+      "updateSuccess": "De wijzigingen zijn succesvol opgeslagen.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van de dienst."
+    }
   }
 }

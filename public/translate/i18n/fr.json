@@ -547,5 +547,45 @@
       "categories": "Impossible de récupérer la liste des catégories.",
       "invalidForm": "Veuillez remplir correctement tous les champs obligatoires."
     }
+  },
+  "common": {
+    "home": "Page d'accueil",
+    "cancel": "Annuler",
+    "success": "Succès",
+    "error": "Erreur",
+    "close": "Fermer"
+  },
+  "favorEdit": {
+    "title": "Modification",
+    "description": "Modifiez les informations et les paramètres de visibilité de votre service.",
+    "breadcrumb": {
+      "list": "Liste des services",
+      "edit": "Modification du service"
+    },
+    "information": {
+      "title": "Informations du service",
+      "subtitle": "Renseignez les informations de votre service."
+    },
+    "fields": {
+      "category": "Catégorie",
+      "categoryPlaceholder": "Sélectionner une catégorie",
+      "noCategory": "Aucune catégorie trouvée.",
+      "serviceName": "Nom du service",
+      "serviceNamePlaceholder": "Ex. : Développement web"
+    },
+    "visibility": {
+      "title": "Visibilité du service",
+      "description": "Activez cette option pour rendre votre service accessible aux autres utilisateurs.",
+      "ariaLabel": "Rendre le service public"
+    },
+    "actions": {
+      "save": "Enregistrer les modifications"
+    },
+    "notifications": {
+      "registrationError": "Erreur d'inscription",
+      "validationError": "Veuillez vérifier les champs obligatoires du formulaire.",
+      "updateSuccess": "Les modifications ont été enregistrées avec succès.",
+      "updateError": "Une erreur est survenue lors de la modification du service."
+    }
   }
 }

@@ -547,5 +547,45 @@
       "categories": "Unable to retrieve the category list.",
       "invalidForm": "Please correctly complete all required fields."
     }
+  },
+  "common": {
+    "home": "Home",
+    "cancel": "Cancel",
+    "success": "Success",
+    "error": "Error",
+    "close": "Close"
+  },
+  "favorEdit": {
+    "title": "Edit",
+    "description": "Modify your service information and visibility settings.",
+    "breadcrumb": {
+      "list": "Services list",
+      "edit": "Edit service"
+    },
+    "information": {
+      "title": "Service information",
+      "subtitle": "Enter your service information."
+    },
+    "fields": {
+      "category": "Category",
+      "categoryPlaceholder": "Select a category",
+      "noCategory": "No category found.",
+      "serviceName": "Service name",
+      "serviceNamePlaceholder": "E.g.: Web development"
+    },
+    "visibility": {
+      "title": "Service visibility",
+      "description": "Enable this option to make your service accessible to other users.",
+      "ariaLabel": "Make the service public"
+    },
+    "actions": {
+      "save": "Save changes"
+    },
+    "notifications": {
+      "registrationError": "Registration error",
+      "validationError": "Please check the required form fields.",
+      "updateSuccess": "Changes have been saved successfully.",
+      "updateError": "An error occurred while updating the service."
+    }
   }
 }

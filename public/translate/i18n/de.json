@@ -547,5 +547,45 @@
       "categories": "Die Kategorienliste konnte nicht abgerufen werden.",
       "invalidForm": "Bitte füllen Sie alle Pflichtfelder korrekt aus."
     }
+  },
+  "common": {
+    "home": "Startseite",
+    "cancel": "Abbrechen",
+    "success": "Erfolg",
+    "error": "Fehler",
+    "close": "Schließen"
+  },
+  "favorEdit": {
+    "title": "Bearbeiten",
+    "description": "Bearbeiten Sie die Informationen und Sichtbarkeitseinstellungen Ihres Dienstes.",
+    "breadcrumb": {
+      "list": "Diensteliste",
+      "edit": "Dienst bearbeiten"
+    },
+    "information": {
+      "title": "Dienstinformationen",
+      "subtitle": "Geben Sie die Informationen zu Ihrem Dienst ein."
+    },
+    "fields": {
+      "category": "Kategorie",
+      "categoryPlaceholder": "Kategorie auswählen",
+      "noCategory": "Keine Kategorie gefunden.",
+      "serviceName": "Dienstname",
+      "serviceNamePlaceholder": "Z. B.: Webentwicklung"
+    },
+    "visibility": {
+      "title": "Sichtbarkeit des Dienstes",
+      "description": "Aktivieren Sie diese Option, damit Ihr Dienst für andere Benutzer zugänglich ist.",
+      "ariaLabel": "Dienst öffentlich machen"
+    },
+    "actions": {
+      "save": "Änderungen speichern"
+    },
+    "notifications": {
+      "registrationError": "Registrierungsfehler",
+      "validationError": "Bitte überprüfen Sie die Pflichtfelder des Formulars.",
+      "updateSuccess": "Die Änderungen wurden erfolgreich gespeichert.",
+      "updateError": "Beim Bearbeiten des Dienstes ist ein Fehler aufgetreten."
+    }
   }
 }
