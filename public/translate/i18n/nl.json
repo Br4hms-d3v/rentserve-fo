@@ -608,5 +608,36 @@
       "services": "Dienstenlijst",
       "delete": "Dienst verwijderen"
     }
+  },
+  "userFavorList": {
+    "title": "Dienstenlijst",
+    "description": "Ontdek de diensten van onze dienstverleners en vind de dienst die aan uw behoeften voldoet.",
+    "results": {
+      "one": "{{ count }} beschikbare dienst",
+      "other": "{{ count }} beschikbare diensten"
+    },
+    "sort": {
+      "ascending": "Prijs oplopend",
+      "descending": "Prijs aflopend"
+    },
+    "errors": {
+      "loadError": "Kan de diensten niet laden. Probeer het opnieuw."
+    },
+    "service": "Dienst",
+    "priceLabel": "Diensttarief",
+    "priceUnit": "€ / uur",
+    "details": "Details",
+    "request": "Aanvragen",
+    "imageAlt": "Foto van dienst {{ id }}",
+    "pagination": "Paginering van diensten",
+    "empty": {
+      "title": "Geen diensten beschikbaar",
+      "description": "Er zijn momenteel geen diensten beschikbaar in deze categorie."
+    },
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "service": "Dienst",
+      "list": "Dienstenlijst"
+    }
   }
 }

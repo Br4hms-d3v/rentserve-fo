@@ -608,5 +608,36 @@
       "services": "Diensteliste",
       "delete": "Dienst löschen"
     }
+  },
+  "userFavorList": {
+    "title": "Diensteliste",
+    "description": "Entdecken Sie die Dienstleistungen unserer Anbieter und finden Sie das passende Angebot für Ihre Bedürfnisse.",
+    "results": {
+      "one": "{{ count }} Dienst verfügbar",
+      "other": "{{ count }} Dienste verfügbar"
+    },
+    "sort": {
+      "ascending": "Preis aufsteigend",
+      "descending": "Preis absteigend"
+    },
+    "errors": {
+      "loadError": "Die Dienste konnten nicht geladen werden. Bitte versuchen Sie es erneut."
+    },
+    "service": "Dienst",
+    "priceLabel": "Dienstleistungspreis",
+    "priceUnit": "€ / Stunde",
+    "details": "Details",
+    "request": "Anfragen",
+    "imageAlt": "Foto des Dienstes {{ id }}",
+    "pagination": "Seitennummerierung der Dienste",
+    "empty": {
+      "title": "Keine Dienste verfügbar",
+      "description": "In dieser Kategorie sind derzeit keine Dienste verfügbar."
+    },
+    "breadcrumbs": {
+      "home": "Startseite",
+      "service": "Dienst",
+      "list": "Diensteliste"
+    }
   }
 }

@@ -608,5 +608,36 @@
       "services": "Liste des services",
       "delete": "Suppression du service"
     }
+  },
+  "userFavorList": {
+    "title": "Liste des services",
+    "description": "Découvrez les services proposés par nos prestataires et trouvez celui qui répond à vos besoins.",
+    "results": {
+      "one": "{{ count }} service disponible",
+      "other": "{{ count }} services disponibles"
+    },
+    "sort": {
+      "ascending": "Prix croissant",
+      "descending": "Prix décroissant"
+    },
+    "errors": {
+      "loadError": "Impossible de charger les services. Veuillez réessayer."
+    },
+    "service": "Service",
+    "priceLabel": "Tarif de prestation",
+    "priceUnit": "€ / heure",
+    "details": "Détails",
+    "request": "Demander",
+    "imageAlt": "Photo du service {{ id }}",
+    "pagination": "Pagination des services",
+    "empty": {
+      "title": "Aucun service disponible",
+      "description": "Aucun service n'est actuellement disponible dans cette catégorie."
+    },
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "service": "Service",
+      "list": "Liste des services"
+    }
   }
 }

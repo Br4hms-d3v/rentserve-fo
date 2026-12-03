@@ -1,5 +1,5 @@
-
 <div
+  *transloco="let t"
   class="userFavor-container"
   [class.dark-mode]="isDarkMode()"
   [class.light-mode]="!isDarkMode()"
@@ -15,7 +15,7 @@
           tuiLink
           [routerLink]="link.routerLink"
         >
-          {{ link.caption }}
+          {{ t(link.caption) }}
         </a>
       }
     </tui-breadcrumbs>
@@ -24,27 +24,25 @@
     <div class="header-content">
 
       <div>
-        <h1>Liste des services</h1>
+        <h1>{{ t('userFavorList.title') }}</h1>
 
         <p class="page-description">
-          Découvrez les services proposés par nos prestataires
-          et trouvez celui qui répond à vos besoins.
+          {{ t('userFavorList.description') }}
         </p>
       </div>
 
       <div class="results-count">
-        {{ searchedUserFavour.length }}
         {{
-          searchedUserFavour.length > 1
-            ? 'services disponibles'
-            : 'service disponible'
+          t(
+            searchedUserFavour.length === 1
+              ? 'userFavorList.results.one'
+              : 'userFavorList.results.other',
+            { count: searchedUserFavour.length }
+          )
         }}
       </div>
-
     </div>
-
   </header>
-
 
   <!-- Actions et filtres -->
   <div class="container-search-filter">
@@ -64,76 +62,63 @@
 
       {{
         sortDescending
-          ? 'Prix décroissant'
-          : 'Prix croissant'
+          ? t('userFavorList.sort.descending')
+          : t('userFavorList.sort.ascending')
       }}
     </button>
 
   </div>
 
-
   <!-- Message d'erreur -->
   @if (messageError) {
     <div class="error-state" role="alert">
-      {{ messageError }}
+      {{ t(messageError) }}
     </div>
   }
-
 
   <!-- Liste des services -->
   @if (!messageError && searchedUserFavour.length > 0) {
 
     <main class="services-content">
-
       <!-- Grille des cartes -->
       <div class="cards-container">
 
-        @for (
-          userFavor of paginatedUserFavour();
-          track userFavor.id
-          ) {
+        @for (userFavor of paginatedUserFavour();
+          track userFavor.id) {
 
           <article class="service-card">
-
             <!-- Image -->
             <div class="image-container">
-
               <img
                 [src]="'/userFavour/' + userFavor.picture"
-                [alt]="'Photo du service ' + userFavor.id"
+                [alt]="t('userFavorList.imageAlt', { id: userFavor.id })"
                 loading="lazy"
               />
 
               <div class="image-overlay">
                 <span class="service-label">
-                  Service
+                  {{ t('userFavorList.service') }}
                 </span>
               </div>
-
             </div>
-
 
             <!-- Informations -->
             <div class="card-content">
-
               <!-- Prix -->
               <div class="price-container">
-
                 <span class="price-label">
-                  Tarif de prestation
+                  {{ t('userFavorList.priceLabel') }}
                 </span>
-
                 <div class="price">
                   {{ userFavor.priceHourFavor | number:'1.2-2' }}
-                  <span>€ / heure</span>
+                  <span>
+                    {{ t('userFavorList.priceUnit') }}
+                  </span>
                 </div>
-
               </div>
-
 
               <!-- Actions -->
               <div class="card-actions">
-
                 <button
                   tuiButton
                   type="button"
@@ -147,7 +132,7 @@
                   ]"
                 >
                   <tui-icon icon="@tui.info"></tui-icon>
-                  Détails
+                  {{ t('userFavorList.details') }}
                 </button>
 
                 <button
@@ -158,56 +143,40 @@
                   class="rental-button"
                 >
                   <tui-icon icon="@tui.calendar"></tui-icon>
-                  Demander
+                  {{ t('userFavorList.request') }}
                 </button>
-
               </div>
-
             </div>
-
           </article>
-
         }
-
       </div>
-
 
       <!-- Pagination -->
       @if (length > 1) {
-
         <div class="pagination-container">
-
           <tui-pagination
             [length]="length"
             [(index)]="index"
-            aria-label="Pagination des services"
+            [attr.aria-label]="t('userFavorList.pagination')"
           ></tui-pagination>
-
         </div>
-
       }
-
     </main>
-
   }
-
 
   <!-- État vide -->
   @if (!messageError && searchedUserFavour.length === 0) {
-
     <div class="empty-state">
-
       <tui-icon icon="@tui.package-open"></tui-icon>
 
-      <h2>Aucun service disponible</h2>
+      <h2>
+        {{ t('userFavorList.empty.title') }}
+      </h2>
 
       <p>
-        Aucun service n'est actuellement disponible
-        dans cette catégorie.
+        {{ t('userFavorList.empty.description') }}
       </p>
-
     </div>
-
   }
 
 </div>

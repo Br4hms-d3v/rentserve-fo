@@ -7,6 +7,7 @@ import { TuiBreadcrumbs, TuiPagination } from '@taiga-ui/kit';
 import { TuiButton, TuiIcon, TuiLink } from '@taiga-ui/core';
 import { TuiItem } from '@taiga-ui/cdk';
 import { DecimalPipe } from '@angular/common';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-favor-list',
@@ -19,6 +20,7 @@ import { DecimalPipe } from '@angular/common';
     TuiItem,
     TuiIcon,
     DecimalPipe,
+    TranslocoDirective,
   ],
   templateUrl: './user-favor-list.html',
   styleUrl: './user-favor-list.less',
@@ -28,6 +30,7 @@ export class UserFavorList implements OnInit {
   private readonly _route = inject(ActivatedRoute); // Get the id of the favor (by url)s
   private readonly _themeService = inject(ThemeService); // Call the service to change color
   private readonly _cdr = inject(ChangeDetectorRef);
+  private readonly _translocoService = inject(TranslocoService);
 
   readonly isDarkMode = signal(false); // Change theme from light to dark
   nameFavor!: string;
@@ -38,15 +41,15 @@ export class UserFavorList implements OnInit {
   // Breadcrumbs
   protected links = [
     {
-      caption: "Page d\'accueil",
+      caption: 'userFavorList.breadcrumbs.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Service',
+      caption: 'userFavorList.breadcrumbs.service',
       routerLink: '/favor/all-favour',
     },
     {
-      caption: 'list de services',
+      caption: 'userFavorList.breadcrumbs.list',
     },
   ];
 
@@ -57,9 +60,7 @@ export class UserFavorList implements OnInit {
 
   ngOnInit(): void {
     this.nameFavor = String(this._route.snapshot.paramMap.get('nameFavor'));
-
     this.getUserFavorByFavor();
-
     this.changeTheme();
   }
 
@@ -75,7 +76,8 @@ export class UserFavorList implements OnInit {
 
       error: () => {
         this.userFavourByFavor = [];
-        this.messageError = 'Impossible de charger les services. Veuillez réessayer.';
+        this.messageError =
+          'userFavorList.errors.loadError';
         this.length = 0;
         this.index = 0;
         this._cdr.detectChanges();

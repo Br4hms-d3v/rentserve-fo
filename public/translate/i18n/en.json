@@ -608,5 +608,36 @@
       "services": "Services list",
       "delete": "Delete service"
     }
+  },
+  "userFavorList": {
+    "title": "Services list",
+    "description": "Discover the services offered by our providers and find the one that meets your needs.",
+    "results": {
+      "one": "{{ count }} service available",
+      "other": "{{ count }} services available"
+    },
+    "sort": {
+      "ascending": "Lowest price first",
+      "descending": "Highest price first"
+    },
+    "errors": {
+      "loadError": "Unable to load services. Please try again."
+    },
+    "service": "Service",
+    "priceLabel": "Service price",
+    "priceUnit": "€ / hour",
+    "details": "Details",
+    "request": "Request",
+    "imageAlt": "Photo of service {{ id }}",
+    "pagination": "Services pagination",
+    "empty": {
+      "title": "No services available",
+      "description": "No services are currently available in this category."
+    },
+    "breadcrumbs": {
+      "home": "Home page",
+      "service": "Service",
+      "list": "Services list"
+    }
   }
 }
