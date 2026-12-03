@@ -1,5 +1,5 @@
-
 <div
+  *transloco="let t"
   class="userMaterialDetail"
   [class.dark-mode]="isDarkMode()"
   [class.light-mode]="!isDarkMode()"
@@ -8,17 +8,10 @@
   @if (userMaterialDetail; as userMaterial) {
 
     <main class="material-page">
-
-      <!-- =====================================
-           HEADER
-      ====================================== -->
-
       <header class="material-header">
-
         <div class="material-heading">
-
           <span class="material-eyebrow">
-            MATÉRIEL EN LOCATION
+            {{ t('userMaterialDetail.eyebrow') }}
           </span>
 
           <h1>
@@ -26,98 +19,74 @@
           </h1>
 
           <p class="material-subtitle">
-            Découvrez les caractéristiques et les conditions
-            de location de ce matériel.
+            {{ t('userMaterialDetail.subtitle') }}
           </p>
-
         </div>
 
         <!-- Availability -->
-
         <div
           class="availability-badge"
           [class.available]="userMaterial.isAvailable"
           [class.unavailable]="!userMaterial.isAvailable"
         >
           <span class="status-dot"></span>
-
-          {{ userMaterial.isAvailable ? 'Disponible' : 'Indisponible' }}
-
+          {{
+            userMaterial.isAvailable
+              ? t('userMaterialDetail.availability.available')
+              : t('userMaterialDetail.availability.unavailable')
+          }}
         </div>
-
       </header>
 
-
-      <!-- =====================================
-           MAIN CONTENT
-      ====================================== -->
-
       <div class="material-layout">
-
-        <!-- =====================================
-             MATERIAL INFORMATION
-        ====================================== -->
-
+        <!-- Material information -->
         <section class="material-info card">
-
           <div class="section-heading">
-
             <div>
-
               <span class="section-eyebrow">
-                INFORMATIONS
+                {{ t('userMaterialDetail.information') }}
               </span>
 
               <h2>
-                À propos du matériel
+                {{ t('userMaterialDetail.about') }}
               </h2>
-
             </div>
 
             <span class="material-icon">
               <i class="ti ti-package"></i>
             </span>
-
           </div>
 
-
           <!-- Description -->
-
           <div class="material-description">
-
             <h3>
-              Description
+              {{ t('userMaterialDetail.description') }}
             </h3>
 
             <p>
-              {{ userMaterial.descriptionMaterial || 'Aucune description disponible.' }}
+              {{
+                userMaterial.descriptionMaterial ||
+                t('userMaterialDetail.noDescription')
+              }}
             </p>
-
           </div>
 
           <div class="info-divider"></div>
 
-
           <!-- Rental price -->
-
           <div class="price-container">
 
             <div>
-
               <span class="info-label">
-                Tarif de location
+                {{ t('userMaterialDetail.rentalPrice') }}
               </span>
 
               <div class="price">
-
                 {{ userMaterial.priceHourMaterial }}
-
                 <span>
-                  €/heure
+                  {{ t('userMaterialDetail.priceUnit') }}
                 </span>
-
               </div>
-
             </div>
 
             <span class="price-icon">
@@ -128,162 +97,123 @@
 
           <div class="info-divider"></div>
 
-
           <!-- Material properties -->
-
           <div class="properties-grid">
-
             <!-- State -->
-
             <div class="property-item">
 
               <span class="info-label">
-                État du matériel
+                {{ t('userMaterialDetail.state') }}
               </span>
 
               <strong>
-                {{ userMaterial.state || 'Non renseigné' }}
+                {{
+                  userMaterial.state ||
+                  t('userMaterialDetail.notSpecified')
+                }}
               </strong>
-
             </div>
 
-
             <!-- Owner -->
-
             <div class="property-item">
-
               <span class="info-label">
-                Propriétaire
+                {{ t('userMaterialDetail.owner') }}
               </span>
 
               <strong>
                 {{ userMaterial.user.pseudo }}
               </strong>
-
             </div>
-
           </div>
-
         </section>
 
-
-        <!-- =====================================
-             MATERIAL GALLERY
-        ====================================== -->
-
+        <!-- Material gallery -->
         <section class="material-gallery-section card">
-
           <div class="section-heading">
-
             <div>
-
               <span class="section-eyebrow">
-                PHOTOGRAPHIES
+                {{ t('userMaterialDetail.photographs') }}
               </span>
 
               <h2>
-                Galerie du matériel
+                {{ t('userMaterialDetail.gallery') }}
               </h2>
-
             </div>
 
             <span class="photo-count">
-              {{ userMaterial.pictures.length }} photo(s)
+              {{
+                t(
+                  userMaterial.pictures.length === 1
+                    ? 'userMaterialDetail.photoCount.one'
+                    : 'userMaterialDetail.photoCount.other',
+                  { count: userMaterial.pictures.length }
+                )
+              }}
             </span>
 
           </div>
-
-
           <!-- Pictures -->
-
           @if (userMaterial.pictures.length > 0) {
-
             <div class="material-gallery">
-
-              @for (picture of userMaterial.pictures; track picture) {
-
+              @for (
+                picture of userMaterial.pictures;
+                track picture
+                ) {
                 <div class="picture-container">
-
                   <img
                     [src]="'/userMaterials/' + picture"
-                    [alt]="'Photo de ' + userMaterial.material.nameMaterial"
+                    [alt]="t(
+                      'userMaterialDetail.imageAlt',
+                      { name: userMaterial.material.nameMaterial }
+                    )"
                     loading="lazy"
                   />
-
                 </div>
-
               }
-
             </div>
-
           } @else {
 
             <!-- Empty gallery -->
-
             <div class="empty-gallery">
-
               <i class="ti ti-photo-off"></i>
 
               <h3>
-                Aucune photo disponible
+                {{ t('userMaterialDetail.emptyGallery.title') }}
               </h3>
 
               <p>
-                Aucune photographie n'a été ajoutée pour ce matériel.
+                {{ t('userMaterialDetail.emptyGallery.description') }}
               </p>
-
             </div>
-
           }
-
         </section>
-
       </div>
 
-
-      <!-- =====================================
-           REVIEWS
-      ====================================== -->
-
+      <!-- Reviews -->
       <section class="material-extra-section">
-
         <app-review-user-material />
-
       </section>
 
-
-      <!-- =====================================
-           RENTAL
-      ====================================== -->
-
+      <!-- Rental -->
       <section class="material-extra-section">
-
         <app-rental-create />
-
       </section>
 
     </main>
 
   } @else {
 
-    <!-- =====================================
-         EMPTY STATE
-    ====================================== -->
-
+    <!-- Empty state -->
     <div class="empty-state">
-
       <i class="ti ti-package-off"></i>
 
       <h2>
-        Matériel introuvable
+        {{ t('userMaterialDetail.notFound.title') }}
       </h2>
 
       <p>
-        Les informations de ce matériel ne sont pas disponibles.
+        {{ t('userMaterialDetail.notFound.description') }}
       </p>
-
     </div>
-
   }
-
 </div>

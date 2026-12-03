@@ -13,10 +13,11 @@ import { UserMaterialDetailModel } from '../model/user-material-detail';
 import { ReviewUserMaterial } from '../../review/review-user-material/review-user-material';
 import { RentalCreate } from '../../rental/rental-create/rental-create';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoDirective } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-material-by-id',
-  imports: [ReviewUserMaterial, RentalCreate],
+  imports: [ReviewUserMaterial, RentalCreate, TranslocoDirective],
   templateUrl: './user-material-by-id.html',
   styleUrl: './user-material-by-id.less',
   changeDetection: ChangeDetectionStrategy.OnPush,

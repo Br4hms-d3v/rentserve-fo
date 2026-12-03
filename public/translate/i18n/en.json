@@ -458,6 +458,38 @@
       "availableMaterials": "Available equipment"
     }
   },
+  "userMaterialDetail": {
+    "eyebrow": "EQUIPMENT FOR RENT",
+    "subtitle": "Discover the features and rental conditions of this equipment.",
+    "availability": {
+      "available": "Available",
+      "unavailable": "Unavailable"
+    },
+    "information": "INFORMATION",
+    "about": "About this equipment",
+    "description": "Description",
+    "noDescription": "No description available.",
+    "rentalPrice": "Rental price",
+    "priceUnit": "€/hour",
+    "state": "Equipment condition",
+    "notSpecified": "Not specified",
+    "owner": "Owner",
+    "photographs": "PHOTOGRAPHS",
+    "gallery": "Equipment gallery",
+    "photoCount": {
+      "one": "{{ count }} photo",
+      "other": "{{ count }} photos"
+    },
+    "imageAlt": "Photo of {{ name }}",
+    "emptyGallery": {
+      "title": "No photos available",
+      "description": "No photographs have been added for this equipment."
+    },
+    "notFound": {
+      "title": "Equipment not found",
+      "description": "The information for this equipment is not available."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",

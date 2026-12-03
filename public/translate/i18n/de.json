@@ -458,6 +458,38 @@
       "availableMaterials": "Verfügbare Ausrüstung"
     }
   },
+  "userMaterialDetail": {
+    "eyebrow": "MIETGERÄTE",
+    "subtitle": "Entdecken Sie die Eigenschaften und Mietbedingungen dieses Geräts.",
+    "availability": {
+      "available": "Verfügbar",
+      "unavailable": "Nicht verfügbar"
+    },
+    "information": "INFORMATIONEN",
+    "about": "Über das Gerät",
+    "description": "Beschreibung",
+    "noDescription": "Keine Beschreibung verfügbar.",
+    "rentalPrice": "Mietpreis",
+    "priceUnit": "€/Stunde",
+    "state": "Zustand des Geräts",
+    "notSpecified": "Nicht angegeben",
+    "owner": "Eigentümer",
+    "photographs": "FOTOGRAFIEN",
+    "gallery": "Gerätegalerie",
+    "photoCount": {
+      "one": "{{ count }} Foto",
+      "other": "{{ count }} Fotos"
+    },
+    "imageAlt": "Foto von {{ name }}",
+    "emptyGallery": {
+      "title": "Keine Fotos verfügbar",
+      "description": "Für dieses Gerät wurden keine Fotos hinzugefügt."
+    },
+    "notFound": {
+      "title": "Gerät nicht gefunden",
+      "description": "Die Informationen zu diesem Gerät sind nicht verfügbar."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Startseite",

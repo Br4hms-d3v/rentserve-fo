@@ -458,6 +458,38 @@
       "availableMaterials": "Matériels disponibles"
     }
   },
+  "userMaterialDetail": {
+    "eyebrow": "MATÉRIEL EN LOCATION",
+    "subtitle": "Découvrez les caractéristiques et les conditions de location de ce matériel.",
+    "availability": {
+      "available": "Disponible",
+      "unavailable": "Indisponible"
+    },
+    "information": "INFORMATIONS",
+    "about": "À propos du matériel",
+    "description": "Description",
+    "noDescription": "Aucune description disponible.",
+    "rentalPrice": "Tarif de location",
+    "priceUnit": "€/heure",
+    "state": "État du matériel",
+    "notSpecified": "Non renseigné",
+    "owner": "Propriétaire",
+    "photographs": "PHOTOGRAPHIES",
+    "gallery": "Galerie du matériel",
+    "photoCount": {
+      "one": "{{ count }} photo",
+      "other": "{{ count }} photos"
+    },
+    "imageAlt": "Photo de {{ name }}",
+    "emptyGallery": {
+      "title": "Aucune photo disponible",
+      "description": "Aucune photographie n'a été ajoutée pour ce matériel."
+    },
+    "notFound": {
+      "title": "Matériel introuvable",
+      "description": "Les informations de ce matériel ne sont pas disponibles."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Accueil",

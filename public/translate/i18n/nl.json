@@ -458,6 +458,38 @@
       "availableMaterials": "Beschikbaar materiaal"
     }
   },
+  "userMaterialDetail": {
+    "eyebrow": "MATERIAAL TE HUUR",
+    "subtitle": "Ontdek de kenmerken en huurvoorwaarden van dit materiaal.",
+    "availability": {
+      "available": "Beschikbaar",
+      "unavailable": "Niet beschikbaar"
+    },
+    "information": "INFORMATIE",
+    "about": "Over het materiaal",
+    "description": "Beschrijving",
+    "noDescription": "Geen beschrijving beschikbaar.",
+    "rentalPrice": "Huurprijs",
+    "priceUnit": "€/uur",
+    "state": "Staat van het materiaal",
+    "notSpecified": "Niet opgegeven",
+    "owner": "Eigenaar",
+    "photographs": "FOTO'S",
+    "gallery": "Materiaalgalerij",
+    "photoCount": {
+      "one": "{{ count }} foto",
+      "other": "{{ count }} foto's"
+    },
+    "imageAlt": "Foto van {{ name }}",
+    "emptyGallery": {
+      "title": "Geen foto's beschikbaar",
+      "description": "Er zijn geen foto's toegevoegd voor dit materiaal."
+    },
+    "notFound": {
+      "title": "Materiaal niet gevonden",
+      "description": "De informatie over dit materiaal is niet beschikbaar."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",
