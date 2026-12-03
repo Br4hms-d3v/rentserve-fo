@@ -574,6 +574,57 @@
       "errorMessage": "An error occurred while deleting your equipment. Please try again."
     }
   },
+  "userMaterialEdit": {
+    "title": "Edit my equipment",
+    "description": "Update your equipment information and settings.",
+    "form": {
+      "title": "Equipment information",
+      "requiredInfo": "All fields marked as required must be completed."
+    },
+    "fields": {
+      "materialName": {
+        "label": "Equipment name",
+        "placeholder": "E.g.: Electric drill",
+        "empty": "No equipment found.",
+        "required": "Please enter the equipment name."
+      },
+      "state": {
+        "label": "Equipment condition",
+        "placeholder": "E.g.: Good condition"
+      },
+      "price": {
+        "label": "Rental price per hour",
+        "hint": "Enter the rental price for one hour."
+      },
+      "availability": {
+        "title": "Equipment availability",
+        "description": "Allow or prevent this equipment from being rented.",
+        "available": "Available",
+        "unavailable": "Unavailable"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Describe your equipment, its features and conditions of use...",
+        "hint": "Add a clear description to inform potential renters."
+      }
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "save": "Save changes"
+    },
+    "footer": "Check the information before saving your changes.",
+    "validation": {
+      "invalidId": "Invalid equipment ID.",
+      "requiredFields": "Please check the information you have entered."
+    },
+    "notification": {
+      "successTitle": "Update successful",
+      "errorTitle": "Warning",
+      "successMessage": "Your changes have been saved successfully.",
+      "errorMessage": "An error occurred while updating the equipment.",
+      "loadError": "Unable to retrieve the equipment information."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",

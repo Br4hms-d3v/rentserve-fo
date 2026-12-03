@@ -24,6 +24,7 @@ import { State } from '../enum/state';
 import { UserMaterialEditForm } from '../model/user-material-edit-form';
 import { MaterialModel } from '../../material/model/Material';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-material-edit',
@@ -41,6 +42,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
     TuiButton,
     TuiDropdown,
     TuiIcon,
+    TranslocoDirective,
   ],
   templateUrl: './user-material-edit.html',
   styleUrl: './user-material-edit.less',
@@ -51,11 +53,13 @@ export class UserMaterialEdit implements OnInit {
   private readonly _route = inject(ActivatedRoute); // Get the id of the material (by url)s
   private _themeService = inject(ThemeService); // Call the service to change color theme
   private readonly _destroyRef = inject(DestroyRef);
+  private readonly _translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
   protected readonly isSuccess = signal(false); // Change color Green for success or Red error
   protected readonly filteredMaterials = signal<string[]>([]); // Contains a list of filtered strings, initially empty
+  protected readonly notificationMessage = signal('');
 
   private isInitializing = false;
   userMaterialId!: number;
@@ -63,8 +67,6 @@ export class UserMaterialEdit implements OnInit {
   materialsModels: MaterialModel[] = [];
   userMaterialModel!: UserMaterialDetailModel;
   title = 'Modification Material';
-  protected messageError = '';
-  protected messageSuccess = '';
 
   protected editUserMaterialForm = new FormGroup({
     materialId: new FormControl<number | null>(null, {
@@ -98,8 +100,9 @@ export class UserMaterialEdit implements OnInit {
 
   ngOnInit(): void {
     this.userMaterialId = Number(this._route.snapshot.paramMap.get('id'));
+
     if (!Number.isInteger(this.userMaterialId) || this.userMaterialId <= 0) {
-      this.messageError = 'Identifiant du matériel invalide.';
+      this.notificationMessage.set(this.translate('validation.invalidId'));
       this.isSuccess.set(false);
       this.show.set(true);
       return;
@@ -137,7 +140,7 @@ export class UserMaterialEdit implements OnInit {
 
         error: (err) => {
           console.error('Erreur lors du chargement du matériel :', err);
-          this.messageError = 'Impossible de récupérer les informations du matériel.';
+          this.notificationMessage.set(this.translate('notification.loadError'));
           this.isSuccess.set(false);
           this.show.set(true);
         },
@@ -191,9 +194,8 @@ export class UserMaterialEdit implements OnInit {
 
   protected updateUserMaterial(): void {
     this.editUserMaterialForm.markAllAsTouched();
-
     if (this.editUserMaterialForm.invalid) {
-      this.messageError = 'Veuillez vérifier les informations renseignées.';
+      this.notificationMessage.set(this.translate('validation.requiredFields'));
       this.isSuccess.set(false);
       this.show.set(true);
       return;
@@ -215,7 +217,7 @@ export class UserMaterialEdit implements OnInit {
       .subscribe({
         next: () => {
           this.isSuccess.set(true);
-          this.messageSuccess = 'Les modifications ont été enregistrées avec succès.';
+          this.notificationMessage.set(this.translate('notification.successMessage'));
           this.show.set(true);
           this.getUserMaterial();
         },
@@ -223,8 +225,9 @@ export class UserMaterialEdit implements OnInit {
         error: (err) => {
           console.error('Erreur lors de la modification du matériel :', err);
           this.isSuccess.set(false);
-          this.messageError =
-            err.error?.message ?? 'Une erreur est survenue lors de la modification du matériel.';
+          this.notificationMessage.set(
+            err.error?.message || this.translate('notification.errorMessage'),
+          );
           this.show.set(true);
         },
       });
@@ -237,5 +240,9 @@ export class UserMaterialEdit implements OnInit {
       .subscribe((mode: boolean) => {
         this.isDarkMode = mode;
       });
+  }
+
+  private translate(key: string): string {
+    return this._translocoService.translate(`userMaterialEdit.${key}`);
   }
 }

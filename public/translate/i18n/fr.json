@@ -574,6 +574,57 @@
       "errorMessage": "Une erreur est survenue lors de la suppression de votre matériel. Veuillez réessayer."
     }
   },
+  "userMaterialEdit": {
+    "title": "Modifier mon matériel",
+    "description": "Modifiez les informations et les paramètres de votre matériel.",
+    "form": {
+      "title": "Informations du matériel",
+      "requiredInfo": "Les champs marqués comme obligatoires doivent être renseignés."
+    },
+    "fields": {
+      "materialName": {
+        "label": "Nom du matériel",
+        "placeholder": "Ex. : Perceuse électrique",
+        "empty": "Aucun matériel trouvé.",
+        "required": "Veuillez renseigner le nom du matériel."
+      },
+      "state": {
+        "label": "État du matériel",
+        "placeholder": "Ex. : Bon état"
+      },
+      "price": {
+        "label": "Prix de location par heure",
+        "hint": "Indiquez le prix de location pour une heure."
+      },
+      "availability": {
+        "title": "Disponibilité du matériel",
+        "description": "Autoriser ou non la location de ce matériel.",
+        "available": "Disponible",
+        "unavailable": "Indisponible"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Décrivez votre matériel, ses caractéristiques et ses conditions d'utilisation...",
+        "hint": "Ajoutez une description claire pour informer les futurs locataires."
+      }
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "save": "Enregistrer les modifications"
+    },
+    "footer": "Vérifiez les informations avant d'enregistrer vos modifications.",
+    "validation": {
+      "invalidId": "Identifiant du matériel invalide.",
+      "requiredFields": "Veuillez vérifier les informations renseignées."
+    },
+    "notification": {
+      "successTitle": "Modification réussie",
+      "errorTitle": "Attention",
+      "successMessage": "Les modifications ont été enregistrées avec succès.",
+      "errorMessage": "Une erreur est survenue lors de la modification du matériel.",
+      "loadError": "Impossible de récupérer les informations du matériel."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Accueil",

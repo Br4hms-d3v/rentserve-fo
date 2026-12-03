@@ -1,4 +1,5 @@
 <div
+  *transloco="let t"
   class="editUserMaterial-container"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
@@ -13,10 +14,11 @@
 
       <div class="header-text">
         <h1 class="titleEditUserMaterial">
-          {{ title }}
+          {{ t('userMaterialEdit.title') }}
         </h1>
+
         <p class="page-description">
-          Modifiez les informations et les paramètres de votre matériel.
+          {{ t('userMaterialEdit.description') }}
         </p>
       </div>
     </header>
@@ -26,8 +28,11 @@
 
       <div class="card-header">
         <div>
-          <h2>Informations du matériel</h2>
-          <p>Les champs marqués comme obligatoires doivent être renseignés.</p>
+          <h2>{{ t('userMaterialEdit.form.title') }}</h2>
+
+          <p>
+            {{ t('userMaterialEdit.form.requiredInfo') }}
+          </p>
         </div>
       </div>
 
@@ -39,13 +44,15 @@
 
         <!-- NOM DU MATÉRIEL -->
         <div class="form-field inputNameMaterial">
-          <label class="field-label">Nom du matériel</label>
+          <label class="field-label">
+            {{ t('userMaterialEdit.fields.materialName.label') }}
+          </label>
 
           <tui-textfield>
             <input
               #input
               formControlName="materialName"
-              placeholder="Ex. : Perceuse électrique"
+              [placeholder]="t('userMaterialEdit.fields.materialName.placeholder')"
               tuiInput
               (focus)="onMaterialNameFocus()"
             />
@@ -61,26 +68,30 @@
 
           <ng-template #emptyMaterial>
             <div class="empty-list">
-              Aucun matériel trouvé.
+              {{ t('userMaterialEdit.fields.materialName.empty') }}
             </div>
           </ng-template>
 
-          @if (editUserMaterialForm.controls.materialName.touched &&
-          editUserMaterialForm.controls.materialName.invalid) {
+          @if (
+            editUserMaterialForm.controls.materialName.touched &&
+            editUserMaterialForm.controls.materialName.invalid
+            ) {
             <span class="field-error">
-              Veuillez renseigner le nom du matériel.
+              {{ t('userMaterialEdit.fields.materialName.required') }}
             </span>
           }
         </div>
 
         <!-- ÉTAT DU MATÉRIEL -->
         <div class="form-field inputState">
-          <label class="field-label">État du matériel</label>
+          <label class="field-label">
+            {{ t('userMaterialEdit.fields.state.label') }}
+          </label>
 
           <tui-textfield>
             <input
               formControlName="state"
-              placeholder="Ex. : Bon état"
+              [placeholder]="t('userMaterialEdit.fields.state.placeholder')"
               tuiInput
             />
           </tui-textfield>
@@ -88,7 +99,9 @@
 
         <!-- PRIX -->
         <div class="form-field inputPrice">
-          <label class="field-label">Prix de location par heure</label>
+          <label class="field-label">
+            {{ t('userMaterialEdit.fields.price.label') }}
+          </label>
 
           <tui-textfield>
             <input
@@ -101,7 +114,7 @@
           </tui-textfield>
 
           <span class="field-hint">
-            Indiquez le prix de location pour une heure.
+            {{ t('userMaterialEdit.fields.price.hint') }}
           </span>
         </div>
 
@@ -114,10 +127,11 @@
 
             <div>
               <span class="availability-title">
-                Disponibilité du matériel
+                {{ t('userMaterialEdit.fields.availability.title') }}
               </span>
+
               <span class="availability-description">
-                Autoriser ou non la location de ce matériel.
+                {{ t('userMaterialEdit.fields.availability.description') }}
               </span>
             </div>
           </div>
@@ -129,8 +143,8 @@
             >
               {{
                 editUserMaterialForm.controls.isAvailable.value
-                  ? 'Disponible'
-                  : 'Indisponible'
+                  ? t('userMaterialEdit.fields.availability.available')
+                  : t('userMaterialEdit.fields.availability.unavailable')
               }}
             </span>
 
@@ -144,11 +158,13 @@
 
         <!-- DESCRIPTION -->
         <div class="form-field textDescription">
-          <label class="field-label">Description</label>
+          <label class="field-label">
+            {{ t('userMaterialEdit.fields.description.label') }}
+          </label>
 
           <tui-textfield>
             <textarea
-              placeholder="Décrivez votre matériel, ses caractéristiques et ses conditions d'utilisation..."
+              [placeholder]="t('userMaterialEdit.fields.description.placeholder')"
               tuiTextarea
               formControlName="descriptionMaterial"
               [limit]="100"
@@ -158,7 +174,7 @@
           </tui-textfield>
 
           <span class="field-hint">
-            Ajoutez une description claire pour informer les futurs locataires.
+            {{ t('userMaterialEdit.fields.description.hint') }}
           </span>
         </div>
 
@@ -173,7 +189,7 @@
             appearance="secondary"
             [routerLink]="['/user-material', 'my-user-material']"
           >
-            Annuler
+            {{ t('userMaterialEdit.actions.cancel') }}
           </button>
 
           <button
@@ -184,7 +200,8 @@
             size="l"
           >
             <tui-icon icon="@tui.check"></tui-icon>
-            Enregistrer les modifications
+
+            {{ t('userMaterialEdit.actions.save') }}
           </button>
 
         </div>
@@ -193,7 +210,7 @@
     </section>
 
     <p class="page-footer">
-      Vérifiez les informations avant d'enregistrer vos modifications.
+      {{ t('userMaterialEdit.footer') }}
     </p>
 
   </div>
@@ -201,8 +218,11 @@
 
 <!-- NOTIFICATION -->
 <ng-template
+  *transloco="let t"
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Modification réussie' : 'Attention',
+    label: isSuccess()
+      ? t('userMaterialEdit.notification.successTitle')
+      : t('userMaterialEdit.notification.errorTitle'),
     autoClose: 5000,
     closable: true,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -210,6 +230,6 @@
   [(tuiNotification)]="show"
 >
   <span tuiSubtitle>
-    {{ messageSuccess || messageError }}
+    {{ notificationMessage() }}
   </span>
 </ng-template>

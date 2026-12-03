@@ -574,6 +574,57 @@
       "errorMessage": "Beim Löschen Ihres Materials ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
     }
   },
+  "userMaterialEdit": {
+    "title": "Mein Material bearbeiten",
+    "description": "Bearbeiten Sie die Informationen und Einstellungen Ihres Materials.",
+    "form": {
+      "title": "Materialinformationen",
+      "requiredInfo": "Alle als Pflichtfelder gekennzeichneten Felder müssen ausgefüllt werden."
+    },
+    "fields": {
+      "materialName": {
+        "label": "Materialname",
+        "placeholder": "Z. B.: Elektrische Bohrmaschine",
+        "empty": "Kein Material gefunden.",
+        "required": "Bitte geben Sie den Materialnamen ein."
+      },
+      "state": {
+        "label": "Materialzustand",
+        "placeholder": "Z. B.: Guter Zustand"
+      },
+      "price": {
+        "label": "Mietpreis pro Stunde",
+        "hint": "Geben Sie den Mietpreis für eine Stunde ein."
+      },
+      "availability": {
+        "title": "Verfügbarkeit des Materials",
+        "description": "Erlauben oder verhindern Sie die Vermietung dieses Materials.",
+        "available": "Verfügbar",
+        "unavailable": "Nicht verfügbar"
+      },
+      "description": {
+        "label": "Beschreibung",
+        "placeholder": "Beschreiben Sie Ihr Material, seine Eigenschaften und Nutzungsbedingungen...",
+        "hint": "Fügen Sie eine aussagekräftige Beschreibung hinzu, um zukünftige Mieter zu informieren."
+      }
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "save": "Änderungen speichern"
+    },
+    "footer": "Überprüfen Sie die Informationen, bevor Sie Ihre Änderungen speichern.",
+    "validation": {
+      "invalidId": "Ungültige Material-ID.",
+      "requiredFields": "Bitte überprüfen Sie Ihre eingegebenen Informationen."
+    },
+    "notification": {
+      "successTitle": "Änderung erfolgreich",
+      "errorTitle": "Achtung",
+      "successMessage": "Ihre Änderungen wurden erfolgreich gespeichert.",
+      "errorMessage": "Beim Bearbeiten des Materials ist ein Fehler aufgetreten.",
+      "loadError": "Die Materialinformationen konnten nicht abgerufen werden."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Startseite",

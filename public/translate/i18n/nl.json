@@ -574,6 +574,57 @@
       "errorMessage": "Er is een fout opgetreden bij het verwijderen van uw materiaal. Probeer het opnieuw."
     }
   },
+  "userMaterialEdit": {
+    "title": "Mijn materiaal bewerken",
+    "description": "Wijzig de informatie en instellingen van uw materiaal.",
+    "form": {
+      "title": "Materiaalinformatie",
+      "requiredInfo": "Alle velden die als verplicht zijn aangeduid, moeten worden ingevuld."
+    },
+    "fields": {
+      "materialName": {
+        "label": "Naam van het materiaal",
+        "placeholder": "Bijv.: Elektrische boormachine",
+        "empty": "Geen materiaal gevonden.",
+        "required": "Vul de naam van het materiaal in."
+      },
+      "state": {
+        "label": "Staat van het materiaal",
+        "placeholder": "Bijv.: Goede staat"
+      },
+      "price": {
+        "label": "Huurprijs per uur",
+        "hint": "Geef de huurprijs voor één uur op."
+      },
+      "availability": {
+        "title": "Beschikbaarheid van het materiaal",
+        "description": "Sta verhuur van dit materiaal toe of blokkeer deze.",
+        "available": "Beschikbaar",
+        "unavailable": "Niet beschikbaar"
+      },
+      "description": {
+        "label": "Beschrijving",
+        "placeholder": "Beschrijf uw materiaal, de kenmerken en de gebruiksvoorwaarden...",
+        "hint": "Voeg een duidelijke beschrijving toe om toekomstige huurders te informeren."
+      }
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "save": "Wijzigingen opslaan"
+    },
+    "footer": "Controleer de informatie voordat u uw wijzigingen opslaat.",
+    "validation": {
+      "invalidId": "Ongeldige materiaal-ID.",
+      "requiredFields": "Controleer de ingevulde gegevens."
+    },
+    "notification": {
+      "successTitle": "Wijziging geslaagd",
+      "errorTitle": "Waarschuwing",
+      "successMessage": "Uw wijzigingen zijn succesvol opgeslagen.",
+      "errorMessage": "Er is een fout opgetreden bij het wijzigen van het materiaal.",
+      "loadError": "De materiaalgegevens kunnen niet worden opgehaald."
+    }
+  },
   "favorList": {
     "breadcrumb": {
       "home": "Home",
