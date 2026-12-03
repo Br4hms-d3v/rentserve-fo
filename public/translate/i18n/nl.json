@@ -587,5 +587,26 @@
       "updateSuccess": "De wijzigingen zijn succesvol opgeslagen.",
       "updateError": "Er is een fout opgetreden bij het wijzigen van de dienst."
     }
+  },
+  "favorDelete": {
+    "title": "Dienst verwijderen",
+    "description": "Beheer het verwijderen van uw diensten.",
+    "confirmTitle": "Verwijdering bevestigen",
+    "confirmMessage": "Weet u zeker dat u deze dienst definitief wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
+    "serviceLabel": "Betreffende dienst",
+    "cancel": "Annuleren",
+    "delete": "Definitief verwijderen",
+    "notification": "Melding",
+    "close": "Sluiten",
+    "success": "De dienst is succesvol verwijderd.",
+    "errors": {
+      "invalidId": "Ongeldig dienst-ID.",
+      "deleteError": "Er is een fout opgetreden bij het verwijderen van de dienst."
+    },
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "services": "Dienstenlijst",
+      "delete": "Dienst verwijderen"
+    }
   }
 }

@@ -1,4 +1,5 @@
 <div
+  *transloco="let t"
   class="delete-container"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
@@ -11,16 +12,17 @@
         tuiLink
         [routerLink]="link.routerLink"
       >
-        {{ link.caption }}
+        {{ t(link.caption) }}
       </a>
     }
   </tui-breadcrumbs>
 
   <!-- Page title -->
   <header class="page-header">
-    <h1 class="titleDeleteFavor">{{ title }}</h1>
+    <h1 class="titleDeleteFavor">{{ t('favorDelete.title') }}</h1>
+
     <p class="page-description">
-      Gérez la suppression de vos services.
+      {{ t('favorDelete.description') }}
     </p>
   </header>
 
@@ -32,16 +34,17 @@
         <tui-icon icon="@tui.trash-2"></tui-icon>
       </div>
 
-      <h2>Confirmer la suppression</h2>
+      <h2>{{ t('favorDelete.confirmTitle') }}</h2>
 
       <p class="delete-description">
-        Êtes-vous sûr de vouloir supprimer définitivement ce service ?
-        Cette action est irréversible.
+        {{ t('favorDelete.confirmMessage') }}
       </p>
 
       <!-- Service information -->
       <div class="service-information">
-        <span class="service-label">Service concerné</span>
+        <span class="service-label">
+          {{ t('favorDelete.serviceLabel') }}
+        </span>
 
         <span class="service-name">
           {{ nameFavor }}
@@ -58,7 +61,7 @@
           class="cancel-button"
           [routerLink]="['/favor', 'all-favour']"
         >
-          Annuler
+          {{ t('favorDelete.cancel') }}
         </button>
 
         <button
@@ -66,10 +69,11 @@
           appearance="primary"
           type="button"
           class="delete-button"
+          [disabled]="isDeleting()"
           (click)="deleteFavor()"
         >
           <tui-icon icon="@tui.trash-2"></tui-icon>
-          Supprimer définitivement
+          {{ t('favorDelete.delete') }}
         </button>
 
       </div>
@@ -79,25 +83,27 @@
 </div>
 
 <!-- Notification -->
-<ng-template
-  [tuiNotificationOptions]="{
-    label: 'Notification',
-    autoClose: 0,
-    closable: false,
-    appearance: isSuccess() ? 'positive' : 'negative'
-  }"
-  [(tuiNotification)]="show"
->
-  <span tuiSubtitle>
-    {{ messageSuccess || messageError }}
-  </span>
-
-  <button
-    tuiButton
-    type="button"
-    appearance="secondary"
-    (click)="show.set(false)"
+<ng-container *transloco="let t">
+  <ng-template
+    [tuiNotificationOptions]="{
+      label: t('favorDelete.notification'),
+      autoClose: 0,
+      closable: false,
+      appearance: isSuccess() ? 'positive' : 'negative'
+    }"
+    [(tuiNotification)]="show"
   >
-    Fermer
-  </button>
-</ng-template>
+    <span tuiSubtitle>
+      {{ messageSuccess || messageError }}
+    </span>
+
+    <button
+      tuiButton
+      type="button"
+      appearance="secondary"
+      (click)="show.set(false)"
+    >
+      {{ t('favorDelete.close') }}
+    </button>
+  </ng-template>
+</ng-container>

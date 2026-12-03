@@ -587,5 +587,26 @@
       "updateSuccess": "Die Änderungen wurden erfolgreich gespeichert.",
       "updateError": "Beim Bearbeiten des Dienstes ist ein Fehler aufgetreten."
     }
+  },
+  "favorDelete": {
+    "title": "Dienst löschen",
+    "description": "Verwalten Sie die Löschung Ihrer Dienste.",
+    "confirmTitle": "Löschen bestätigen",
+    "confirmMessage": "Sind Sie sicher, dass Sie diesen Dienst endgültig löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden.",
+    "serviceLabel": "Betroffener Dienst",
+    "cancel": "Abbrechen",
+    "delete": "Endgültig löschen",
+    "notification": "Benachrichtigung",
+    "close": "Schließen",
+    "success": "Der Dienst wurde erfolgreich gelöscht.",
+    "errors": {
+      "invalidId": "Ungültige Dienst-ID.",
+      "deleteError": "Beim Löschen des Dienstes ist ein Fehler aufgetreten."
+    },
+    "breadcrumbs": {
+      "home": "Startseite",
+      "services": "Diensteliste",
+      "delete": "Dienst löschen"
+    }
   }
 }

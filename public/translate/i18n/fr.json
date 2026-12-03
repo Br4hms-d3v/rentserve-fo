@@ -587,5 +587,26 @@
       "updateSuccess": "Les modifications ont été enregistrées avec succès.",
       "updateError": "Une erreur est survenue lors de la modification du service."
     }
+  },
+  "favorDelete": {
+    "title": "Suppression du service",
+    "description": "Gérez la suppression de vos services.",
+    "confirmTitle": "Confirmer la suppression",
+    "confirmMessage": "Êtes-vous sûr de vouloir supprimer définitivement ce service ? Cette action est irréversible.",
+    "serviceLabel": "Service concerné",
+    "cancel": "Annuler",
+    "delete": "Supprimer définitivement",
+    "notification": "Notification",
+    "close": "Fermer",
+    "success": "Le service a été supprimé avec succès.",
+    "errors": {
+      "invalidId": "Identifiant du service invalide.",
+      "deleteError": "Une erreur est survenue lors de la suppression du service."
+    },
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "services": "Liste des services",
+      "delete": "Suppression du service"
+    }
   }
 }

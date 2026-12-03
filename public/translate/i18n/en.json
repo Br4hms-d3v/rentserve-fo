@@ -587,5 +587,26 @@
       "updateSuccess": "Changes have been saved successfully.",
       "updateError": "An error occurred while updating the service."
     }
+  },
+  "favorDelete": {
+    "title": "Delete service",
+    "description": "Manage the deletion of your services.",
+    "confirmTitle": "Confirm deletion",
+    "confirmMessage": "Are you sure you want to permanently delete this service? This action cannot be undone.",
+    "serviceLabel": "Service concerned",
+    "cancel": "Cancel",
+    "delete": "Delete permanently",
+    "notification": "Notification",
+    "close": "Close",
+    "success": "The service has been successfully deleted.",
+    "errors": {
+      "invalidId": "Invalid service ID.",
+      "deleteError": "An error occurred while deleting the service."
+    },
+    "breadcrumbs": {
+      "home": "Home page",
+      "services": "Services list",
+      "delete": "Delete service"
+    }
   }
 }
