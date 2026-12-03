@@ -108,8 +108,9 @@
 
               <strong>
                 {{
-                  userMaterial.state ||
-                  t('userMaterialDetail.notSpecified')
+                  userMaterial.state
+                    ? t('states.' + userMaterial.state)
+                    : t('userMaterialDetail.notSpecified')
                 }}
               </strong>
             </div>
