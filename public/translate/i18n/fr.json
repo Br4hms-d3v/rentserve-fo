@@ -864,5 +864,19 @@
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",
     "DAMAGED_STATE": "Endommagé"
+  },
+  "paymentSuccess": {
+    "badge": "PAIEMENT CONFIRMÉ",
+    "title": "Félicitations !",
+    "subtitle": "Votre paiement a bien été effectué.",
+    "description": "Votre transaction a été traitée avec succès. Vous pouvez dès maintenant télécharger votre facture ou retourner à votre tableau de bord.",
+    "transactionStatus": "Statut de la transaction",
+    "paymentValidated": "Paiement validé",
+    "success": "Réussi",
+    "downloading": "Téléchargement...",
+    "downloadInvoice": "Télécharger ma facture",
+    "backToDashboard": "Retour au tableau de bord",
+    "thankYou": "Merci de votre confiance.",
+    "team": "L'équipe RentServe"
   }
 }

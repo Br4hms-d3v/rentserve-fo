@@ -864,5 +864,19 @@
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",
     "DAMAGED_STATE": "Damaged"
+  },
+  "paymentSuccess": {
+    "badge": "PAYMENT CONFIRMED",
+    "title": "Congratulations!",
+    "subtitle": "Your payment has been successfully processed.",
+    "description": "Your transaction has been successfully processed. You can now download your invoice or return to your dashboard.",
+    "transactionStatus": "Transaction status",
+    "paymentValidated": "Payment validated",
+    "success": "Successful",
+    "downloading": "Downloading...",
+    "downloadInvoice": "Download my invoice",
+    "backToDashboard": "Back to dashboard",
+    "thankYou": "Thank you for your trust.",
+    "team": "The RentServe Team"
   }
 }

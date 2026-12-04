@@ -865,5 +865,19 @@
     "GOOD_STATE": "Guter Zustand",
     "BAD_STATE": "Schlechter Zustand",
     "DAMAGED_STATE": "Beschädigt"
+  },
+  "paymentSuccess": {
+    "badge": "ZAHLUNG BESTÄTIGT",
+    "title": "Herzlichen Glückwunsch!",
+    "subtitle": "Ihre Zahlung wurde erfolgreich abgeschlossen.",
+    "description": "Ihre Transaktion wurde erfolgreich verarbeitet. Sie können jetzt Ihre Rechnung herunterladen oder zu Ihrem Dashboard zurückkehren.",
+    "transactionStatus": "Transaktionsstatus",
+    "paymentValidated": "Zahlung bestätigt",
+    "success": "Erfolgreich",
+    "downloading": "Wird heruntergeladen...",
+    "downloadInvoice": "Meine Rechnung herunterladen",
+    "backToDashboard": "Zurück zum Dashboard",
+    "thankYou": "Vielen Dank für Ihr Vertrauen.",
+    "team": "Das RentServe-Team"
   }
 }

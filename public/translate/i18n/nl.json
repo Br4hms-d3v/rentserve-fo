@@ -864,5 +864,19 @@
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",
     "DAMAGED_STATE": "Beschadigd"
+  },
+  "paymentSuccess": {
+    "badge": "BETALING BEVESTIGD",
+    "title": "Gefeliciteerd!",
+    "subtitle": "Uw betaling is succesvol uitgevoerd.",
+    "description": "Uw transactie is succesvol verwerkt. U kunt nu uw factuur downloaden of terugkeren naar uw dashboard.",
+    "transactionStatus": "Transactiestatus",
+    "paymentValidated": "Betaling gevalideerd",
+    "success": "Geslaagd",
+    "downloading": "Downloaden...",
+    "downloadInvoice": "Mijn factuur downloaden",
+    "backToDashboard": "Terug naar dashboard",
+    "thankYou": "Bedankt voor uw vertrouwen.",
+    "team": "Het RentServe-team"
   }
 }

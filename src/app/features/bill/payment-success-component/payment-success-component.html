@@ -1,8 +1,8 @@
-
 <div
   class="payment-page"
   [class.light-mode]="!isDarkMode"
   [class.dark-mode]="isDarkMode"
+  *transloco="let t; prefix: 'paymentSuccess'"
 >
   <main class="success-card">
 
@@ -11,28 +11,31 @@
     </div>
 
     <span class="success-badge">
-      PAIEMENT CONFIRMÉ
+      {{ t('badge') }}
     </span>
 
-    <h1>Félicitations !</h1>
+    <h1>{{ t('title') }}</h1>
 
-    <h2>Votre paiement a bien été effectué.</h2>
+    <h2>{{ t('subtitle') }}</h2>
 
     <p class="description">
-      Votre transaction a été traitée avec succès.
-      Vous pouvez dès maintenant télécharger votre facture
-      ou retourner à votre tableau de bord.
+      {{ t('description') }}
     </p>
 
     <div class="payment-status">
       <div class="status-information">
-        <span class="status-label">Statut de la transaction</span>
-        <span class="status-value">Paiement validé</span>
+        <span class="status-label">
+          {{ t('transactionStatus') }}
+        </span>
+
+        <span class="status-value">
+          {{ t('paymentValidated') }}
+        </span>
       </div>
 
       <span class="status-indicator">
         <span class="status-dot"></span>
-        Réussi
+        {{ t('success') }}
       </span>
     </div>
 
@@ -46,8 +49,10 @@
         (click)="downloadBill()"
       >
         <tui-icon
-          [icon]="loading ? '@tui.loader-circle' : '@tui.download'"></tui-icon>
-        {{ loading ? 'Téléchargement...' : 'Télécharger ma facture' }}
+          [icon]="loading ? '@tui.loader-circle' : '@tui.download'"
+        ></tui-icon>
+
+        {{ loading ? t('downloading') : t('downloadInvoice') }}
       </button>
 
       <button
@@ -57,14 +62,14 @@
         (click)="onBack()"
       >
         <tui-icon icon="@tui.arrow-left"></tui-icon>
-        Retour au tableau de bord
+        {{ t('backToDashboard') }}
       </button>
 
     </div>
 
     <div class="success-footer">
-      <span>Merci de votre confiance.</span>
-      <span class="footer-brand">L'équipe RentServe</span>
+      <span>{{ t('thankYou') }}</span>
+      <span class="footer-brand">{{ t('team') }}</span>
     </div>
 
   </main>
