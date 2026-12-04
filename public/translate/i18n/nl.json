@@ -208,6 +208,26 @@
       "ariaLabel": "Beschikbare categorieën"
     }
   },
+  "categoryDelete": {
+    "title": "Verwijdering bevestigen",
+    "defaultMessage": "Weet u zeker dat u deze categorie wilt verwijderen?",
+    "irreversible": "Deze actie kan niet ongedaan worden gemaakt.",
+    "cancel": "Annuleren",
+    "delete": "Verwijderen",
+    "close": "Sluiten",
+    "notification": {
+      "success": "Succesvol verwijderd",
+      "error": "Verwijderen mislukt"
+    },
+    "messages": {
+      "success": "De categorie is succesvol verwijderd.",
+      "error": "De categorie kan niet worden verwijderd. Probeer het opnieuw."
+    },
+    "customMessages": {
+      "deleteCategory": "Weet u zeker dat u deze categorie wilt verwijderen?",
+      "deleteCategoryWarning": "Let op! U staat op het punt deze categorie definitief te verwijderen."
+    }
+  },
   "categoryMaterial": {
     "search": {
       "label": "Categorie zoeken",

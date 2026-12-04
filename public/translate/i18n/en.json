@@ -208,6 +208,26 @@
       "ariaLabel": "Available categories"
     }
   },
+  "categoryDelete": {
+    "title": "Confirm deletion",
+    "defaultMessage": "Are you sure you want to delete this category?",
+    "irreversible": "This action cannot be undone.",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "close": "Close",
+    "notification": {
+      "success": "Successfully deleted",
+      "error": "Deletion failed"
+    },
+    "messages": {
+      "success": "The category has been successfully deleted.",
+      "error": "Unable to delete this category. Please try again."
+    },
+    "customMessages": {
+      "deleteCategory": "Are you sure you want to delete this category?",
+      "deleteCategoryWarning": "Warning! You are about to permanently delete this category."
+    }
+  },
   "categoryMaterial": {
     "search": {
       "label": "Search a category",

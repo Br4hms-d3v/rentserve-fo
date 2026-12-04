@@ -208,6 +208,26 @@
       "ariaLabel": "Verfügbare Kategorien"
     }
   },
+  "categoryDelete": {
+    "title": "Löschen bestätigen",
+    "defaultMessage": "Möchten Sie diese Kategorie wirklich löschen?",
+    "irreversible": "Diese Aktion kann nicht rückgängig gemacht werden.",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "close": "Schließen",
+    "notification": {
+      "success": "Erfolgreich gelöscht",
+      "error": "Löschen fehlgeschlagen"
+    },
+    "messages": {
+      "success": "Die Kategorie wurde erfolgreich gelöscht.",
+      "error": "Die Kategorie konnte nicht gelöscht werden. Bitte versuchen Sie es erneut."
+    },
+    "customMessages": {
+      "deleteCategory": "Möchten Sie diese Kategorie wirklich löschen?",
+      "deleteCategoryWarning": "Achtung! Sie sind dabei, diese Kategorie endgültig zu löschen."
+    }
+  },
   "categoryMaterial": {
     "search": {
       "label": "Kategorie suchen",

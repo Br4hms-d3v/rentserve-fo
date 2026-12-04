@@ -208,6 +208,26 @@
       "ariaLabel": "Catégories disponibles"
     }
   },
+  "categoryDelete": {
+    "title": "Confirmer la suppression",
+    "defaultMessage": "Voulez-vous vraiment supprimer cette catégorie ?",
+    "irreversible": "Cette action est irréversible.",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "close": "Fermer",
+    "notification": {
+      "success": "Suppression réussie",
+      "error": "Échec de la suppression"
+    },
+    "messages": {
+      "success": "La catégorie a été supprimée avec succès.",
+      "error": "Impossible de supprimer cette catégorie. Veuillez réessayer."
+    },
+    "customMessages": {
+      "deleteCategory": "Voulez-vous vraiment supprimer cette catégorie ?",
+      "deleteCategoryWarning": "Attention ! Vous allez supprimer définitivement cette catégorie."
+    }
+  },
   "categoryMaterial": {
     "search": {
       "label": "Rechercher une catégorie",
