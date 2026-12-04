@@ -30,6 +30,7 @@ import { ReviewByIdModel } from '../model/review-by-id';
 import { ReviewEditUserMaterialForm } from '../model/review-edit-userMaterial-form';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { timer } from 'rxjs';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-review-edit-user-material',
@@ -43,6 +44,7 @@ import { timer } from 'rxjs';
     TuiLabel,
     TuiIcon,
     TuiNotificationTemplate,
+    TranslocoPipe,
   ],
   templateUrl: './review-edit-user-material.html',
   styleUrl: './review-edit-user-material.less',
@@ -54,6 +56,7 @@ export class ReviewEditUserMaterial implements OnInit {
   private readonly reviewService = inject(ReviewService); // Call the service to display comments
   private themeService = inject(ThemeService); // Call the service to change color theme
   private readonly destroyRef = inject(DestroyRef);
+  private readonly translocoService = inject(TranslocoService);
 
   protected readonly reviewId = this.context.data.reviewId;
   protected readonly isDarkMode = signal(false); // Change theme from light to dark
@@ -102,10 +105,8 @@ export class ReviewEditUserMaterial implements OnInit {
         },
 
         error: (error) => {
-          console.error('Erreur lors du chargement de l’avis :', error);
-
-          this.messageError = 'Impossible de charger votre avis. Veuillez réessayer.';
-
+          // console.error('Erreur lors du chargement de l’avis :', error);
+          this.messageError = this.translocoService.translate('reviewEdit.notification.loadError');
           this.isSuccess.set(false);
           this.show.set(true);
         },
@@ -131,9 +132,9 @@ export class ReviewEditUserMaterial implements OnInit {
       .subscribe({
         next: () => {
           this.isSaving.set(false);
-
-          this.messageSuccess = 'Votre avis a été mis à jour avec succès.';
-
+          this.messageSuccess = this.translocoService.translate(
+            'reviewEdit.notification.successMessage',
+          );
           this.isSuccess.set(true);
           this.show.set(true);
 
@@ -145,13 +146,10 @@ export class ReviewEditUserMaterial implements OnInit {
         },
 
         error: (error) => {
-          console.error('Erreur lors de la modification :', error);
-
+          // console.error('Erreur lors de la modification :', error);
           this.isSaving.set(false);
-
           this.messageError =
             'Une erreur est survenue lors de la mise à jour de votre avis. Veuillez réessayer.';
-
           this.isSuccess.set(false);
           this.show.set(true);
         },

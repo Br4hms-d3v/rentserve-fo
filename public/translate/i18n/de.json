@@ -1074,6 +1074,32 @@
       "close": "Schließen"
     }
   },
+  "reviewEdit": {
+    "title": "Ihre Bewertung bearbeiten",
+    "subtitle": "Teilen Sie Ihre Erfahrungen und passen Sie Ihre Bewertung an.",
+    "comment": {
+      "label": "Ihr Kommentar",
+      "placeholder": "Beschreiben Sie Ihre Erfahrungen...",
+      "required": "Bitte geben Sie einen Kommentar ein.",
+      "hint": "Ihr Kommentar sollte klar und konstruktiv sein."
+    },
+    "rating": {
+      "label": "Ihre Bewertung",
+      "description": "Wählen Sie eine Bewertung von 1 bis 5 Sternen.",
+      "required": "Bitte wählen Sie eine Bewertung aus."
+    },
+    "requiredHint": "* Pflichtfelder",
+    "save": "Änderungen speichern",
+    "saving": "Wird gespeichert...",
+    "notification": {
+      "successTitle": "Änderung erfolgreich",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "loadError": "Ihre Bewertung konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
+      "successMessage": "Ihre Bewertung wurde erfolgreich aktualisiert.",
+      "errorMessage": "Beim Aktualisieren Ihrer Bewertung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
+      "close": "Schließen"
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

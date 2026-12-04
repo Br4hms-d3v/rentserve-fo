@@ -1074,6 +1074,32 @@
       "close": "Fermer"
     }
   },
+  "reviewEdit": {
+    "title": "Modifier votre avis",
+    "subtitle": "Partagez votre expérience et ajustez votre note.",
+    "comment": {
+      "label": "Votre commentaire",
+      "placeholder": "Décrivez votre expérience...",
+      "required": "Veuillez saisir un commentaire.",
+      "hint": "Votre commentaire doit être clair et constructif."
+    },
+    "rating": {
+      "label": "Votre évaluation",
+      "description": "Sélectionnez une note de 1 à 5 étoiles.",
+      "required": "Veuillez sélectionner une note."
+    },
+    "requiredHint": "* Champs obligatoires",
+    "save": "Enregistrer les modifications",
+    "saving": "Enregistrement...",
+    "notification": {
+      "successTitle": "Modification réussie",
+      "errorTitle": "Une erreur est survenue",
+      "loadError": "Impossible de charger votre avis. Veuillez réessayer.",
+      "successMessage": "Votre avis a été mis à jour avec succès.",
+      "errorMessage": "Une erreur est survenue lors de la mise à jour de votre avis. Veuillez réessayer.",
+      "close": "Fermer"
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",

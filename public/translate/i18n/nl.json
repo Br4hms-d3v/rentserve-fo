@@ -1074,6 +1074,32 @@
       "close": "Sluiten"
     }
   },
+  "reviewEdit": {
+    "title": "Uw beoordeling bewerken",
+    "subtitle": "Deel uw ervaring en pas uw beoordeling aan.",
+    "comment": {
+      "label": "Uw reactie",
+      "placeholder": "Beschrijf uw ervaring...",
+      "required": "Voer een reactie in.",
+      "hint": "Uw reactie moet duidelijk en constructief zijn."
+    },
+    "rating": {
+      "label": "Uw beoordeling",
+      "description": "Selecteer een beoordeling van 1 tot 5 sterren.",
+      "required": "Selecteer een beoordeling."
+    },
+    "requiredHint": "* Verplichte velden",
+    "save": "Wijzigingen opslaan",
+    "saving": "Opslaan...",
+    "notification": {
+      "successTitle": "Wijziging geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "loadError": "Uw beoordeling kan niet worden geladen. Probeer het opnieuw.",
+      "successMessage": "Uw beoordeling is succesvol bijgewerkt.",
+      "errorMessage": "Er is een fout opgetreden bij het bijwerken van uw beoordeling. Probeer het opnieuw.",
+      "close": "Sluiten"
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

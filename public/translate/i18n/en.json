@@ -1074,6 +1074,32 @@
       "close": "Close"
     }
   },
+  "reviewEdit": {
+    "title": "Edit your review",
+    "subtitle": "Share your experience and adjust your rating.",
+    "comment": {
+      "label": "Your comment",
+      "placeholder": "Describe your experience...",
+      "required": "Please enter a comment.",
+      "hint": "Your comment should be clear and constructive."
+    },
+    "rating": {
+      "label": "Your rating",
+      "description": "Select a rating from 1 to 5 stars.",
+      "required": "Please enter a rating."
+    },
+    "requiredHint": "* Required fields",
+    "save": "Save changes",
+    "saving": "Saving...",
+    "notification": {
+      "successTitle": "Successfully updated",
+      "errorTitle": "An error occurred",
+      "loadError": "Unable to load your review. Please try again.",
+      "successMessage": "Your review has been successfully updated.",
+      "errorMessage": "An error occurred while updating your review. Please try again.",
+      "close": "Close"
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",
