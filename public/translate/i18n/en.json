@@ -1100,6 +1100,37 @@
       "close": "Close"
     }
   },
+  "reviewMaterial": {
+    "title": "Comments",
+    "subtitle": "Read users' reviews and feedback about this content.",
+    "create": "Add a comment",
+    "empty": {
+      "title": "No comments yet",
+      "description": "Be the first to share your opinion about this content."
+    },
+    "table": {
+      "comment": "Comment",
+      "rating": "Rating",
+      "user": "User",
+      "actions": "Actions"
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "pagination": {
+      "countOne": "comment",
+      "countMany": "comments"
+    },
+    "dialogs": {
+      "create": "New comment",
+      "edit": "Edit your comment",
+      "delete": "Confirm deletion"
+    },
+    "errors": {
+      "load": "An error occurred while loading the comments."
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

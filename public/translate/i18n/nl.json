@@ -1100,6 +1100,37 @@
       "close": "Sluiten"
     }
   },
+  "reviewMaterial": {
+    "title": "Reacties",
+    "subtitle": "Bekijk de beoordelingen en feedback van gebruikers over deze inhoud.",
+    "create": "Reactie toevoegen",
+    "empty": {
+      "title": "Nog geen reacties",
+      "description": "Wees de eerste om uw mening over deze inhoud te delen."
+    },
+    "table": {
+      "comment": "Reactie",
+      "rating": "Beoordeling",
+      "user": "Gebruiker",
+      "actions": "Acties"
+    },
+    "actions": {
+      "edit": "Bewerken",
+      "delete": "Verwijderen"
+    },
+    "pagination": {
+      "countOne": "reactie",
+      "countMany": "reacties"
+    },
+    "dialogs": {
+      "create": "Nieuwe reactie",
+      "edit": "Uw reactie bewerken",
+      "delete": "Verwijdering bevestigen"
+    },
+    "errors": {
+      "load": "Er is een fout opgetreden bij het laden van de reacties."
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

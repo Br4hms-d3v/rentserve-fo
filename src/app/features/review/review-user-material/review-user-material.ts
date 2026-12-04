@@ -21,10 +21,11 @@ import { ReviewDeleteUserMaterial } from '../review-delete-user-material/review-
 import { ReviewEditUserMaterial } from '../review-edit-user-material/review-edit-user-material';
 import { FormsModule } from '@angular/forms';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-review-user-material',
-  imports: [TuiButton, TuiPagination, TuiRating, TuiTable, TuiIcon, FormsModule],
+  imports: [TuiButton, TuiPagination, TuiRating, TuiTable, TuiIcon, FormsModule, TranslocoPipe],
   templateUrl: './review-user-material.html',
   styleUrl: './review-user-material.less',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -37,6 +38,7 @@ export class ReviewUserMaterial implements OnInit {
   private _themeService = inject(ThemeService); // Call the service to change color theme
   private readonly dialogs = inject(TuiDialogService); // Call Service to display modal
   private readonly destroyRef = inject(DestroyRef);
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false;
 

@@ -8,9 +8,10 @@
     <!-- En-tête -->
     <header class="review-header">
       <div>
-        <h1>Commentaires</h1>
+        <h1>{{ 'reviewMaterial.title' | transloco }}</h1>
+
         <p class="review-subtitle">
-          Consultez les avis et les retours des utilisateurs sur ce contenu.
+          {{ 'reviewMaterial.subtitle' | transloco }}
         </p>
       </div>
 
@@ -22,7 +23,7 @@
           iconStart="@tui.plus"
           (click)="createReview()"
         >
-          Ajouter un commentaire
+          {{ 'reviewMaterial.create' | transloco }}
         </button>
       }
     </header>
@@ -35,14 +36,16 @@
         <div class="empty-state">
           <tui-icon
             icon="@tui.message-square"
-            class="empty-icon"></tui-icon>
+            class="empty-icon"
+          ></tui-icon>
 
-          <h2>Aucun commentaire pour le moment</h2>
+          <h2>
+            {{ 'reviewMaterial.empty.title' | transloco }}
+          </h2>
 
           <p>
-            Soyez le premier à partager votre avis sur ce contenu.
+            {{ 'reviewMaterial.empty.description' | transloco }}
           </p>
-
         </div>
 
       } @else {
@@ -53,10 +56,21 @@
 
             <thead>
             <tr tuiThGroup>
-              <th tuiTh>Commentaire</th>
-              <th tuiTh>Note</th>
-              <th tuiTh>Utilisateur</th>
-              <th tuiTh class="action-column">Actions</th>
+              <th tuiTh>
+                {{ 'reviewMaterial.table.comment' | transloco }}
+              </th>
+
+              <th tuiTh>
+                {{ 'reviewMaterial.table.rating' | transloco }}
+              </th>
+
+              <th tuiTh>
+                {{ 'reviewMaterial.table.user' | transloco }}
+              </th>
+
+              <th tuiTh class="action-column">
+                {{ 'reviewMaterial.table.actions' | transloco }}
+              </th>
             </tr>
             </thead>
 
@@ -81,6 +95,7 @@
                         [ngModel]="review.rating"
                         [readonly]="true"
                       />
+
                       <span class="rating-value">
                         {{ review.rating }}/5
                       </span>
@@ -106,7 +121,7 @@
                           iconStart="@tui.pencil"
                           (click)="onEditReview(review.id)"
                         >
-                          Modifier
+                          {{ 'reviewMaterial.actions.edit' | transloco }}
                         </button>
 
                         <button
@@ -117,7 +132,7 @@
                           iconStart="@tui.trash"
                           (click)="onDeleteReview(review.id)"
                         >
-                          Supprimer
+                          {{ 'reviewMaterial.actions.delete' | transloco }}
                         </button>
 
                       </div>
@@ -133,9 +148,15 @@
 
         <!-- Pagination -->
         <footer class="review-footer">
-
           <span class="review-count">
-            {{ length }} commentaire(s)
+            {{ length }}
+
+            {{
+              (length === 1
+                  ? 'reviewMaterial.pagination.countOne'
+                  : 'reviewMaterial.pagination.countMany'
+              ) | transloco
+            }}
           </span>
 
           <tui-pagination
@@ -143,7 +164,6 @@
             [length]="Math.ceil(length / size)"
             (indexChange)="index = $event"
           />
-
         </footer>
 
       }

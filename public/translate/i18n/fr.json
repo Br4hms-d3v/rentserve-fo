@@ -1100,6 +1100,37 @@
       "close": "Fermer"
     }
   },
+  "reviewMaterial": {
+    "title": "Commentaires",
+    "subtitle": "Consultez les avis et les retours des utilisateurs sur ce contenu.",
+    "create": "Ajouter un commentaire",
+    "empty": {
+      "title": "Aucun commentaire pour le moment",
+      "description": "Soyez le premier à partager votre avis sur ce contenu."
+    },
+    "table": {
+      "comment": "Commentaire",
+      "rating": "Note",
+      "user": "Utilisateur",
+      "actions": "Actions"
+    },
+    "actions": {
+      "edit": "Modifier",
+      "delete": "Supprimer"
+    },
+    "pagination": {
+      "countOne": "commentaire",
+      "countMany": "commentaires"
+    },
+    "dialogs": {
+      "create": "Nouveau commentaire",
+      "edit": "Modifier votre commentaire",
+      "delete": "Confirmer la suppression"
+    },
+    "errors": {
+      "load": "Une erreur est survenue lors du chargement des commentaires."
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",

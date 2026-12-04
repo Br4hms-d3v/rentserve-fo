@@ -1100,6 +1100,37 @@
       "close": "Schließen"
     }
   },
+  "reviewMaterial": {
+    "title": "Kommentare",
+    "subtitle": "Lesen Sie die Bewertungen und Rückmeldungen der Benutzer zu diesem Inhalt.",
+    "create": "Kommentar hinzufügen",
+    "empty": {
+      "title": "Noch keine Kommentare",
+      "description": "Seien Sie der Erste, der seine Meinung zu diesem Inhalt teilt."
+    },
+    "table": {
+      "comment": "Kommentar",
+      "rating": "Bewertung",
+      "user": "Benutzer",
+      "actions": "Aktionen"
+    },
+    "actions": {
+      "edit": "Bearbeiten",
+      "delete": "Löschen"
+    },
+    "pagination": {
+      "countOne": "Kommentar",
+      "countMany": "Kommentare"
+    },
+    "dialogs": {
+      "create": "Neuer Kommentar",
+      "edit": "Ihren Kommentar bearbeiten",
+      "delete": "Löschung bestätigen"
+    },
+    "errors": {
+      "load": "Beim Laden der Kommentare ist ein Fehler aufgetreten."
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",
