@@ -975,6 +975,89 @@
       "identificationError": "Der Benutzer oder das Gerät konnte nicht identifiziert werden."
     }
   },
+  "rentalNotPaid": {
+    "header": {
+      "eyebrow": "KUNDENBEREICH",
+      "title": "Mein Warenkorb",
+      "description": "Sehen Sie sich Ihre ausstehenden Mietzahlungen an.",
+      "rentalCount": "Miete(n)"
+    },
+    "table": {
+      "title": "Meine Vermietungen",
+      "status": "Ausstehende Zahlung",
+      "material": "Gerät",
+      "service": "Service",
+      "period": "Zeitraum",
+      "schedule": "Mietzeiten",
+      "duration": "Dauer",
+      "amount": "Betrag",
+      "actions": "Aktionen"
+    },
+    "values": {
+      "notSpecified": "Nicht angegeben",
+      "noService": "Kein Service",
+      "to": "bis",
+      "days": "Tag(e)",
+      "hours": "Stunde(n)"
+    },
+    "mobile": {
+      "material": "GERÄT",
+      "amount": "BETRAG",
+      "service": "Service",
+      "startDate": "Mietbeginn",
+      "endDate": "Mietende",
+      "schedule": "Mietzeiten",
+      "duration": "Dauer"
+    },
+    "status": {
+      "toPay": "Zu bezahlen"
+    },
+    "actions": {
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "editAriaLabel": "Diese Vermietung bearbeiten",
+      "deleteAriaLabel": "Diese Vermietung löschen",
+      "pay": "Weiter zur Zahlung"
+    },
+    "summary": {
+      "title": "Gesamtsumme Ihres Warenkorbs",
+      "rentalsToPay": "Miete(n) zu bezahlen",
+      "totalAmount": "Gesamtbetrag"
+    },
+    "empty": {
+      "title": "Ihr Warenkorb ist leer",
+      "description": "Sie haben derzeit keine ausstehenden Mietzahlungen."
+    },
+    "payment": {
+      "urlNotFound": "Stripe-Zahlungs-URL nicht gefunden.",
+      "error": "Bei der Zahlung ist ein Fehler aufgetreten."
+    }
+  },
+  "reviewCreateUserMaterial": {
+    "title": "Teilen Sie Ihre Erfahrung",
+    "description": "Ihre Bewertung hilft anderen Nutzern, mehr über dieses Material zu erfahren.",
+    "comment": {
+      "label": "Ihr Kommentar",
+      "placeholder": "Beschreiben Sie Ihre Erfahrung mit diesem Material...",
+      "hint": "Beschreiben Sie Ihre Erfahrung klar und konstruktiv.",
+      "required": "Bitte geben Sie einen Kommentar ein."
+    },
+    "rating": {
+      "label": "Ihre Bewertung",
+      "hint": "Bewerten Sie dieses Material auf einer Skala von 1 bis 5 Sternen.",
+      "required": "Bitte vergeben Sie eine Bewertung zwischen 1 und 5 Sternen."
+    },
+    "actions": {
+      "saving": "Speichern...",
+      "submit": "Meine Bewertung speichern"
+    },
+    "notification": {
+      "label": "Kommentar",
+      "validationError": "Bitte füllen Sie das Formular aus und vergeben Sie eine Bewertung.",
+      "success": "Ihre Bewertung wurde erfolgreich gespeichert.",
+      "error": "Beim Speichern Ihrer Bewertung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

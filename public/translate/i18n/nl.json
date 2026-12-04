@@ -975,6 +975,89 @@
       "identificationError": "Kan de gebruiker of het materiaal niet identificeren."
     }
   },
+  "rentalNotPaid": {
+    "header": {
+      "eyebrow": "KLANTENZONE",
+      "title": "Mijn winkelwagen",
+      "description": "Bekijk uw verhuurtransacties die nog op betaling wachten.",
+      "rentalCount": "verhuur(en)"
+    },
+    "table": {
+      "title": "Mijn verhuurtransacties",
+      "status": "In afwachting van betaling",
+      "material": "Materiaal",
+      "service": "Dienst",
+      "period": "Periode",
+      "schedule": "Tijdstippen",
+      "duration": "Duur",
+      "amount": "Bedrag",
+      "actions": "Acties"
+    },
+    "values": {
+      "notSpecified": "Niet opgegeven",
+      "noService": "Geen dienst",
+      "to": "tot",
+      "days": "dag(en)",
+      "hours": "uur"
+    },
+    "mobile": {
+      "material": "MATERIAAL",
+      "amount": "BEDRAG",
+      "service": "Dienst",
+      "startDate": "Begindatum",
+      "endDate": "Einddatum",
+      "schedule": "Tijdstippen",
+      "duration": "Duur"
+    },
+    "status": {
+      "toPay": "Te betalen"
+    },
+    "actions": {
+      "edit": "Wijzigen",
+      "delete": "Verwijderen",
+      "editAriaLabel": "Deze verhuur wijzigen",
+      "deleteAriaLabel": "Deze verhuur verwijderen",
+      "pay": "Doorgaan naar betaling"
+    },
+    "summary": {
+      "title": "Totaal van uw winkelwagen",
+      "rentalsToPay": "verhuur(en) te betalen",
+      "totalAmount": "Totaalbedrag"
+    },
+    "empty": {
+      "title": "Uw winkelwagen is leeg",
+      "description": "U heeft momenteel geen verhuurtransacties die op betaling wachten."
+    },
+    "payment": {
+      "urlNotFound": "Stripe-betalings-URL niet gevonden.",
+      "error": "Er is een fout opgetreden tijdens de betaling."
+    }
+  },
+  "reviewCreateUserMaterial": {
+    "title": "Deel uw ervaring",
+    "description": "Uw beoordeling helpt andere gebruikers om meer over dit materiaal te weten te komen.",
+    "comment": {
+      "label": "Uw opmerking",
+      "placeholder": "Beschrijf uw ervaring met dit materiaal...",
+      "hint": "Beschrijf uw ervaring op een duidelijke en constructieve manier.",
+      "required": "Vul een opmerking in."
+    },
+    "rating": {
+      "label": "Uw beoordeling",
+      "hint": "Beoordeel dit materiaal op een schaal van 1 tot 5 sterren.",
+      "required": "Geef een beoordeling tussen 1 en 5 sterren."
+    },
+    "actions": {
+      "saving": "Bezig met opslaan...",
+      "submit": "Mijn beoordeling opslaan"
+    },
+    "notification": {
+      "label": "Opmerking",
+      "validationError": "Vul het formulier in en geef een beoordeling.",
+      "success": "Uw beoordeling is succesvol opgeslagen.",
+      "error": "Er is een fout opgetreden bij het opslaan van uw beoordeling. Probeer het opnieuw."
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

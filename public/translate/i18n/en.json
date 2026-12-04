@@ -975,6 +975,89 @@
       "identificationError": "Unable to identify the user or equipment."
     }
   },
+  "rentalNotPaid": {
+    "header": {
+      "eyebrow": "CUSTOMER AREA",
+      "title": "My cart",
+      "description": "View your rentals awaiting payment.",
+      "rentalCount": "rental(s)"
+    },
+    "table": {
+      "title": "My rentals",
+      "status": "Awaiting payment",
+      "material": "Equipment",
+      "service": "Service",
+      "period": "Period",
+      "schedule": "Schedule",
+      "duration": "Duration",
+      "amount": "Amount",
+      "actions": "Actions"
+    },
+    "values": {
+      "notSpecified": "Not specified",
+      "noService": "No service",
+      "to": "to",
+      "days": "day(s)",
+      "hours": "hour(s)"
+    },
+    "mobile": {
+      "material": "EQUIPMENT",
+      "amount": "AMOUNT",
+      "service": "Service",
+      "startDate": "Start date",
+      "endDate": "End date",
+      "schedule": "Schedule",
+      "duration": "Duration"
+    },
+    "status": {
+      "toPay": "To pay"
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "editAriaLabel": "Edit this rental",
+      "deleteAriaLabel": "Delete this rental",
+      "pay": "Proceed to payment"
+    },
+    "summary": {
+      "title": "Your cart total",
+      "rentalsToPay": "rental(s) to pay",
+      "totalAmount": "Total amount"
+    },
+    "empty": {
+      "title": "Your cart is empty",
+      "description": "You currently have no rentals awaiting payment."
+    },
+    "payment": {
+      "urlNotFound": "Stripe payment URL not found.",
+      "error": "An error occurred during payment."
+    }
+  },
+  "reviewCreateUserMaterial": {
+    "title": "Share your experience",
+    "description": "Your review will help other users learn more about this material.",
+    "comment": {
+      "label": "Your comment",
+      "placeholder": "Describe your experience with this material...",
+      "hint": "Describe your experience clearly and constructively.",
+      "required": "Please enter a comment."
+    },
+    "rating": {
+      "label": "Your rating",
+      "hint": "Rate this material on a scale of 1 to 5 stars.",
+      "required": "Please provide a rating between 1 and 5 stars."
+    },
+    "actions": {
+      "saving": "Saving...",
+      "submit": "Submit my review"
+    },
+    "notification": {
+      "label": "Review",
+      "validationError": "Please complete the form and provide a rating.",
+      "success": "Your review has been successfully saved.",
+      "error": "An error occurred while saving your review. Please try again."
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

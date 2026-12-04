@@ -975,6 +975,89 @@
       "identificationError": "Impossible d'identifier l'utilisateur ou le matériel."
     }
   },
+  "rentalNotPaid": {
+    "header": {
+      "eyebrow": "ESPACE CLIENT",
+      "title": "Mon panier",
+      "description": "Consultez vos locations en attente de paiement.",
+      "rentalCount": "location(s)"
+    },
+    "table": {
+      "title": "Mes locations",
+      "status": "En attente de paiement",
+      "material": "Matériel",
+      "service": "Service",
+      "period": "Période",
+      "schedule": "Horaires",
+      "duration": "Durée",
+      "amount": "Montant",
+      "actions": "Actions"
+    },
+    "values": {
+      "notSpecified": "Non renseigné",
+      "noService": "Aucun service",
+      "to": "au",
+      "days": "jour(s)",
+      "hours": "heure(s)"
+    },
+    "mobile": {
+      "material": "MATÉRIEL",
+      "amount": "MONTANT",
+      "service": "Service",
+      "startDate": "Date de début",
+      "endDate": "Date de fin",
+      "schedule": "Horaires",
+      "duration": "Durée"
+    },
+    "status": {
+      "toPay": "À payer"
+    },
+    "actions": {
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "editAriaLabel": "Modifier cette location",
+      "deleteAriaLabel": "Supprimer cette location",
+      "pay": "Procéder au paiement"
+    },
+    "summary": {
+      "title": "Total de votre panier",
+      "rentalsToPay": "location(s) à régler",
+      "totalAmount": "Montant total"
+    },
+    "empty": {
+      "title": "Votre panier est vide",
+      "description": "Vous n'avez aucune location en attente de paiement pour le moment."
+    },
+    "payment": {
+      "urlNotFound": "URL de paiement Stripe introuvable.",
+      "error": "Une erreur est survenue lors du paiement."
+    }
+  },
+  "reviewCreateUserMaterial": {
+    "title": "Partagez votre expérience",
+    "description": "Votre avis aidera les autres utilisateurs à mieux connaître ce matériel.",
+    "comment": {
+      "label": "Votre commentaire",
+      "placeholder": "Décrivez votre expérience avec ce matériel...",
+      "hint": "Décrivez votre expérience de manière claire et constructive.",
+      "required": "Veuillez saisir un commentaire."
+    },
+    "rating": {
+      "label": "Votre note",
+      "hint": "Évaluez ce matériel sur une échelle de 1 à 5 étoiles.",
+      "required": "Veuillez attribuer une note entre 1 et 5 étoiles."
+    },
+    "actions": {
+      "saving": "Enregistrement...",
+      "submit": "Enregistrer mon avis"
+    },
+    "notification": {
+      "label": "Commentaire",
+      "validationError": "Veuillez compléter le formulaire et attribuer une note.",
+      "success": "Votre avis a été enregistré avec succès.",
+      "error": "Une erreur est survenue lors de l’enregistrement de votre avis. Veuillez réessayer."
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",
