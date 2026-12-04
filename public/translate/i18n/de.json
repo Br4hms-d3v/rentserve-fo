@@ -281,6 +281,36 @@
       "load": "Fehler beim Laden der Dienstleistungskategorien"
     }
   },
+  "categoryFavorEdit": {
+    "title": "Kategorie bearbeiten",
+    "description": "Bearbeiten Sie unten die Informationen der Kategorie.",
+    "breadcrumbs": {
+      "home": "Startseite",
+      "editCategory": "Kategorie bearbeiten"
+    },
+    "form": {
+      "title": "Allgemeine Informationen",
+      "requiredInfo": "Mit einem Sternchen markierte Felder sind Pflichtfelder.",
+      "categoryName": "Kategoriename *",
+      "placeholder": "Z. B.: Zubehör",
+      "help": "Wählen Sie einen klaren und leicht erkennbaren Namen.",
+      "requiredError": "Der Kategoriename ist erforderlich.",
+      "maxLengthError": "Der Kategoriename darf maximal 100 Zeichen enthalten.",
+      "cancel": "Abbrechen",
+      "submit": "Änderungen speichern"
+    },
+    "notification": {
+      "success": "Änderung erfolgreich",
+      "error": "Ein Fehler ist aufgetreten",
+      "close": "Schließen"
+    },
+    "messages": {
+      "success": "Die Kategorie wurde erfolgreich geändert.",
+      "getError": "Die Kategorieinformationen konnten nicht abgerufen werden.",
+      "requiredError": "Bitte geben Sie den Kategorienamen ein.",
+      "updateError": "Beim Ändern der Kategorie ist ein Fehler aufgetreten."
+    }
+  },
   "materialList": {
     "breadcrumb": {
       "home": "Startseite",
