@@ -959,5 +959,28 @@
     "backToDashboard": "Zurück zum Dashboard",
     "thankYou": "Vielen Dank für Ihr Vertrauen.",
     "team": "Das RentServe-Team"
+  },
+  "earn": {
+    "title": "Meine monatlichen Einnahmen",
+    "description": "Verfolgen Sie Ihre Einnahmen und Ihr monatliches Ziel.",
+    "card": {
+      "title": "Kontostand dieses Monats",
+      "description": "Fortschritt in Richtung Ihres monatlichen Limits"
+    },
+    "chart": {
+      "earned": "Erhaltene Einnahmen",
+      "outOf": "von"
+    },
+    "progress": {
+      "title": "Monatlicher Fortschritt",
+      "ariaLabel": "Fortschritt der monatlichen Einnahmen"
+    },
+    "statistics": {
+      "earned": "Erhaltene Einnahmen",
+      "remaining": "Noch ausstehende Einnahmen"
+    },
+    "privacy": {
+      "hideAmounts": "Beträge ausblenden"
+    }
   }
 }

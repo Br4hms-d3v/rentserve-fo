@@ -958,5 +958,28 @@
     "backToDashboard": "Terug naar dashboard",
     "thankYou": "Bedankt voor uw vertrouwen.",
     "team": "Het RentServe-team"
+  },
+  "earn": {
+    "title": "Mijn maandelijkse inkomsten",
+    "description": "Volg uw inkomsten en uw maandelijkse doelstelling.",
+    "card": {
+      "title": "Saldo van deze maand",
+      "description": "Voortgang naar uw maandelijkse limiet"
+    },
+    "chart": {
+      "earned": "Ontvangen inkomsten",
+      "outOf": "van"
+    },
+    "progress": {
+      "title": "Maandelijkse voortgang",
+      "ariaLabel": "Voortgang van de maandelijkse inkomsten"
+    },
+    "statistics": {
+      "earned": "Ontvangen inkomsten",
+      "remaining": "Nog te ontvangen"
+    },
+    "privacy": {
+      "hideAmounts": "Bedragen verbergen"
+    }
   }
 }

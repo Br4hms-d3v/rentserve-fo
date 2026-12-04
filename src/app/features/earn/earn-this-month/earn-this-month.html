@@ -1,17 +1,17 @@
-
 <div
   class="earn-container"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
+  *transloco="let t; prefix: 'earn'"
 >
   <header class="page-header">
     <div>
-      <h1>Mes revenus mensuels</h1>
-      <p>Suivez vos revenus et votre objectif mensuel.</p>
+      <h1>{{ t('title') }}</h1>
+      <p>{{ t('description') }}</p>
     </div>
 
     <div class="month-badge">
-      <tui-icon icon="@tui.calendar" />
+      <tui-icon icon="@tui.calendar"></tui-icon>
       <span>{{ currentMonth }}</span>
     </div>
   </header>
@@ -20,12 +20,12 @@
 
     <div class="card-header">
       <div>
-        <h2>Solde de ce mois-ci</h2>
-        <p>Progression vers votre plafond mensuel</p>
+        <h2>{{ t('card.title') }}</h2>
+        <p>{{ t('card.description') }}</p>
       </div>
 
       <div class="card-icon">
-        <tui-icon icon="@tui.wallet" />
+        <tui-icon icon="@tui.wallet"></tui-icon>
       </div>
     </div>
 
@@ -37,19 +37,21 @@
         class="stacked"
       >
         <div class="salary-info">
-          <span class="chart-label">Revenus perçus</span>
+          <span class="chart-label">
+            {{ t('chart.earned') }}
+          </span>
 
           <h3 [tuiSensitive]="sensitive">
-            {{ salary | number: '1.2-2' }} €
+            {{ salary | number: '1.2-2': currentLocale }} €
           </h3>
 
           <p>
-            sur
-            {{ maxSalary | number: '1.2-2' }} €
+            {{ t('chart.outOf') }}
+            {{ maxSalary | number: '1.2-2': currentLocale }} €
           </p>
 
           <span class="percentage">
-            {{ percentage | number: '1.0-0' }} %
+            {{ percentage | number: '1.0-0': currentLocale }} %
           </span>
         </div>
       </tui-arc-chart>
@@ -58,7 +60,7 @@
 
     <div class="progress-section">
       <div class="progress-labels">
-        <span>Progression mensuelle</span>
+        <span>{{ t('progress.title') }}</span>
         <strong>{{ percentage | number: '1.0-0' }} %</strong>
       </div>
 
@@ -68,7 +70,7 @@
         [attr.aria-valuenow]="percentage"
         aria-valuemin="0"
         aria-valuemax="100"
-        aria-label="Progression des revenus mensuels"
+        [attr.aria-label]="t('progress.ariaLabel')"
       >
         <div
           class="progress-value"
@@ -81,28 +83,28 @@
 
       <div class="stat-item">
         <div class="stat-icon earned-icon">
-          <tui-icon icon="@tui.wallet" />
+          <tui-icon icon="@tui.wallet"></tui-icon>
         </div>
 
         <div class="stat-content">
-          <span>Revenus perçus</span>
+          <span>{{ t('statistics.earned') }}</span>
 
           <strong [tuiSensitive]="sensitive">
-            {{ salary | number: '1.2-2' }} €
+            {{ salary | number: '1.2-2': currentLocale }} €
           </strong>
         </div>
       </div>
 
       <div class="stat-item">
         <div class="stat-icon remaining-icon">
-          <tui-icon icon="@tui.target" />
+          <tui-icon icon="@tui.target"></tui-icon>
         </div>
 
         <div class="stat-content">
-          <span>Reste à percevoir</span>
+          <span>{{ t('statistics.remaining') }}</span>
 
           <strong [tuiSensitive]="sensitive">
-            {{ remainingSalary | number: '1.2-2' }} €
+            {{ remainingSalary | number: '1.2-2': currentLocale }} €
           </strong>
         </div>
       </div>
@@ -116,7 +118,7 @@
           type="checkbox"
           [(ngModel)]="sensitive"
         />
-        <span>Masquer les montants</span>
+        <span>{{ t('privacy.hideAmounts') }}</span>
       </label>
     </div>
 

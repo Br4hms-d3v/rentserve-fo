@@ -958,5 +958,28 @@
     "backToDashboard": "Retour au tableau de bord",
     "thankYou": "Merci de votre confiance.",
     "team": "L'équipe RentServe"
+  },
+  "earn": {
+    "title": "Mes revenus mensuels",
+    "description": "Suivez vos revenus et votre objectif mensuel.",
+    "card": {
+      "title": "Solde de ce mois-ci",
+      "description": "Progression vers votre plafond mensuel"
+    },
+    "chart": {
+      "earned": "Revenus perçus",
+      "outOf": "sur"
+    },
+    "progress": {
+      "title": "Progression mensuelle",
+      "ariaLabel": "Progression des revenus mensuels"
+    },
+    "statistics": {
+      "earned": "Revenus perçus",
+      "remaining": "Reste à percevoir"
+    },
+    "privacy": {
+      "hideAmounts": "Masquer les montants"
+    }
   }
 }

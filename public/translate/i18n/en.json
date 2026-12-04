@@ -958,5 +958,28 @@
     "backToDashboard": "Back to dashboard",
     "thankYou": "Thank you for your trust.",
     "team": "The RentServe Team"
+  },
+  "earn": {
+    "title": "My Monthly Earnings",
+    "description": "Track your earnings and monthly target.",
+    "card": {
+      "title": "This Month's Balance",
+      "description": "Progress towards your monthly limit"
+    },
+    "chart": {
+      "earned": "Earnings received",
+      "outOf": "out of"
+    },
+    "progress": {
+      "title": "Monthly Progress",
+      "ariaLabel": "Monthly earnings progress"
+    },
+    "statistics": {
+      "earned": "Earnings received",
+      "remaining": "Remaining earnings"
+    },
+    "privacy": {
+      "hideAmounts": "Hide amounts"
+    }
   }
 }
