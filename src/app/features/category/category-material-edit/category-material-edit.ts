@@ -15,6 +15,7 @@ import { CategoryService } from '../service/category-service';
 import { CategoryDetailModel } from '../model/categoryDetail';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { CategoryForm } from '../model/category-form';
+import { TranslocoDirective, TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-category-material-edit',
@@ -29,6 +30,8 @@ import { CategoryForm } from '../model/category-form';
     TuiInput,
     TuiButton,
     TuiNotificationTemplate,
+    TranslocoPipe,
+    TranslocoDirective,
   ],
   templateUrl: './category-material-edit.html',
   styleUrl: './category-material-edit.less',
@@ -38,6 +41,7 @@ export class CategoryMaterialEdit implements OnInit {
   private readonly _categoryService = inject(CategoryService); // Call the service to get the id of category and update the category
   private readonly _router = inject(Router); // Tool to navigate
   private themeService = inject(ThemeService); // Call the service to change color theme
+  private readonly _translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
@@ -52,11 +56,12 @@ export class CategoryMaterialEdit implements OnInit {
   // Breadcrumbs
   protected links = [
     {
-      caption: "Page d\'accueil",
+      caption: 'breadcrumbs.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Modification catégorie',
+      caption: "breadcrumbs.editCategory'",
+      routerLink: null,
     },
   ];
 
@@ -86,6 +91,11 @@ export class CategoryMaterialEdit implements OnInit {
         this.categoryModel = categoryName;
         this.editCategoryForm.get('nameCategory')?.patchValue(this.categoryModel.nameCategory);
       },
+      error: () => {
+        this.messageError = this._translocoService.translate(
+          'categoryMaterialEdit.messages.getError',
+        );
+      },
     });
   }
 
@@ -93,7 +103,9 @@ export class CategoryMaterialEdit implements OnInit {
     this.editCategoryForm.markAllAsTouched();
 
     if (this.editCategoryForm.invalid) {
-      this.messageError = 'Veuillez renseigner le nom de la catégorie.';
+      this.messageError = this._translocoService.translate(
+        'categoryMaterialEdit.messages.requiredError',
+      );
       this.messageSuccess = '';
       this.isSuccess.set(false);
       this.show.set(true);
@@ -107,8 +119,9 @@ export class CategoryMaterialEdit implements OnInit {
     this._categoryService.editCategory(this.categoryId, categoryData).subscribe({
       next: (updatedCategory) => {
         this.editCategoryForm.patchValue(updatedCategory);
-
-        this.messageSuccess = 'La catégorie a été modifiée avec succès.';
+        this.messageSuccess = this._translocoService.translate(
+          'categoryMaterialEdit.messages.success',
+        );
         this.messageError = '';
         this.isSuccess.set(true);
         this.show.set(true);
@@ -118,10 +131,9 @@ export class CategoryMaterialEdit implements OnInit {
         }, 2000);
       },
       error: (error: { error?: { message?: string } }) => {
-        this.messageError =
-          error.error?.message ??
-          'Une erreur est survenue lors de la modification de la catégorie.';
-
+        this.messageError = this._translocoService.translate(
+          'categoryMaterialEdit.messages.updateError',
+        );
         this.messageSuccess = '';
         this.isSuccess.set(false);
         this.show.set(true);

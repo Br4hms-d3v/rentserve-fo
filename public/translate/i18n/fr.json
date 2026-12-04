@@ -255,6 +255,36 @@
       "load": "Erreur lors du chargement des catégories"
     }
   },
+  "categoryMaterialEdit": {
+    "title": "Modifier la catégorie",
+    "description": "Modifiez les informations de la catégorie ci-dessous.",
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "editCategory": "Modification catégorie"
+    },
+    "form": {
+      "title": "Informations générales",
+      "requiredInfo": "Les champs marqués d'un astérisque sont obligatoires.",
+      "categoryName": "Nom de la catégorie *",
+      "placeholder": "Ex. : Matériel informatique",
+      "help": "Choisissez un nom clair et facilement identifiable.",
+      "requiredError": "Le nom de la catégorie est obligatoire.",
+      "maxLengthError": "Le nom de la catégorie ne peut pas dépasser 100 caractères.",
+      "cancel": "Annuler",
+      "submit": "Enregistrer les modifications"
+    },
+    "notification": {
+      "success": "Modification réussie",
+      "error": "Une erreur est survenue",
+      "close": "Fermer"
+    },
+    "messages": {
+      "success": "La catégorie a été modifiée avec succès.",
+      "getError": "Impossible de récupérer les informations de la catégorie.",
+      "requiredError": "Veuillez renseigner le nom de la catégorie.",
+      "updateError": "Une erreur est survenue lors de la modification de la catégorie."
+    }
+  },
   "categoryFavor": {
     "search": {
       "label": "Rechercher une catégorie",

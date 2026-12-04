@@ -255,6 +255,36 @@
       "load": "Error while loading categories"
     }
   },
+  "categoryMaterialEdit": {
+    "title": "Edit category",
+    "description": "Edit the category information below.",
+    "breadcrumbs": {
+      "home": "Home",
+      "editCategory": "Edit category"
+    },
+    "form": {
+      "title": "General information",
+      "requiredInfo": "Fields marked with an asterisk are required.",
+      "categoryName": "Category name *",
+      "placeholder": "E.g.: Computer equipment",
+      "help": "Choose a clear and easily identifiable name.",
+      "requiredError": "The category name is required.",
+      "maxLengthError": "The category name cannot exceed 100 characters.",
+      "cancel": "Cancel",
+      "submit": "Save changes"
+    },
+    "notification": {
+      "success": "Update successful",
+      "error": "An error occurred",
+      "close": "Close"
+    },
+    "messages": {
+      "success": "The category has been successfully updated.",
+      "getError": "Unable to retrieve the category information.",
+      "requiredError": "Please enter the category name.",
+      "updateError": "An error occurred while updating the category."
+    }
+  },
   "categoryFavor": {
     "search": {
       "label": "Search a category",

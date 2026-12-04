@@ -255,6 +255,36 @@
       "load": "Fout bij het laden van de categorieën"
     }
   },
+  "categoryMaterialEdit": {
+    "title": "Categorie bewerken",
+    "description": "Bewerk hieronder de gegevens van de categorie.",
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "editCategory": "Categorie bewerken"
+    },
+    "form": {
+      "title": "Algemene informatie",
+      "requiredInfo": "Velden met een sterretje zijn verplicht.",
+      "categoryName": "Categorienaam *",
+      "placeholder": "Bijv.: Computerapparatuur",
+      "help": "Kies een duidelijke en gemakkelijk herkenbare naam.",
+      "requiredError": "De categorienaam is verplicht.",
+      "maxLengthError": "De categorienaam mag niet langer zijn dan 100 tekens.",
+      "cancel": "Annuleren",
+      "submit": "Wijzigingen opslaan"
+    },
+    "notification": {
+      "success": "Wijziging geslaagd",
+      "error": "Er is een fout opgetreden",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "success": "De categorie is succesvol gewijzigd.",
+      "getError": "De categoriegegevens kunnen niet worden opgehaald.",
+      "requiredError": "Vul de categorienaam in.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van de categorie."
+    }
+  },
   "categoryFavor": {
     "search": {
       "label": "Categorie zoeken",
