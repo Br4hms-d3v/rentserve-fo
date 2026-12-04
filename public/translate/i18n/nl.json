@@ -940,6 +940,41 @@
       "list": "Dienstenlijst"
     }
   },
+  "rentalCreate": {
+    "title": "Materiaalverhuur",
+    "subtitle": "Stel de begin- en einddatum en de tijdstippen van uw verhuur in.",
+    "period": {
+      "title": "Verhuurperiode",
+      "description": "Selecteer de gewenste datums.",
+      "dateStart": "Begindatum",
+      "dateEnd": "Einddatum",
+      "dateStartRequired": "Selecteer een begindatum.",
+      "dateEndRequired": "Selecteer een einddatum."
+    },
+    "schedule": {
+      "title": "Verhuururen",
+      "description": "Geef de begin- en eindtijd op.",
+      "startTime": "Begintijd",
+      "endTime": "Eindtijd",
+      "startTimeRequired": "Selecteer een begintijd.",
+      "endTimeRequired": "Selecteer een eindtijd."
+    },
+    "validation": {
+      "invalidPeriod": "De einddatum en eindtijd moeten later zijn dan de begindatum en begintijd."
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "confirm": "Verhuur bevestigen",
+      "submitting": "Opslaan..."
+    },
+    "notification": {
+      "title": "Verhuur",
+      "close": "Sluiten",
+      "success": "Uw verhuur is succesvol geregistreerd.",
+      "error": "Er is een fout opgetreden bij het registreren van uw verhuur.",
+      "identificationError": "Kan de gebruiker of het materiaal niet identificeren."
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

@@ -940,6 +940,41 @@
       "list": "Diensteliste"
     }
   },
+  "rentalCreate": {
+    "title": "Gerätevermietung",
+    "subtitle": "Legen Sie die Mietdaten und Mietzeiten fest.",
+    "period": {
+      "title": "Mietzeitraum",
+      "description": "Wählen Sie die gewünschten Daten aus.",
+      "dateStart": "Mietbeginn",
+      "dateEnd": "Mietende",
+      "dateStartRequired": "Bitte wählen Sie ein Startdatum aus.",
+      "dateEndRequired": "Bitte wählen Sie ein Enddatum aus."
+    },
+    "schedule": {
+      "title": "Mietzeiten",
+      "description": "Geben Sie die Start- und Endzeiten an.",
+      "startTime": "Startzeit",
+      "endTime": "Endzeit",
+      "startTimeRequired": "Bitte wählen Sie eine Startzeit aus.",
+      "endTimeRequired": "Bitte wählen Sie eine Endzeit aus."
+    },
+    "validation": {
+      "invalidPeriod": "Das Enddatum und die Endzeit müssen nach dem Startdatum und der Startzeit liegen."
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "confirm": "Miete bestätigen",
+      "submitting": "Wird gespeichert..."
+    },
+    "notification": {
+      "title": "Vermietung",
+      "close": "Schließen",
+      "success": "Ihre Vermietung wurde erfolgreich registriert.",
+      "error": "Beim Speichern Ihrer Vermietung ist ein Fehler aufgetreten.",
+      "identificationError": "Der Benutzer oder das Gerät konnte nicht identifiziert werden."
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

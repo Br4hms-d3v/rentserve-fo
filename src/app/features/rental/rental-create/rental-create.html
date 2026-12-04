@@ -5,19 +5,19 @@
 >
   <div class="rental-content">
 
-    <!-- En-tête -->
+    <!-- Header -->
     <header class="rental-header">
       <div class="header-icon">
         <tui-icon icon="@tui.calendar-days"></tui-icon>
       </div>
 
       <div class="header-text">
-        <h1>Location du matériel</h1>
-        <p>Définissez les dates et les horaires de votre location.</p>
+        <h1>{{ 'rentalCreate.title' | transloco }}</h1>
+        <p>{{ 'rentalCreate.subtitle' | transloco }}</p>
       </div>
     </header>
 
-    <!-- Formulaire -->
+    <!-- Form -->
     <form
       [formGroup]="rentalCreateForm"
       (ngSubmit)="rentalCreate()"
@@ -27,7 +27,7 @@
 
       <div class="rental-card">
 
-        <!-- Période de location -->
+        <!-- Rental period -->
         <section class="rental-section">
 
           <div class="section-heading">
@@ -36,16 +36,18 @@
             </div>
 
             <div>
-              <h2>Période de location</h2>
-              <p>Sélectionnez les dates souhaitées.</p>
+              <h2>{{ 'rentalCreate.period.title' | transloco }}</h2>
+              <p>{{ 'rentalCreate.period.description' | transloco }}</p>
             </div>
           </div>
 
           <div class="form-grid">
 
-            <!-- Date de début -->
+            <!-- Start date -->
             <div class="form-field">
-              <label for="dateStart">Date de début</label>
+              <label for="dateStart">
+                {{ 'rentalCreate.period.dateStart' | transloco }}
+              </label>
 
               <input
                 id="dateStart"
@@ -64,14 +66,16 @@
                 rentalCreateForm.controls.dateStart.hasError('required')
                 ) {
                 <span class="field-error">
-                  Veuillez sélectionner une date de début.
+                  {{ 'rentalCreate.period.dateStartRequired' | transloco }}
                 </span>
               }
             </div>
 
-            <!-- Date de fin -->
+            <!-- End date -->
             <div class="form-field">
-              <label for="dateEnd">Date de fin</label>
+              <label for="dateEnd">
+                {{ 'rentalCreate.period.dateEnd' | transloco }}
+              </label>
 
               <input
                 id="dateEnd"
@@ -90,7 +94,7 @@
                 rentalCreateForm.controls.dateEnd.hasError('required')
                 ) {
                 <span class="field-error">
-                  Veuillez sélectionner une date de fin.
+                  {{ 'rentalCreate.period.dateEndRequired' | transloco }}
                 </span>
               }
             </div>
@@ -100,7 +104,7 @@
 
         <div class="section-divider"></div>
 
-        <!-- Horaires de location -->
+        <!-- Rental schedule -->
         <section class="rental-section">
 
           <div class="section-heading">
@@ -109,16 +113,18 @@
             </div>
 
             <div>
-              <h2>Horaires de location</h2>
-              <p>Précisez les heures de début et de fin.</p>
+              <h2>{{ 'rentalCreate.schedule.title' | transloco }}</h2>
+              <p>{{ 'rentalCreate.schedule.description' | transloco }}</p>
             </div>
           </div>
 
           <div class="form-grid">
 
-            <!-- Heure de début -->
+            <!-- Start time -->
             <div class="form-field">
-              <label for="startTime">Heure de début</label>
+              <label for="startTime">
+                {{ 'rentalCreate.schedule.startTime' | transloco }}
+              </label>
 
               <input
                 id="startTime"
@@ -136,14 +142,16 @@
                 rentalCreateForm.controls.startTime.hasError('required')
                 ) {
                 <span class="field-error">
-                  Veuillez sélectionner une heure de début.
+                  {{ 'rentalCreate.schedule.startTimeRequired' | transloco }}
                 </span>
               }
             </div>
 
-            <!-- Heure de fin -->
+            <!-- End time -->
             <div class="form-field">
-              <label for="endTime">Heure de fin</label>
+              <label for="endTime">
+                {{ 'rentalCreate.schedule.endTime' | transloco }}
+              </label>
 
               <input
                 id="endTime"
@@ -161,14 +169,14 @@
                 rentalCreateForm.controls.endTime.hasError('required')
                 ) {
                 <span class="field-error">
-                  Veuillez sélectionner une heure de fin.
+                  {{ 'rentalCreate.schedule.endTimeRequired' | transloco }}
                 </span>
               }
             </div>
 
           </div>
 
-          <!-- Validation globale de la période -->
+          <!-- Period validation -->
           @if (
             rentalCreateForm.hasError('invalidRentalPeriod') &&
             rentalCreateForm.touched
@@ -177,8 +185,7 @@
               <tui-icon icon="@tui.alert-circle"></tui-icon>
 
               <span>
-                La date et l'heure de fin doivent être postérieures
-                à la date et à l'heure de début.
+                {{ 'rentalCreate.validation.invalidPeriod' | transloco }}
               </span>
             </div>
           }
@@ -200,7 +207,7 @@
           (click)="resetForm()"
         >
           <tui-icon icon="@tui.x"></tui-icon>
-          Annuler
+          {{ 'rentalCreate.actions.cancel' | transloco }}
         </button>
 
         <button
@@ -216,9 +223,9 @@
           ></tui-icon>
 
           {{
-            isSubmitting()
-              ? 'Enregistrement...'
-              : 'Confirmer la location'
+            (isSubmitting()
+              ? 'rentalCreate.actions.submitting'
+              : 'rentalCreate.actions.confirm') | transloco
           }}
         </button>
 
@@ -231,7 +238,7 @@
 <!-- Notification -->
 <ng-template
   [tuiNotificationOptions]="{
-    label: 'Location',
+    label: 'rentalCreate.notification.title' | transloco,
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -247,6 +254,6 @@
     type="button"
     (click)="show.set(false)"
   >
-    Fermer
+    {{ 'rentalCreate.notification.close' | transloco }}
   </button>
 </ng-template>

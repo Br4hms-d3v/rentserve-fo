@@ -940,6 +940,41 @@
       "list": "Liste des services"
     }
   },
+  "rentalCreate": {
+    "title": "Location du matériel",
+    "subtitle": "Définissez les dates et les horaires de votre location.",
+    "period": {
+      "title": "Période de location",
+      "description": "Sélectionnez les dates souhaitées.",
+      "dateStart": "Date de début",
+      "dateEnd": "Date de fin",
+      "dateStartRequired": "Veuillez sélectionner une date de début.",
+      "dateEndRequired": "Veuillez sélectionner une date de fin."
+    },
+    "schedule": {
+      "title": "Horaires de location",
+      "description": "Précisez les heures de début et de fin.",
+      "startTime": "Heure de début",
+      "endTime": "Heure de fin",
+      "startTimeRequired": "Veuillez sélectionner une heure de début.",
+      "endTimeRequired": "Veuillez sélectionner une heure de fin."
+    },
+    "validation": {
+      "invalidPeriod": "La date et l'heure de fin doivent être postérieures à la date et à l'heure de début."
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "confirm": "Confirmer la location",
+      "submitting": "Enregistrement..."
+    },
+    "notification": {
+      "title": "Location",
+      "close": "Fermer",
+      "success": "Votre location a été enregistrée avec succès.",
+      "error": "Une erreur est survenue lors de l'enregistrement de votre location.",
+      "identificationError": "Impossible d'identifier l'utilisateur ou le matériel."
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",

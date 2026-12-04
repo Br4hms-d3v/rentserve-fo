@@ -940,6 +940,41 @@
       "list": "Services list"
     }
   },
+  "rentalCreate": {
+    "title": "Equipment rental",
+    "subtitle": "Set the dates and times of your rental.",
+    "period": {
+      "title": "Rental period",
+      "description": "Select your desired dates.",
+      "dateStart": "Start date",
+      "dateEnd": "End date",
+      "dateStartRequired": "Please select a start date.",
+      "dateEndRequired": "Please select an end date."
+    },
+    "schedule": {
+      "title": "Rental schedule",
+      "description": "Specify the start and end times.",
+      "startTime": "Start time",
+      "endTime": "End time",
+      "startTimeRequired": "Please select a start time.",
+      "endTimeRequired": "Please select an end time."
+    },
+    "validation": {
+      "invalidPeriod": "The end date and time must be later than the start date and time."
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "confirm": "Confirm rental",
+      "submitting": "Saving..."
+    },
+    "notification": {
+      "title": "Rental",
+      "close": "Close",
+      "success": "Your rental has been successfully registered.",
+      "error": "An error occurred while registering your rental.",
+      "identificationError": "Unable to identify the user or equipment."
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

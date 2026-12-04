@@ -30,35 +30,27 @@ import { RentalService } from '../service/rental-service';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { ActivatedRoute } from '@angular/router';
 import { UserFavorModel } from '../../userFavor/model/userFavor';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-rental-create',
-  imports: [ReactiveFormsModule, TuiButton, TuiIcon, TuiNotificationTemplate],
+  imports: [ReactiveFormsModule, TuiButton, TuiIcon, TuiNotificationTemplate, TranslocoPipe],
   templateUrl: './rental-create.html',
   styleUrl: './rental-create.less',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class RentalCreate implements OnInit {
-  // =========================================
-  // INJECTIONS
-  // =========================================
-
   private readonly _authService = inject(AuthService);
   private readonly _rentalService = inject(RentalService);
   private readonly _themeService = inject(ThemeService);
   private readonly _route = inject(ActivatedRoute);
   private readonly _destroyRef = inject(DestroyRef);
-
-  // =========================================
-  // SIGNALS
-  // =========================================
+  private readonly _translocoService = inject(TranslocoService);
 
   readonly isDarkMode = signal(false);
-
   protected readonly show = signal(false);
   protected readonly isSuccess = signal(false);
   protected readonly isSubmitting = signal(false);
-
   protected readonly messageError = signal('');
   protected readonly messageSuccess = signal('');
 
@@ -74,7 +66,6 @@ export class RentalCreate implements OnInit {
   // =========================================
 
   protected readonly min = this.toIsoDate(new Date());
-
   protected readonly max = this.toIsoDate(this.addDays(new Date(), 90));
 
   // =========================================
@@ -208,7 +199,9 @@ export class RentalCreate implements OnInit {
       this.userMaterialId <= 0
     ) {
       this.messageSuccess.set('');
-      this.messageError.set("Impossible d'identifier l'utilisateur ou le matériel.");
+      this.messageError.set(
+        this._translocoService.translate('rentalCreate.notification.identificationError'),
+      );
       this.isSuccess.set(false);
       this.show.set(true);
       return;
@@ -244,7 +237,9 @@ export class RentalCreate implements OnInit {
         // Succès
         next: () => {
           this.messageError.set('');
-          this.messageSuccess.set('Votre location a été enregistrée avec succès.');
+          this.messageSuccess.set(
+            this._translocoService.translate('rentalCreate.notification.success'),
+          );
           this.isSuccess.set(true);
           this.show.set(true);
         },
@@ -252,7 +247,7 @@ export class RentalCreate implements OnInit {
         error: () => {
           this.messageSuccess.set('');
           this.messageError.set(
-            "Une erreur est survenue lors de l'enregistrement de votre location.",
+            this._translocoService.translate('rentalCreate.notification.error'),
           );
           this.isSuccess.set(false);
           this.show.set(true);
