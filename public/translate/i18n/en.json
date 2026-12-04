@@ -1058,6 +1058,22 @@
       "error": "An error occurred while saving your review. Please try again."
     }
   },
+  "reviewDelete": {
+    "title": "Delete your review",
+    "subtitle": "This action requires your confirmation.",
+    "question": "Do you really want to delete your comment?",
+    "warning": "This action is irreversible. Your comment will be permanently deleted.",
+    "cancel": "Cancel",
+    "delete": "Delete permanently",
+    "deleting": "Deleting...",
+    "notification": {
+      "successTitle": "Deletion successful",
+      "errorTitle": "An error occurred",
+      "successMessage": "Your comment has been successfully deleted.",
+      "errorMessage": "An error occurred while deleting your comment. Please try again.",
+      "close": "Close"
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

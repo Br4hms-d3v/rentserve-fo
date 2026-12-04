@@ -9,24 +9,21 @@
     </div>
 
     <div class="delete-header__content">
-      <h2>Supprimer votre avis</h2>
-      <p>
-        Cette action nécessite votre confirmation.
-      </p>
+      <h2>{{ 'reviewDelete.title' | transloco }}</h2>
+      <p>{{ 'reviewDelete.subtitle' | transloco }}</p>
     </div>
   </div>
 
   <div class="delete-content">
     <p class="delete-question">
-      Souhaitez-vous vraiment supprimer votre commentaire ?
+      {{ 'reviewDelete.question' | transloco }}
     </p>
 
     <div class="delete-warning">
       <tui-icon icon="@tui.info"></tui-icon>
 
       <span>
-        Cette action est irréversible. Votre commentaire
-        sera définitivement supprimé.
+        {{ 'reviewDelete.warning' | transloco }}
       </span>
     </div>
   </div>
@@ -42,7 +39,7 @@
       [disabled]="isDeleting()"
       (click)="onBack()"
     >
-      Annuler
+      {{ 'reviewDelete.cancel' | transloco }}
     </button>
 
     <button
@@ -55,14 +52,22 @@
       [disabled]="isDeleting()"
       (click)="onDelete()"
     >
-      {{ isDeleting() ? 'Suppression...' : 'Supprimer définitivement' }}
+      {{
+        isDeleting()
+          ? ('reviewDelete.deleting' | transloco)
+          : ('reviewDelete.delete' | transloco)
+      }}
     </button>
   </div>
 </div>
 
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Suppression réussie' : 'Une erreur est survenue',
+    label: (
+      isSuccess()
+        ? 'reviewDelete.notification.successTitle'
+        : 'reviewDelete.notification.errorTitle'
+    ) | transloco,
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -81,7 +86,7 @@
       size="s"
       (click)="show.set(false)"
     >
-      Fermer
+      {{ 'reviewDelete.notification.close' | transloco }}
     </button>
   </div>
 </ng-template>

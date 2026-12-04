@@ -1058,6 +1058,22 @@
       "error": "Beim Speichern Ihrer Bewertung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
     }
   },
+  "reviewDelete": {
+    "title": "Ihre Bewertung löschen",
+    "subtitle": "Diese Aktion erfordert Ihre Bestätigung.",
+    "question": "Möchten Sie Ihren Kommentar wirklich löschen?",
+    "warning": "Diese Aktion kann nicht rückgängig gemacht werden. Ihr Kommentar wird endgültig gelöscht.",
+    "cancel": "Abbrechen",
+    "delete": "Endgültig löschen",
+    "deleting": "Wird gelöscht...",
+    "notification": {
+      "successTitle": "Erfolgreich gelöscht",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "successMessage": "Ihr Kommentar wurde erfolgreich gelöscht.",
+      "errorMessage": "Beim Löschen ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
+      "close": "Schließen"
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

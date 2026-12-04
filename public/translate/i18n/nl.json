@@ -1058,6 +1058,22 @@
       "error": "Er is een fout opgetreden bij het opslaan van uw beoordeling. Probeer het opnieuw."
     }
   },
+  "reviewDelete": {
+    "title": "Verwijder uw beoordeling",
+    "subtitle": "Deze actie vereist uw bevestiging.",
+    "question": "Wilt u uw reactie echt verwijderen?",
+    "warning": "Deze actie is onomkeerbaar. Uw reactie wordt definitief verwijderd.",
+    "cancel": "Annuleren",
+    "delete": "Definitief verwijderen",
+    "deleting": "Verwijderen...",
+    "notification": {
+      "successTitle": "Verwijderen geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "successMessage": "Uw reactie is succesvol verwijderd.",
+      "errorMessage": "Er is een fout opgetreden bij het verwijderen. Probeer het opnieuw.",
+      "close": "Sluiten"
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

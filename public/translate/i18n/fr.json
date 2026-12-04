@@ -1058,6 +1058,22 @@
       "error": "Une erreur est survenue lors de l’enregistrement de votre avis. Veuillez réessayer."
     }
   },
+  "reviewDelete": {
+    "title": "Supprimer votre avis",
+    "subtitle": "Cette action nécessite votre confirmation.",
+    "question": "Souhaitez-vous vraiment supprimer votre commentaire ?",
+    "warning": "Cette action est irréversible. Votre commentaire sera définitivement supprimé.",
+    "cancel": "Annuler",
+    "delete": "Supprimer définitivement",
+    "deleting": "Suppression...",
+    "notification": {
+      "successTitle": "Suppression réussie",
+      "errorTitle": "Une erreur est survenue",
+      "successMessage": "Votre commentaire a été supprimé avec succès.",
+      "errorMessage": "Une erreur est survenue lors de la suppression. Veuillez réessayer.",
+      "close": "Fermer"
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",
