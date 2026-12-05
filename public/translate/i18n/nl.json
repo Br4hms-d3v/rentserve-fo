@@ -1158,6 +1158,28 @@
       "deleteError": "Er is een fout opgetreden bij het verwijderen van uw account. Controleer uw gegevens en probeer het opnieuw."
     }
   },
+  "user-edit": {
+    "name": "Achternaam",
+    "firstName": "Voornaam",
+    "email": "E-mailadres",
+    "pseudo": "Gebruikersnaam",
+    "birthdate": "Geboortedatum",
+    "street": "Straat",
+    "city": "Stad",
+    "zipCode": "Postcode",
+    "cancel": "Annuleren",
+    "save": "Opslaan",
+    "notification": {
+      "label": "Profiel wijzigen",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "invalidForm": "Het formulier is ongeldig.",
+      "updateSuccess": "Uw profiel is succesvol bijgewerkt.",
+      "updateError": "Er is een fout opgetreden bij het bijwerken van uw profiel!",
+      "cancelSuccess": "Uw wijzigingen zijn geannuleerd."
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

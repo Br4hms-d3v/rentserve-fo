@@ -1158,6 +1158,28 @@
       "deleteError": "Une erreur est survenue lors de la suppression de votre compte. Vérifiez vos informations et réessayez."
     }
   },
+  "user-edit": {
+    "name": "Nom",
+    "firstName": "Prénom",
+    "email": "Adresse e-mail",
+    "pseudo": "Pseudo",
+    "birthdate": "Date de naissance",
+    "street": "Rue",
+    "city": "Ville",
+    "zipCode": "Code postal",
+    "cancel": "Annuler",
+    "save": "Sauvegarder",
+    "notification": {
+      "label": "Modification du profil",
+      "close": "Fermer"
+    },
+    "messages": {
+      "invalidForm": "Le formulaire est invalide.",
+      "updateSuccess": "La mise à jour a été effectuée avec succès.",
+      "updateError": "Erreur lors de la mise à jour !",
+      "cancelSuccess": "Les modifications ont été annulées."
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",

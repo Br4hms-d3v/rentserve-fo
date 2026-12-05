@@ -1158,6 +1158,28 @@
       "deleteError": "Beim Löschen Ihres Kontos ist ein Fehler aufgetreten. Überprüfen Sie Ihre Angaben und versuchen Sie es erneut."
     }
   },
+  "user-edit": {
+    "name": "Nachname",
+    "firstName": "Vorname",
+    "email": "E-Mail-Adresse",
+    "pseudo": "Benutzername",
+    "birthdate": "Geburtsdatum",
+    "street": "Straße",
+    "city": "Stadt",
+    "zipCode": "Postleitzahl",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "notification": {
+      "label": "Profil bearbeiten",
+      "close": "Schließen"
+    },
+    "messages": {
+      "invalidForm": "Das Formular ist ungültig.",
+      "updateSuccess": "Ihr Profil wurde erfolgreich aktualisiert.",
+      "updateError": "Beim Aktualisieren Ihres Profils ist ein Fehler aufgetreten!",
+      "cancelSuccess": "Ihre Änderungen wurden abgebrochen."
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

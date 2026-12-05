@@ -1158,6 +1158,28 @@
       "deleteError": "An error occurred while deleting your account. Please check your information and try again."
     }
   },
+  "user-edit": {
+    "name": "Last name",
+    "firstName": "First name",
+    "email": "Email address",
+    "pseudo": "Username",
+    "birthdate": "Date of birth",
+    "street": "Street",
+    "city": "City",
+    "zipCode": "Postal code",
+    "cancel": "Cancel",
+    "save": "Save",
+    "notification": {
+      "label": "Profile update",
+      "close": "Close"
+    },
+    "messages": {
+      "invalidForm": "The form is invalid.",
+      "updateSuccess": "Your profile has been successfully updated.",
+      "updateError": "An error occurred while updating your profile!",
+      "cancelSuccess": "Your changes have been cancelled."
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",
