@@ -1180,6 +1180,37 @@
       "cancelSuccess": "Uw wijzigingen zijn geannuleerd."
     }
   },
+  "user-list": {
+    "title": "Gebruikersbeheer",
+    "description": "Bekijk en beheer de rollen van gebruikers.",
+    "filters": {
+      "role": "Filteren op rol",
+      "search": "Gebruiker zoeken",
+      "searchPlaceholder": "Voer een naam in..."
+    },
+    "sort": {
+      "name": "Sorteren op naam"
+    },
+    "table": {
+      "name": "Achternaam",
+      "firstName": "Voornaam",
+      "role": "Rol",
+      "actions": "Acties",
+      "editRole": "Rol van de gebruiker wijzigen",
+      "empty": "Er zijn geen gebruikers gevonden die overeenkomen met uw zoekopdracht."
+    },
+    "roles": {
+      "admin": "Beheerder",
+      "moderator": "bemiddelaar",
+      "member": "Lid"
+    },
+    "footer": {
+      "users": "gebruiker(s)"
+    },
+    "dialog": {
+      "editRole": "Rol wijzigen van: {{name}}"
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

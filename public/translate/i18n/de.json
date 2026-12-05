@@ -1180,6 +1180,37 @@
       "cancelSuccess": "Ihre Änderungen wurden abgebrochen."
     }
   },
+  "user-list": {
+    "title": "Benutzerverwaltung",
+    "description": "Benutzerrollen anzeigen und verwalten.",
+    "filters": {
+      "role": "Nach Rolle filtern",
+      "search": "Benutzer suchen",
+      "searchPlaceholder": "Namen eingeben..."
+    },
+    "sort": {
+      "name": "Nach Namen sortieren"
+    },
+    "table": {
+      "name": "Nachname",
+      "firstName": "Vorname",
+      "role": "Rolle",
+      "actions": "Aktionen",
+      "editRole": "Benutzerrolle bearbeiten",
+      "empty": "Keine Benutzer entsprechen Ihrer Suche."
+    },
+    "roles": {
+      "admin": "Administrator",
+      "moderator": "Moderator",
+      "member": "Mitglied"
+    },
+    "footer": {
+      "users": "Benutzer"
+    },
+    "dialog": {
+      "editRole": "Rolle bearbeiten von: {{name}}"
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

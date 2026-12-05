@@ -1180,6 +1180,37 @@
       "cancelSuccess": "Your changes have been cancelled."
     }
   },
+  "user-list": {
+    "title": "User management",
+    "description": "View and manage user roles.",
+    "filters": {
+      "role": "Filter by role",
+      "search": "Search for a user",
+      "searchPlaceholder": "Enter a name..."
+    },
+    "sort": {
+      "name": "Sort by name"
+    },
+    "table": {
+      "name": "Last name",
+      "firstName": "First name",
+      "role": "Role",
+      "actions": "Actions",
+      "editRole": "Edit user's role",
+      "empty": "No users match your search."
+    },
+    "roles": {
+      "admin": "Administrator",
+      "moderator": "Moderator",
+      "member": "Member"
+    },
+    "footer": {
+      "users": "user(s)"
+    },
+    "dialog": {
+      "editRole": "Edit role of: {{name}}"
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

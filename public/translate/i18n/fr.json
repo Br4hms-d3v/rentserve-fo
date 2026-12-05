@@ -1180,6 +1180,37 @@
       "cancelSuccess": "Les modifications ont été annulées."
     }
   },
+  "user-list": {
+    "title": "Gestion des utilisateurs",
+    "description": "Consultez et gérez les rôles des utilisateurs.",
+    "filters": {
+      "role": "Filtrer par rôle",
+      "search": "Rechercher un utilisateur",
+      "searchPlaceholder": "Saisir un nom..."
+    },
+    "sort": {
+      "name": "Trier par nom"
+    },
+    "table": {
+      "name": "Nom",
+      "firstName": "Prénom",
+      "role": "Rôle",
+      "actions": "Actions",
+      "editRole": "Modifier le rôle de l'utilisateur",
+      "empty": "Aucun utilisateur ne correspond à votre recherche."
+    },
+    "roles": {
+      "admin": "Administrateur",
+      "moderator": "Modérateur",
+      "member": "Membre"
+    },
+    "footer": {
+      "users": "utilisateur(s)"
+    },
+    "dialog": {
+      "editRole": "Modifier le rôle de : {{name}}"
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",
