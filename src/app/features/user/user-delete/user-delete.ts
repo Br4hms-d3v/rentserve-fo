@@ -45,6 +45,7 @@ export class UserDelete implements OnInit {
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
   protected readonly isSuccess = signal(false); // Change color Green for success or Red error
+  showPassword = false;
   dialogClass = 'red-dialog';
 
   title = '';
