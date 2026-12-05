@@ -1240,6 +1240,17 @@
       "cancelSuccess": "Die Passwortänderung wurde abgebrochen."
     }
   },
+  "userProfile": {
+    "title": "Kontoeinstellungen",
+    "description": "Verwalten Sie Ihre persönlichen Daten und die Sicherheitseinstellungen Ihres Kontos.",
+    "navigation": {
+      "ariaLabel": "Navigation der Kontoeinstellungen",
+      "editProfile": "Profil bearbeiten",
+      "password": "Passwort",
+      "deleteAccount": "Konto löschen",
+      "userList": "Benutzerliste"
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

@@ -1240,6 +1240,17 @@
       "cancelSuccess": "The password change has been cancelled."
     }
   },
+  "userProfile": {
+    "title": "Account settings",
+    "description": "Manage your personal information and your account security settings.",
+    "navigation": {
+      "ariaLabel": "Account settings navigation",
+      "editProfile": "Edit profile",
+      "password": "Password",
+      "deleteAccount": "Delete account",
+      "userList": "User list"
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

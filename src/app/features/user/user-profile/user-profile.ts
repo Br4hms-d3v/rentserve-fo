@@ -20,10 +20,11 @@ import { TuiTabs } from '@taiga-ui/kit';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { AuthService } from '../../auth/service/auth-service';
 import { TuiIcon } from '@taiga-ui/core';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-profile',
-  imports: [RouterLink, RouterLinkActive, RouterOutlet, TuiTabs, TuiIcon],
+  imports: [RouterLink, RouterLinkActive, RouterOutlet, TuiTabs, TuiIcon, TranslocoPipe],
   templateUrl: './user-profile.html',
   styleUrl: './user-profile.less',
   changeDetection: ChangeDetectionStrategy.OnPush,

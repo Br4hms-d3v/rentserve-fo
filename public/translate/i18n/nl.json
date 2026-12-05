@@ -1240,6 +1240,17 @@
       "cancelSuccess": "Het wijzigen van het wachtwoord is geannuleerd."
     }
   },
+  "userProfile": {
+    "title": "Accountinstellingen",
+    "description": "Beheer uw persoonlijke gegevens en de beveiligingsinstellingen van uw account.",
+    "navigation": {
+      "ariaLabel": "Navigatie accountinstellingen",
+      "editProfile": "Profiel bewerken",
+      "password": "Wachtwoord",
+      "deleteAccount": "Account verwijderen",
+      "userList": "Gebruikerslijst"
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

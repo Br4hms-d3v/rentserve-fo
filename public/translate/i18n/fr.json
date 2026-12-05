@@ -1240,6 +1240,17 @@
       "cancelSuccess": "La modification a bien été annulée."
     }
   },
+  "userProfile": {
+    "title": "Paramètres du compte",
+    "description": "Gérez vos informations personnelles ainsi que les paramètres de sécurité de votre compte.",
+    "navigation": {
+      "ariaLabel": "Navigation des paramètres du compte",
+      "editProfile": "Modifier le profil",
+      "password": "Mot de passe",
+      "deleteAccount": "Supprimer le compte",
+      "userList": "Liste des utilisateurs"
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",
