@@ -1211,6 +1211,35 @@
       "editRole": "Rol wijzigen van: {{name}}"
     }
   },
+  "user-password": {
+    "title": "Wachtwoord wijzigen",
+    "description": "Wijzig uw wachtwoord om uw account te beveiligen.",
+    "email": "E-mailadres",
+    "newPassword": "Nieuw wachtwoord",
+    "confirmPassword": "Bevestig wachtwoord",
+    "passwordToggle": "Wachtwoord tonen of verbergen",
+    "confirmPasswordToggle": "Wachtwoordbevestiging tonen of verbergen",
+    "security": {
+      "title": "Beveiligingstip",
+      "description": "Gebruik een lang en uniek wachtwoord om de beveiliging van uw account te versterken."
+    },
+    "actions": {
+      "update": "Wachtwoord wijzigen",
+      "cancel": "Annuleren"
+    },
+    "notification": {
+      "success": "Succes",
+      "error": "Fout"
+    },
+    "messages": {
+      "emptyForm": "Het formulier is leeg of ongeldig.",
+      "invalidEmail": "Uw e-mailadres is onjuist.",
+      "passwordMismatch": "De twee wachtwoorden moeten overeenkomen.",
+      "updateSuccess": "Uw wachtwoord is succesvol bijgewerkt.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van uw wachtwoord.",
+      "cancelSuccess": "Het wijzigen van het wachtwoord is geannuleerd."
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

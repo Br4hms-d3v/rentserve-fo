@@ -1211,6 +1211,35 @@
       "editRole": "Edit role of: {{name}}"
     }
   },
+  "user-password": {
+    "title": "Change password",
+    "description": "Change your password to keep your account secure.",
+    "email": "Email address",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "passwordToggle": "Show or hide password",
+    "confirmPasswordToggle": "Show or hide password confirmation",
+    "security": {
+      "title": "Security tip",
+      "description": "To strengthen your account security, use a long and unique password."
+    },
+    "actions": {
+      "update": "Change password",
+      "cancel": "Cancel"
+    },
+    "notification": {
+      "success": "Success",
+      "error": "Error"
+    },
+    "messages": {
+      "emptyForm": "The form is empty or invalid.",
+      "invalidEmail": "Your email address is incorrect.",
+      "passwordMismatch": "The two passwords must match.",
+      "updateSuccess": "Your password has been successfully updated.",
+      "updateError": "An error occurred while changing your password.",
+      "cancelSuccess": "The password change has been cancelled."
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

@@ -1211,6 +1211,35 @@
       "editRole": "Rolle bearbeiten von: {{name}}"
     }
   },
+  "user-password": {
+    "title": "Passwort ändern",
+    "description": "Ändern Sie Ihr Passwort, um Ihr Konto zu schützen.",
+    "email": "E-Mail-Adresse",
+    "newPassword": "Neues Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "passwordToggle": "Passwort anzeigen oder ausblenden",
+    "confirmPasswordToggle": "Passwortbestätigung anzeigen oder ausblenden",
+    "security": {
+      "title": "Sicherheitshinweis",
+      "description": "Verwenden Sie ein langes und einzigartiges Passwort, um die Sicherheit Ihres Kontos zu erhöhen."
+    },
+    "actions": {
+      "update": "Passwort ändern",
+      "cancel": "Abbrechen"
+    },
+    "notification": {
+      "success": "Erfolg",
+      "error": "Fehler"
+    },
+    "messages": {
+      "emptyForm": "Das Formular ist leer oder ungültig.",
+      "invalidEmail": "Ihre E-Mail-Adresse ist falsch.",
+      "passwordMismatch": "Die beiden Passwörter müssen übereinstimmen.",
+      "updateSuccess": "Ihr Passwort wurde erfolgreich aktualisiert.",
+      "updateError": "Beim Ändern Ihres Passworts ist ein Fehler aufgetreten.",
+      "cancelSuccess": "Die Passwortänderung wurde abgebrochen."
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

@@ -1,4 +1,4 @@
-import { Component, inject, OnInit, signal } from '@angular/core';
+import { Component, DestroyRef, inject, OnInit, signal } from '@angular/core';
 import { UserService } from '../service/user-service';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
@@ -13,6 +13,8 @@ import {
 } from '@taiga-ui/core';
 import { AuthService } from '../../auth/service/auth-service';
 import { ChangePasswordForm } from '../model/changePassword';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-user-password',
@@ -25,6 +27,7 @@ import { ChangePasswordForm } from '../model/changePassword';
     TuiButton,
     TuiNotificationTemplate,
     TuiIcon,
+    TranslocoPipe,
   ],
   templateUrl: './user-password.html',
   styleUrl: './user-password.less',
@@ -33,18 +36,23 @@ export class UserPassword implements OnInit {
   private readonly _authService = inject(AuthService); // Get the id from user connected
   private readonly userService = inject(UserService); // Get the data and edit the user
   private _themeService = inject(ThemeService); // Call the service to change color theme
+  private readonly destroyRef = inject(DestroyRef);
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
   protected readonly isSuccess = signal(false); // Change color Green for success or Red error
 
-  title = 'Changer le mot de passe';
+  showPassword = false;
+  showConfirmPassword = false;
+  title = '';
   protected userId!: number;
   protected userEmail!: string;
   protected messageError = '';
   protected messageSuccess = '';
 
   ngOnInit() {
+    this.title = this.translocoService.translate('user-password.title');
     this.getIdUser();
     this.changeTheme();
   }
@@ -64,54 +72,66 @@ export class UserPassword implements OnInit {
     });
   }
 
-  changePassword() {
+  protected changePassword(): void {
     if (this.changePasswordForm.invalid) {
-      this.messageError = 'Le formulaire est vide';
+      this.messageError = this.translocoService.translate('user-password.messages.emptyForm');
+      this.isSuccess.set(false);
+      this.show.set(true);
+      this.changePasswordForm.markAllAsTouched();
+      return;
+    }
+
+    const formValue = this.changePasswordForm.getRawValue();
+
+    // Vérification de l'adresse e-mail
+    if (formValue.email?.trim().toLowerCase() !== this.userEmail?.trim().toLowerCase()) {
+      this.messageError = this.translocoService.translate('user-password.messages.invalidEmail');
       this.isSuccess.set(false);
       this.show.set(true);
       return;
     }
 
-    if (
-      this.changePasswordForm.value.email !== this.userEmail ||
-      this.changePasswordForm.value.email == null
-    ) {
-      // console.log(this.userEmail);
-      // console.log(this.changePasswordForm.value.email);
-      this.messageError = 'Votre adresse email est erronée';
+    // Vérification des mots de passe
+    if (formValue.password !== formValue.comparePassword) {
+      this.messageError = this.translocoService.translate(
+        'user-password.messages.passwordMismatch',
+      );
       this.isSuccess.set(false);
       this.show.set(true);
       return;
     }
 
-    if (this.changePasswordForm.value.password !== this.changePasswordForm.value.comparePassword) {
-      this.messageError = 'Le mot de passe doit être identique';
+    if (!this.userId) {
+      this.messageError = this.translocoService.translate('user-password.messages.updateError');
       this.isSuccess.set(false);
       this.show.set(true);
       return;
     }
 
     this.userService
-      .changePassword(this.userId, <ChangePasswordForm>this.changePasswordForm.value)
+      .changePassword(this.userId, formValue as ChangePasswordForm)
+      .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe({
-        next: (userData) => {
-          this.messageSuccess = 'Le mot de passe à bien été mise à jour';
+        next: () => {
+          this.messageSuccess = this.translocoService.translate(
+            'user-password.messages.updateSuccess',
+          );
           this.isSuccess.set(true);
           this.show.set(true);
+          this.changePasswordForm.reset();
         },
 
         error: () => {
-          this.messageError =
-            "Une erreur s'est produite lors de la modification de votre mot de passe.";
+          this.messageError = this.translocoService.translate('user-password.messages.updateError');
           this.isSuccess.set(false);
           this.show.set(true);
         },
       });
   }
 
-  reset() {
+  protected reset(): void {
     this.changePasswordForm.reset();
-    this.messageSuccess = 'La modificiation a bien été annulée';
+    this.messageSuccess = this.translocoService.translate('user-password.messages.cancelSuccess');
     this.isSuccess.set(true);
     this.show.set(true);
   }

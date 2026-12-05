@@ -1211,6 +1211,35 @@
       "editRole": "Modifier le rôle de : {{name}}"
     }
   },
+  "user-password": {
+    "title": "Changer le mot de passe",
+    "description": "Modifiez votre mot de passe pour garantir la sécurité de votre compte.",
+    "email": "Adresse e-mail",
+    "newPassword": "Nouveau mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "passwordToggle": "Afficher ou masquer le mot de passe",
+    "confirmPasswordToggle": "Afficher ou masquer la confirmation",
+    "security": {
+      "title": "Conseil de sécurité",
+      "description": "Pour renforcer la sécurité de votre compte, utilisez un mot de passe long et unique."
+    },
+    "actions": {
+      "update": "Modifier le mot de passe",
+      "cancel": "Annuler"
+    },
+    "notification": {
+      "success": "Succès",
+      "error": "Erreur"
+    },
+    "messages": {
+      "emptyForm": "Le formulaire est vide ou invalide.",
+      "invalidEmail": "Votre adresse e-mail est erronée.",
+      "passwordMismatch": "Les deux mots de passe doivent être identiques.",
+      "updateSuccess": "Votre mot de passe a été mis à jour avec succès.",
+      "updateError": "Une erreur s'est produite lors de la modification de votre mot de passe.",
+      "cancelSuccess": "La modification a bien été annulée."
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",
