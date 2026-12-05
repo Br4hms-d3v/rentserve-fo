@@ -5,14 +5,20 @@
 >
   <div class="page-container">
 
-    <!-- En-tête -->
+    <!-- PAGE HEADER -->
     <header class="page-header">
       <div class="header-content">
         <div>
-          <span class="page-eyebrow">GESTION DE VOTRE ÉQUIPEMENT</span>
-          <h1>Mon matériel</h1>
+          <span class="page-eyebrow">
+            {{ 'USER_MATERIAL_USER.PAGE_EYEBROW' | transloco }}
+          </span>
+
+          <h1>
+            {{ 'USER_MATERIAL_USER.TITLE' | transloco }}
+          </h1>
+
           <p class="page-description">
-            Retrouvez et gérez facilement l'ensemble de vos matériels.
+            {{ 'USER_MATERIAL_USER.PAGE_DESCRIPTION' | transloco }}
           </p>
         </div>
 
@@ -23,26 +29,27 @@
           size="m"
           [routerLink]="['/user-material', 'new-material']"
         >
-          <tui-icon icon="@tui.plus" />
-          Ajouter un matériel
+          <tui-icon icon="@tui.plus"></tui-icon>
+          {{ 'USER_MATERIAL_USER.ADD_MATERIAL' | transloco }}
         </button>
       </div>
 
       <div class="header-divider"></div>
     </header>
 
-    <!-- Liste vide -->
+    <!-- EMPTY LIST -->
     @if (userMaterialList.length === 0) {
       <section class="empty-state">
         <div class="empty-icon">
-          <tui-icon icon="@tui.package-open" />
+          <tui-icon icon="@tui.package-open"></tui-icon>
         </div>
 
-        <h2>Aucun matériel enregistré</h2>
+        <h2>
+          {{ 'USER_MATERIAL_USER.EMPTY_TITLE' | transloco }}
+        </h2>
 
         <p>
-          Vous n'avez pas encore ajouté de matériel.
-          Commencez dès maintenant à constituer votre inventaire.
+          {{ 'USER_MATERIAL_USER.EMPTY_DESCRIPTION' | transloco }}
         </p>
 
         <button
@@ -51,64 +58,85 @@
           type="button"
           [routerLink]="['/user-material', 'new-material']"
         >
-          <tui-icon icon="@tui.plus" />
-          Ajouter mon premier matériel
+          <tui-icon icon="@tui.plus"></tui-icon>
+          {{ 'USER_MATERIAL_USER.ADD_FIRST_MATERIAL' | transloco }}
         </button>
       </section>
     } @else {
 
-      <!-- Statistiques -->
+      <!-- STATISTICS -->
       <section class="summary-section">
+
         <div class="summary-card">
           <div class="summary-icon">
-            <tui-icon icon="@tui.package" />
+            <tui-icon icon="@tui.package"></tui-icon>
           </div>
+
           <div>
-            <span class="summary-label">Matériels enregistrés</span>
+            <span class="summary-label">
+              {{ 'USER_MATERIAL_USER.REGISTERED_MATERIALS' | transloco }}
+            </span>
+
             <strong>{{ userMaterialList.length }}</strong>
           </div>
         </div>
 
         <div class="summary-card">
           <div class="summary-icon available-icon">
-            <tui-icon icon="@tui.check-circle" />
+            <tui-icon icon="@tui.check-circle"></tui-icon>
           </div>
+
           <div>
-            <span class="summary-label">Disponibles</span>
+            <span class="summary-label">
+              {{ 'USER_MATERIAL_USER.AVAILABLE' | transloco }}
+            </span>
+
             <strong>{{ getAvailableCount() }}</strong>
           </div>
         </div>
 
         <div class="summary-card">
           <div class="summary-icon unavailable-icon">
-            <tui-icon icon="@tui.clock" />
+            <tui-icon icon="@tui.clock"></tui-icon>
           </div>
+
           <div>
-            <span class="summary-label">Indisponibles</span>
-            <strong>{{ userMaterialList.length - getAvailableCount() }}</strong>
+            <span class="summary-label">
+              {{ 'USER_MATERIAL_USER.UNAVAILABLE' | transloco }}
+            </span>
+
+            <strong>
+              {{ userMaterialList.length - getAvailableCount() }}
+            </strong>
           </div>
         </div>
+
       </section>
 
-      <!-- Liste des matériels -->
+      <!-- MATERIAL LIST -->
       <section class="material-section">
 
         <div class="section-header">
           <div>
-            <h2>Mon inventaire</h2>
-            <p>Consultez et gérez vos équipements.</p>
+            <h2>
+              {{ 'USER_MATERIAL_USER.INVENTORY_TITLE' | transloco }}
+            </h2>
+
+            <p>
+              {{ 'USER_MATERIAL_USER.INVENTORY_DESCRIPTION' | transloco }}
+            </p>
           </div>
 
           <div class="search-container">
-            <tui-icon icon="@tui.search" class="search-icon" />
+            <tui-icon icon="@tui.search" class="search-icon"></tui-icon>
 
             <input
               type="text"
               class="name-search"
-              placeholder="Rechercher un matériel..."
+              [placeholder]="'USER_MATERIAL_USER.SEARCH_PLACEHOLDER' | transloco"
               [(ngModel)]="nameMaterialSearch"
               (ngModelChange)="page = 0"
-              aria-label="Rechercher un matériel par son nom"
+              [attr.aria-label]="'USER_MATERIAL_USER.SEARCH_ARIA_LABEL' | transloco"
             />
 
             @if (nameMaterialSearch) {
@@ -116,31 +144,47 @@
                 type="button"
                 class="clear-search"
                 (click)="nameMaterialSearch = ''; page = 0"
-                aria-label="Effacer la recherche"
+                [attr.aria-label]="'USER_MATERIAL_USER.CLEAR_SEARCH' | transloco"
               >
-                <tui-icon icon="@tui.x" />
+                <tui-icon icon="@tui.x"></tui-icon>
               </button>
             }
           </div>
         </div>
 
-        <!-- Version ordinateur et tablette -->
+        <!-- DESKTOP AND TABLET -->
         <div class="table-wrapper">
           <table tuiTable class="material-table">
 
             <thead>
             <tr>
-              <th tuiTh class="picture-column">Image</th>
-              <th tuiTh>Nom du matériel</th>
-              <th tuiTh class="price-column">Tarif horaire</th>
-              <th tuiTh class="availability-column">Disponibilité</th>
-              <th tuiTh class="actions-column">Actions</th>
+              <th tuiTh class="picture-column">
+                {{ 'USER_MATERIAL_USER.IMAGE' | transloco }}
+              </th>
+
+              <th tuiTh>
+                {{ 'USER_MATERIAL_USER.MATERIAL_NAME' | transloco }}
+              </th>
+
+              <th tuiTh class="price-column">
+                {{ 'USER_MATERIAL_USER.HOURLY_RATE' | transloco }}
+              </th>
+
+              <th tuiTh class="availability-column">
+                {{ 'USER_MATERIAL_USER.AVAILABILITY' | transloco }}
+              </th>
+
+              <th tuiTh class="actions-column">
+                {{ 'USER_MATERIAL_USER.ACTIONS' | transloco }}
+              </th>
             </tr>
             </thead>
 
             <tbody tuiTbody>
-              @for (userMaterial of paginatedUserMaterialList();
-                track userMaterial.id) {
+              @for (
+                userMaterial of paginatedUserMaterialList();
+                track userMaterial.id
+                ) {
                 <tr>
                   <td tuiTd>
                     <img
@@ -158,19 +202,21 @@
 
                   <td tuiTd class="material-price">
                     {{ userMaterial.priceHourMaterial }} €
-                    <span>/ heure</span>
+                    <span>
+                      {{ 'USER_MATERIAL_USER.PER_HOUR' | transloco }}
+                    </span>
                   </td>
 
                   <td tuiTd>
                     @if (userMaterial.isAvailable) {
                       <span class="availability-badge available">
                         <span class="status-dot"></span>
-                        Disponible
+                        {{ 'USER_MATERIAL_USER.AVAILABLE' | transloco }}
                       </span>
                     } @else {
                       <span class="availability-badge unavailable">
                         <span class="status-dot"></span>
-                        Indisponible
+                        {{ 'USER_MATERIAL_USER.UNAVAILABLE' | transloco }}
                       </span>
                     }
                   </td>
@@ -185,8 +231,8 @@
                         size="s"
                         iconStart="@tui.eye"
                         class="action-button action-view"
-                        title="Consulter le matériel"
-                        aria-label="Consulter le matériel"
+                        [attr.title]="'USER_MATERIAL_USER.VIEW_MATERIAL' | transloco"
+                        [attr.aria-label]="'USER_MATERIAL_USER.VIEW_MATERIAL' | transloco"
                         [routerLink]="[
                           '/user-material',
                           'user-material-detail',
@@ -201,8 +247,8 @@
                         size="s"
                         iconStart="@tui.pencil"
                         class="action-button action-edit"
-                        title="Modifier le matériel"
-                        aria-label="Modifier le matériel"
+                        [attr.title]="'USER_MATERIAL_USER.EDIT_MATERIAL' | transloco"
+                        [attr.aria-label]="'USER_MATERIAL_USER.EDIT_MATERIAL' | transloco"
                         [routerLink]="[
                           '/user-material',
                           'edit-my-material',
@@ -217,8 +263,8 @@
                         size="s"
                         iconStart="@tui.trash-2"
                         class="action-button action-delete"
-                        title="Supprimer le matériel"
-                        aria-label="Supprimer le matériel"
+                        [attr.title]="'USER_MATERIAL_USER.DELETE_MATERIAL' | transloco"
+                        [attr.aria-label]="'USER_MATERIAL_USER.DELETE_MATERIAL' | transloco"
                         [routerLink]="[
                           '/user-material',
                           'delete-my-material',
@@ -234,8 +280,8 @@
                           size="s"
                           iconStart="@tui.undo-2"
                           class="action-button action-return"
-                          title="Retourner le matériel"
-                          aria-label="Retourner le matériel"
+                          [attr.title]="'USER_MATERIAL_USER.RETURN_MATERIAL' | transloco"
+                          [attr.aria-label]="'USER_MATERIAL_USER.RETURN_MATERIAL' | transloco"
                           [routerLink]="[
                             '/user-material',
                             'return',
@@ -250,8 +296,8 @@
               } @empty {
                 <tr>
                   <td tuiTd colspan="5" class="no-result">
-                    <tui-icon icon="@tui.search-x" />
-                    Aucun matériel ne correspond à votre recherche.
+                    <tui-icon icon="@tui.search-x"></tui-icon>
+                    {{ 'USER_MATERIAL_USER.NO_SEARCH_RESULTS' | transloco }}
                   </td>
                 </tr>
               }
@@ -274,11 +320,13 @@
           </table>
         </div>
 
-        <!-- Version mobile : cartes -->
+        <!-- MOBILE VERSION -->
         <div class="mobile-material-list">
 
-          @for (userMaterial of paginatedUserMaterialList();
-            track userMaterial.id) {
+          @for (
+            userMaterial of paginatedUserMaterialList();
+            track userMaterial.id
+            ) {
             <article class="mobile-material-card">
 
               <div class="mobile-card-header">
@@ -295,7 +343,9 @@
 
                   <span class="material-price">
                     {{ userMaterial.priceHourMaterial }} €
-                    <span>/ heure</span>
+                    <span>
+                      {{ 'USER_MATERIAL_USER.PER_HOUR' | transloco }}
+                    </span>
                   </span>
                 </div>
               </div>
@@ -304,12 +354,12 @@
                 @if (userMaterial.isAvailable) {
                   <span class="availability-badge available">
                     <span class="status-dot"></span>
-                    Disponible
+                    {{ 'USER_MATERIAL_USER.AVAILABLE' | transloco }}
                   </span>
                 } @else {
                   <span class="availability-badge unavailable">
                     <span class="status-dot"></span>
-                    Indisponible
+                    {{ 'USER_MATERIAL_USER.UNAVAILABLE' | transloco }}
                   </span>
                 }
               </div>
@@ -327,8 +377,8 @@
                     userMaterial.id
                   ]"
                 >
-                  <tui-icon icon="@tui.eye" />
-                  Voir
+                  <tui-icon icon="@tui.eye"></tui-icon>
+                  {{ 'USER_MATERIAL_USER.VIEW' | transloco }}
                 </button>
 
                 <button
@@ -342,8 +392,8 @@
                     userMaterial.id
                   ]"
                 >
-                  <tui-icon icon="@tui.pencil" />
-                  Modifier
+                  <tui-icon icon="@tui.pencil"></tui-icon>
+                  {{ 'USER_MATERIAL_USER.EDIT' | transloco }}
                 </button>
 
                 @if (!userMaterial.isAvailable) {
@@ -358,8 +408,8 @@
                       userMaterial.id
                     ]"
                   >
-                    <tui-icon icon="@tui.undo-2" />
-                    Retour
+                    <tui-icon icon="@tui.undo-2"></tui-icon>
+                    {{ 'USER_MATERIAL_USER.RETURN' | transloco }}
                   </button>
                 }
 
@@ -375,21 +425,21 @@
                     userMaterial.id
                   ]"
                 >
-                  <tui-icon icon="@tui.trash-2" />
-                  Supprimer
+                  <tui-icon icon="@tui.trash-2"></tui-icon>
+                  {{ 'USER_MATERIAL_USER.DELETE' | transloco }}
                 </button>
 
               </div>
             </article>
           } @empty {
             <div class="mobile-no-result">
-              Aucun matériel ne correspond à votre recherche.
+              {{ 'USER_MATERIAL_USER.NO_SEARCH_RESULTS' | transloco }}
             </div>
           }
 
         </div>
 
-        <!-- Pagination mobile -->
+        <!-- MOBILE PAGINATION -->
         <div class="mobile-pagination">
           <tui-table-pagination
             [items]="sizeOptions"
