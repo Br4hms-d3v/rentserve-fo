@@ -1275,6 +1275,29 @@
       "MODERATOR": "Modérateur"
     }
   },
+  "userFavorDetail": {
+    "pageSubtitle": "Détail de votre service",
+    "headerDescription": "Retrouvez toutes les informations relatives à ce service.",
+    "generalInformation": "Informations générales",
+    "generalDescription": "Les caractéristiques de ce service.",
+    "description": "Description",
+    "hourlyRate": "Tarif horaire",
+    "perHour": "€/heure",
+    "availability": "Disponibilité",
+    "available": "Disponible",
+    "unavailable": "Indisponible",
+    "serviceOwner": "Propriétaire du service",
+    "owner": "Propriétaire",
+    "photoGallery": "Galerie photos",
+    "photo": "photo",
+    "photos": "photos",
+    "associatedWithService": "associée à ce service.",
+    "associatedWithServicePlural": "associées à ce service.",
+    "servicePhotoAlt": "Photo du service {{name}}",
+    "noPhotoAvailable": "Aucune photo n'est disponible pour ce service.",
+    "noServiceFound": "Aucun service trouvé",
+    "serviceNotAvailable": "Les informations de ce service ne sont actuellement pas disponibles."
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",

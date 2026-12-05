@@ -1275,6 +1275,29 @@
       "MODERATOR": "Moderator"
     }
   },
+  "userFavorDetail": {
+    "pageSubtitle": "Details van uw dienst",
+    "headerDescription": "Bekijk alle informatie over deze dienst.",
+    "generalInformation": "Algemene informatie",
+    "generalDescription": "Kenmerken van deze dienst.",
+    "description": "Beschrijving",
+    "hourlyRate": "Uurtarief",
+    "perHour": "€/uur",
+    "availability": "Beschikbaarheid",
+    "available": "Beschikbaar",
+    "unavailable": "Niet beschikbaar",
+    "serviceOwner": "Eigenaar van de dienst",
+    "owner": "Eigenaar",
+    "photoGallery": "Fotogalerij",
+    "photo": "foto",
+    "photos": "foto's",
+    "associatedWithService": "gekoppeld aan deze dienst.",
+    "associatedWithServicePlural": "gekoppeld aan deze dienst.",
+    "servicePhotoAlt": "Foto van de dienst {{name}}",
+    "noPhotoAvailable": "Er zijn geen foto's beschikbaar voor deze dienst.",
+    "noServiceFound": "Geen dienst gevonden",
+    "serviceNotAvailable": "De informatie over deze dienst is momenteel niet beschikbaar."
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",
