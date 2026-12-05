@@ -1131,6 +1131,33 @@
       "load": "Er is een fout opgetreden bij het laden van de reacties."
     }
   },
+  "user-delete": {
+    "title": "Account verwijderen",
+    "description": "U staat op het punt uw account definitief te verwijderen. Deze actie is onomkeerbaar en leidt tot de verwijdering van alle gegevens die aan uw profiel zijn gekoppeld.",
+    "warningTitle": "Waarschuwing: definitieve verwijdering",
+    "warningDescription": "Zodra uw account is verwijderd, hebt u geen toegang meer tot uw gegevens en kunt u deze niet herstellen.",
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "passwordToggle": "Wachtwoord tonen of verbergen",
+    "deleteButton": "Mijn account verwijderen",
+    "dialog": {
+      "title": "Verwijdering bevestigen",
+      "question": "Weet u zeker dat u uw account wilt verwijderen?",
+      "description": "Deze bewerking is definitief. Alle gegevens die aan uw account zijn gekoppeld, worden verwijderd.",
+      "cancel": "Annuleren",
+      "confirm": "Verwijdering bevestigen"
+    },
+    "notification": {
+      "success": "Succes",
+      "error": "Fout"
+    },
+    "messages": {
+      "identifyError": "Uw account kan niet worden geïdentificeerd. Meld u opnieuw aan.",
+      "validationError": "Voer een geldig e-mailadres en uw wachtwoord in.",
+      "deleteSuccess": "Uw account is succesvol verwijderd.",
+      "deleteError": "Er is een fout opgetreden bij het verwijderen van uw account. Controleer uw gegevens en probeer het opnieuw."
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

@@ -1131,6 +1131,33 @@
       "load": "An error occurred while loading the comments."
     }
   },
+  "user-delete": {
+    "title": "Account deletion",
+    "description": "You are about to permanently delete your account. This action is irreversible and will result in the deletion of all data associated with your profile.",
+    "warningTitle": "Warning: permanent deletion",
+    "warningDescription": "Once your account has been deleted, you will no longer be able to access your information or recover your data.",
+    "email": "Email address",
+    "password": "Password",
+    "passwordToggle": "Show or hide password",
+    "deleteButton": "Delete my account",
+    "dialog": {
+      "title": "Confirm deletion",
+      "question": "Are you sure you want to delete your account?",
+      "description": "This operation is permanent. All data associated with your account will be deleted.",
+      "cancel": "Cancel",
+      "confirm": "Confirm deletion"
+    },
+    "notification": {
+      "success": "Success",
+      "error": "Error"
+    },
+    "messages": {
+      "identifyError": "Unable to identify your account. Please log in again.",
+      "validationError": "Please enter a valid email address and your password.",
+      "deleteSuccess": "Your account has been successfully deleted.",
+      "deleteError": "An error occurred while deleting your account. Please check your information and try again."
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

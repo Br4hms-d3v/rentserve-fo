@@ -1131,6 +1131,33 @@
       "load": "Beim Laden der Kommentare ist ein Fehler aufgetreten."
     }
   },
+  "user-delete": {
+    "title": "Konto löschen",
+    "description": "Sie sind dabei, Ihr Konto endgültig zu löschen. Diese Aktion ist unwiderruflich und führt zur Löschung aller mit Ihrem Profil verbundenen Daten.",
+    "warningTitle": "Achtung: endgültige Löschung",
+    "warningDescription": "Nach der Löschung Ihres Kontos können Sie nicht mehr auf Ihre Informationen zugreifen oder Ihre Daten wiederherstellen.",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "passwordToggle": "Passwort anzeigen oder ausblenden",
+    "deleteButton": "Mein Konto löschen",
+    "dialog": {
+      "title": "Löschung bestätigen",
+      "question": "Möchten Sie Ihr Konto wirklich löschen?",
+      "description": "Dieser Vorgang ist endgültig. Alle mit Ihrem Konto verbundenen Daten werden gelöscht.",
+      "cancel": "Abbrechen",
+      "confirm": "Löschung bestätigen"
+    },
+    "notification": {
+      "success": "Erfolg",
+      "error": "Fehler"
+    },
+    "messages": {
+      "identifyError": "Ihr Konto konnte nicht identifiziert werden. Bitte melden Sie sich erneut an.",
+      "validationError": "Bitte geben Sie eine gültige E-Mail-Adresse und Ihr Passwort ein.",
+      "deleteSuccess": "Ihr Konto wurde erfolgreich gelöscht.",
+      "deleteError": "Beim Löschen Ihres Kontos ist ein Fehler aufgetreten. Überprüfen Sie Ihre Angaben und versuchen Sie es erneut."
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",
