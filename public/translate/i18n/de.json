@@ -1251,6 +1251,30 @@
       "userList": "Benutzerliste"
     }
   },
+  "userRole": {
+    "title": "Rolle bearbeiten",
+    "description": "Verwalten Sie die Berechtigungen dieses Benutzers.",
+    "user": "Benutzer",
+    "form": {
+      "roleLabel": "Zuzuweisende Rolle",
+      "rolePlaceholder": "Rolle auswählen",
+      "roleRequired": "Bitte wählen Sie eine Rolle aus.",
+      "submit": "Änderungen speichern"
+    },
+    "notification": {
+      "successTitle": "Änderungen erfolgreich gespeichert",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "close": "Schließen"
+    },
+    "messages": {
+      "updateSuccess": "Die Rolle von {{name}} wurde erfolgreich aktualisiert.",
+      "updateError": "Die Rolle konnte nicht aktualisiert werden. Bitte versuchen Sie es erneut."
+    },
+    "roles": {
+      "MEMBER": "Mitglied",
+      "MODERATOR": "Moderator"
+    }
+  },
   "states": {
     "STATE": "État",
     "GOOD_STATE": "Guter Zustand",

@@ -1251,6 +1251,30 @@
       "userList": "Gebruikerslijst"
     }
   },
+  "userRole": {
+    "title": "Rol wijzigen",
+    "description": "Beheer de machtigingen die aan deze gebruiker zijn gekoppeld.",
+    "user": "Gebruiker",
+    "form": {
+      "roleLabel": "Toe te wijzen rol",
+      "rolePlaceholder": "Selecteer een rol",
+      "roleRequired": "Selecteer een rol.",
+      "submit": "Wijzigingen opslaan"
+    },
+    "notification": {
+      "successTitle": "Wijzigingen succesvol opgeslagen",
+      "errorTitle": "Er is een fout opgetreden",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "updateSuccess": "De rol van {{name}} is succesvol bijgewerkt.",
+      "updateError": "De rol kan niet worden bijgewerkt. Probeer het opnieuw."
+    },
+    "roles": {
+      "MEMBER": "Lid",
+      "MODERATOR": "Moderator"
+    }
+  },
   "states": {
     "GOOD_STATE": "Goede staat",
     "BAD_STATE": "Slechte staat",

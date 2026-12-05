@@ -1251,6 +1251,30 @@
       "userList": "Liste des utilisateurs"
     }
   },
+  "userRole": {
+    "title": "Modifier le rôle",
+    "description": "Gérez les autorisations associées à cet utilisateur.",
+    "user": "Utilisateur",
+    "form": {
+      "roleLabel": "Rôle à attribuer",
+      "rolePlaceholder": "Sélectionner un rôle",
+      "roleRequired": "Veuillez sélectionner un rôle.",
+      "submit": "Enregistrer les modifications"
+    },
+    "notification": {
+      "successTitle": "Modification effectuée",
+      "errorTitle": "Une erreur est survenue",
+      "close": "Fermer"
+    },
+    "messages": {
+      "updateSuccess": "Le rôle de {{name}} a été mis à jour avec succès.",
+      "updateError": "Impossible de mettre à jour le rôle. Veuillez réessayer."
+    },
+    "roles": {
+      "MEMBER": "Membre",
+      "MODERATOR": "Modérateur"
+    }
+  },
   "states": {
     "GOOD_STATE": "Bon état",
     "BAD_STATE": "Mauvais état",

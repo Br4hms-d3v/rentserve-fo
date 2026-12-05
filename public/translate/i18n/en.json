@@ -1251,6 +1251,30 @@
       "userList": "User list"
     }
   },
+  "userRole": {
+    "title": "Edit role",
+    "description": "Manage the permissions associated with this user.",
+    "user": "User",
+    "form": {
+      "roleLabel": "Role to assign",
+      "rolePlaceholder": "Select a role",
+      "roleRequired": "Please select a role.",
+      "submit": "Save changes"
+    },
+    "notification": {
+      "successTitle": "Changes saved successfully",
+      "errorTitle": "An error occurred",
+      "close": "Close"
+    },
+    "messages": {
+      "updateSuccess": "The role of {{name}} has been successfully updated.",
+      "updateError": "Unable to update the role. Please try again."
+    },
+    "roles": {
+      "MEMBER": "Member",
+      "MODERATOR": "Moderator"
+    }
+  },
   "states": {
     "GOOD_STATE": "Good condition",
     "BAD_STATE": "Poor condition",

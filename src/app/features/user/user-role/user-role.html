@@ -1,4 +1,3 @@
-
 <div
   class="user-role"
   [class.dark-mode]="isDarkMode"
@@ -10,9 +9,10 @@
     </div>
 
     <div class="user-role__heading">
-      <h2>Modifier le rôle</h2>
+      <h2>{{ 'userRole.title' | transloco }}</h2>
+
       <p>
-        Gérez les autorisations associées à cet utilisateur.
+        {{ 'userRole.description' | transloco }}
       </p>
     </div>
   </header>
@@ -28,7 +28,7 @@
       </span>
 
       <span class="user-role__user-label">
-        Utilisateur
+        {{ 'userRole.user' | transloco }}
       </span>
     </div>
   </section>
@@ -40,7 +40,7 @@
   >
     <div class="user-role__field">
       <label class="user-role__label">
-        Rôle à attribuer
+        {{ 'userRole.form.roleLabel' | transloco }}
       </label>
 
       <tui-textfield
@@ -50,13 +50,18 @@
         <input
           tuiSelect
           formControlName="role"
-          placeholder="Sélectionner un rôle"
+          [placeholder]="'userRole.form.rolePlaceholder' | transloco"
         />
 
         <tui-data-list-wrapper
           *tuiDropdown
           [items]="roles"
+          [itemContent]="roleTemplate"
         />
+
+        <ng-template #roleTemplate let-item>
+          {{ item.label }}
+        </ng-template>
       </tui-textfield>
 
       @if (
@@ -64,7 +69,7 @@
         editUserRoleForm.controls.role.touched
         ) {
         <span class="user-role__field-error">
-          Veuillez sélectionner un rôle.
+          {{ 'userRole.form.roleRequired' | transloco }}
         </span>
       }
     </div>
@@ -84,7 +89,7 @@
         [disabled]="editUserRoleForm.invalid"
       >
         <tui-icon icon="@tui.save"></tui-icon>
-        Enregistrer les modifications
+        {{ 'userRole.form.submit' | transloco }}
       </button>
     </div>
   </form>
@@ -92,8 +97,8 @@
   <ng-template
     [tuiNotificationOptions]="{
       label: isSuccess()
-        ? 'Modification effectuée'
-        : 'Une erreur est survenue',
+        ? ('userRole.notification.successTitle' | transloco)
+        : ('userRole.notification.errorTitle' | transloco),
       autoClose: 0,
       closable: false,
       appearance: isSuccess() ? 'positive' : 'negative'
@@ -112,7 +117,7 @@
         size="s"
         (click)="show.set(false)"
       >
-        Fermer
+        {{ 'userRole.notification.close' | transloco }}
       </button>
     </div>
   </ng-template>
