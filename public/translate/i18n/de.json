@@ -940,6 +940,36 @@
       "list": "Diensteliste"
     }
   },
+  "userFavorById": {
+    "header": {
+      "eyebrow": "DETAILS DER DIENSTLEISTUNG",
+      "subtitle": "Entdecken Sie die Informationen und die Verfügbarkeit dieser Dienstleistung."
+    },
+    "information": {
+      "eyebrow": "INFORMATIONEN",
+      "title": "Über diese Dienstleistung",
+      "description": "Beschreibung",
+      "noDescription": "Keine Beschreibung verfügbar.",
+      "hourlyRate": "Stundensatz",
+      "perHour": "/ Stunde",
+      "availability": "Verfügbarkeit",
+      "available": "Verfügbar",
+      "unavailable": "Nicht verfügbar",
+      "proposedBy": "Angeboten von"
+    },
+    "gallery": {
+      "eyebrow": "GALERIE",
+      "title": "Fotos der Dienstleistung",
+      "photo": "Foto",
+      "photos": "Fotos",
+      "alt": "Foto von {{name}}",
+      "empty": "Keine Fotos für diese Dienstleistung verfügbar."
+    },
+    "emptyState": {
+      "title": "Keine Dienstleistung gefunden",
+      "description": "Die Informationen zu dieser Dienstleistung sind nicht verfügbar."
+    }
+  },
   "rentalCreate": {
     "title": "Gerätevermietung",
     "subtitle": "Legen Sie die Mietdaten und Mietzeiten fest.",

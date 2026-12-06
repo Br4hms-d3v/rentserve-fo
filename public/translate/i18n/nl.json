@@ -940,6 +940,36 @@
       "list": "Dienstenlijst"
     }
   },
+  "userFavorById": {
+    "header": {
+      "eyebrow": "DETAILS VAN DE DIENST",
+      "subtitle": "Ontdek de informatie en beschikbaarheid van deze dienst."
+    },
+    "information": {
+      "eyebrow": "INFORMATIE",
+      "title": "Over deze dienst",
+      "description": "Beschrijving",
+      "noDescription": "Geen beschrijving beschikbaar.",
+      "hourlyRate": "Uurtarief",
+      "perHour": "/ uur",
+      "availability": "Beschikbaarheid",
+      "available": "Beschikbaar",
+      "unavailable": "Niet beschikbaar",
+      "proposedBy": "Aangeboden door"
+    },
+    "gallery": {
+      "eyebrow": "GALERIJ",
+      "title": "Foto's van de dienst",
+      "photo": "foto",
+      "photos": "foto's",
+      "alt": "Foto van {{name}}",
+      "empty": "Geen foto's beschikbaar voor deze dienst."
+    },
+    "emptyState": {
+      "title": "Geen dienst gevonden",
+      "description": "De informatie over deze dienst is niet beschikbaar."
+    }
+  },
   "rentalCreate": {
     "title": "Materiaalverhuur",
     "subtitle": "Stel de begin- en einddatum en de tijdstippen van uw verhuur in.",

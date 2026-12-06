@@ -940,6 +940,36 @@
       "list": "Services list"
     }
   },
+  "userFavorById": {
+    "header": {
+      "eyebrow": "SERVICE DETAILS",
+      "subtitle": "Discover the information and availability of this service."
+    },
+    "information": {
+      "eyebrow": "INFORMATION",
+      "title": "About this service",
+      "description": "Description",
+      "noDescription": "No description available.",
+      "hourlyRate": "Hourly rate",
+      "perHour": "/ hour",
+      "availability": "Availability",
+      "available": "Available",
+      "unavailable": "Unavailable",
+      "proposedBy": "Provided by"
+    },
+    "gallery": {
+      "eyebrow": "GALLERY",
+      "title": "Service photos",
+      "photo": "photo",
+      "photos": "photos",
+      "alt": "Photo of {{name}}",
+      "empty": "No photos available for this service."
+    },
+    "emptyState": {
+      "title": "No service found",
+      "description": "The information for this service is unavailable."
+    }
+  },
   "rentalCreate": {
     "title": "Equipment rental",
     "subtitle": "Set the dates and times of your rental.",

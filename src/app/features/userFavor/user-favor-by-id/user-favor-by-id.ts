@@ -3,10 +3,11 @@ import { ActivatedRoute } from '@angular/router';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { UserFavorService } from '../service/user-favor-service';
 import { UserFavorDetailModel } from '../model/user-favor-detail';
+import { TranslocoDirective } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-favor-by-id',
-  imports: [],
+  imports: [TranslocoDirective],
   templateUrl: './user-favor-by-id.html',
   styleUrl: './user-favor-by-id.less',
 })

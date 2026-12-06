@@ -940,6 +940,36 @@
       "list": "Liste des services"
     }
   },
+  "userFavorById": {
+    "header": {
+      "eyebrow": "DÉTAIL DE LA PRESTATION",
+      "subtitle": "Découvrez les informations et les disponibilités de cette prestation."
+    },
+    "information": {
+      "eyebrow": "INFORMATIONS",
+      "title": "À propos de cette prestation",
+      "description": "Description",
+      "noDescription": "Aucune description disponible.",
+      "hourlyRate": "Tarif horaire",
+      "perHour": "/ heure",
+      "availability": "Disponibilité",
+      "available": "Disponible",
+      "unavailable": "Indisponible",
+      "proposedBy": "Proposé par"
+    },
+    "gallery": {
+      "eyebrow": "GALERIE",
+      "title": "Photos de la prestation",
+      "photo": "photo",
+      "photos": "photos",
+      "alt": "Photo de {{name}}",
+      "empty": "Aucune photo disponible pour cette prestation."
+    },
+    "emptyState": {
+      "title": "Aucune prestation trouvée",
+      "description": "Les informations de cette prestation ne sont pas disponibles."
+    }
+  },
   "rentalCreate": {
     "title": "Location du matériel",
     "subtitle": "Définissez les dates et les horaires de votre location.",

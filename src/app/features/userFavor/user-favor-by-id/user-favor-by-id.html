@@ -1,165 +1,203 @@
-
 <div
   class="user-favor-page"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
 >
-  @if (userFavorDetail; as userFavor) {
+  <ng-container *transloco="let t">
 
-    <header class="page-header">
-      <div class="page-header-content">
-        <span class="page-eyebrow">DÉTAIL DE LA PRESTATION</span>
+    @if (userFavorDetail; as userFavor) {
 
-        <h1>{{ userFavor.favor.nameFavor }}</h1>
+      <header class="page-header">
+        <div class="page-header-content">
+          <span class="page-eyebrow">
+            {{ t('userFavorById.header.eyebrow') }}
+          </span>
 
-        <p class="page-subtitle">
-          Découvrez les informations et les disponibilités de cette prestation.
-        </p>
-      </div>
-    </header>
+          <h1>{{ userFavor.favor.nameFavor }}</h1>
 
-    <main class="favor-detail">
-
-      <!-- INFORMATIONS DE LA PRESTATION -->
-      <section class="favor-info">
-
-        <div class="section-heading">
-          <div>
-            <span class="section-eyebrow">INFORMATIONS</span>
-            <h2>À propos de cette prestation</h2>
-          </div>
+          <p class="page-subtitle">
+            {{ t('userFavorById.header.subtitle') }}
+          </p>
         </div>
+      </header>
 
-        <!-- DESCRIPTION -->
-        <div class="info-item description-item">
-          <div class="info-icon">
-            <i class="fa-solid fa-align-left"></i>
+      <main class="favor-detail">
+
+        <!-- INFORMATIONS DE LA PRESTATION -->
+        <section class="favor-info">
+
+          <div class="section-heading">
+            <div>
+              <span class="section-eyebrow">
+                {{ t('userFavorById.information.eyebrow') }}
+              </span>
+
+              <h2>
+                {{ t('userFavorById.information.title') }}
+              </h2>
+            </div>
           </div>
 
-          <div class="info-content">
-            <span class="info-label">Description</span>
+          <!-- DESCRIPTION -->
+          <div class="info-item description-item">
+            <div class="info-icon">
+              <i class="fa-solid fa-align-left"></i>
+            </div>
 
-            <p>
-              {{ userFavor.descriptionFavor || 'Aucune description disponible.' }}
-            </p>
-          </div>
-        </div>
+            <div class="info-content">
+              <span class="info-label">
+                {{ t('userFavorById.information.description') }}
+              </span>
 
-        <!-- TARIF -->
-        <div class="info-item">
-          <div class="info-icon">
-            <i class="fa-solid fa-euro-sign"></i>
-          </div>
-
-          <div class="info-content">
-            <span class="info-label">Tarif horaire</span>
-
-            <p class="price-value">
-              {{ userFavor.priceHourFavor }} €
-              <span>/ heure</span>
-            </p>
-          </div>
-        </div>
-
-        <!-- DISPONIBILITÉ -->
-        <div class="info-item">
-          <div class="info-icon">
-            <i class="fa-solid fa-calendar-check"></i>
+              <p>
+                {{
+                  userFavor.descriptionFavor ||
+                  t('userFavorById.information.noDescription')
+                }}
+              </p>
+            </div>
           </div>
 
-          <div class="info-content">
-            <span class="info-label">Disponibilité</span>
+          <!-- TARIF -->
+          <div class="info-item">
+            <div class="info-icon">
+              <i class="fa-solid fa-euro-sign"></i>
+            </div>
 
-            <span
-              class="availability-badge"
-              [class.available]="userFavor.isAvailable"
-              [class.unavailable]="!userFavor.isAvailable"
-            >
-              <span class="status-dot"></span>
+            <div class="info-content">
+              <span class="info-label">
+                {{ t('userFavorById.information.hourlyRate') }}
+              </span>
 
-              {{ userFavor.isAvailable ? 'Disponible' : 'Indisponible' }}
+              <p class="price-value">
+                {{ userFavor.priceHourFavor }} €
+                <span>
+                  {{ t('userFavorById.information.perHour') }}
+                </span>
+              </p>
+            </div>
+          </div>
+
+          <!-- DISPONIBILITÉ -->
+          <div class="info-item">
+
+            <div class="info-icon">
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+
+            <div class="info-content">
+              <span class="info-label">
+                {{ t('userFavorById.information.availability') }}
+              </span>
+
+              <span
+                class="availability-badge"
+                [class.available]="userFavor.isAvailable"
+                [class.unavailable]="!userFavor.isAvailable"
+              >
+
+                <span class="status-dot"></span>
+                {{
+                  userFavor.isAvailable
+                    ? t('userFavorById.information.available')
+                    : t('userFavorById.information.unavailable')
+                }}
+              </span>
+
+            </div>
+          </div>
+
+          <!-- PROPRIÉTAIRE -->
+          <div class="info-item owner-item">
+
+            <div class="info-icon">
+              <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="info-content">
+              <span class="info-label">
+                {{ t('userFavorById.information.proposedBy') }}
+              </span>
+
+              <p class="owner-name">
+                {{ userFavor.user.pseudo }}
+              </p>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- GALERIE PHOTOS -->
+        <section class="favor-gallery">
+
+          <div class="section-heading gallery-heading">
+
+            <div>
+              <span class="section-eyebrow">
+                {{ t('userFavorById.gallery.eyebrow') }}
+              </span>
+
+              <h2>
+                {{ t('userFavorById.gallery.title') }}
+              </h2>
+            </div>
+
+            <span class="picture-count">
+              {{ userFavor.pictures.length }}
+
+              {{
+                userFavor.pictures.length > 1
+                  ? t('userFavorById.gallery.photos')
+                  : t('userFavorById.gallery.photo')
+              }}
             </span>
           </div>
+
+          @if (userFavor.pictures.length > 0) {
+
+            <div class="gallery-grid">
+              @for (picture of userFavor.pictures; track picture) {
+
+                <div class="picture-container">
+                  <img
+                    [src]="'/userFavour/' + picture"
+                    [alt]="t('userFavorById.gallery.alt', {
+                      name: userFavor.favor.nameFavor
+                    })"
+                    loading="lazy"
+                  />
+                </div>
+              }
+            </div>
+
+          } @else {
+
+            <div class="empty-gallery">
+              <i class="fa-regular fa-image"></i>
+              <p>
+                {{ t('userFavorById.gallery.empty') }}
+              </p>
+            </div>
+
+          }
+        </section>
+      </main>
+
+    } @else {
+
+      <main class="empty-state">
+        <div class="empty-state-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
         </div>
 
-        <!-- PROPRIÉTAIRE -->
-        <div class="info-item owner-item">
-          <div class="info-icon">
-            <i class="fa-solid fa-user"></i>
-          </div>
+        <h2>
+          {{ t('userFavorById.emptyState.title') }}
+        </h2>
 
-          <div class="info-content">
-            <span class="info-label">Proposé par</span>
-
-            <p class="owner-name">
-              {{ userFavor.user.pseudo }}
-            </p>
-          </div>
-        </div>
-
-      </section>
-
-
-      <!-- GALERIE PHOTOS -->
-      <section class="favor-gallery">
-
-        <div class="section-heading gallery-heading">
-          <div>
-            <span class="section-eyebrow">GALERIE</span>
-            <h2>Photos de la prestation</h2>
-          </div>
-
-          <span class="picture-count">
-            {{ userFavor.pictures.length }}
-            photo(s)
-          </span>
-        </div>
-
-        @if (userFavor.pictures.length > 0) {
-
-          <div class="gallery-grid">
-
-            @for (picture of userFavor.pictures; track picture) {
-
-              <div class="picture-container">
-                <img
-                  [src]="'/userFavour/' + picture"
-                  [alt]="'Photo de ' + userFavor.favor.nameFavor"
-                  loading="lazy"
-                />
-              </div>
-
-            }
-
-          </div>
-
-        } @else {
-
-          <div class="empty-gallery">
-            <i class="fa-regular fa-image"></i>
-
-            <p>Aucune photo disponible pour cette prestation.</p>
-          </div>
-
-        }
-
-      </section>
-
-    </main>
-
-  } @else {
-
-    <main class="empty-state">
-      <div class="empty-state-icon">
-        <i class="fa-solid fa-magnifying-glass"></i>
-      </div>
-
-      <h2>Aucune prestation trouvée</h2>
-
-      <p>
-        Les informations de cette prestation ne sont pas disponibles.
-      </p>
-    </main>
-
-  }
+        <p>
+          {{ t('userFavorById.emptyState.description') }}
+        </p>
+      </main>
+    }
+  </ng-container>
 </div>
