@@ -1044,6 +1044,41 @@
       "httpError": "Verwijderen mislukt (HTTP {{status}})."
     }
   },
+  "userFavorEdit": {
+    "title": "Mijn dienst bewerken",
+    "headerDescription": "Werk de informatie over uw materiaal en de beschikbaarheidsvoorwaarden bij.",
+    "general": {
+      "title": "Algemene informatie",
+      "description": "Informatie over uw materiaal.",
+      "favorName": "Naam van het materiaal",
+      "favorNamePlaceholder": "Bijv.: Elektrische boormachine",
+      "descriptionFavor": "Beschrijving",
+      "descriptionPlaceholder": "Beschrijf uw materiaal en de kenmerken ervan...",
+      "descriptionHint": "Een duidelijke beschrijving helpt gebruikers uw aanbod beter te begrijpen.",
+      "emptyFavor": "Geen materiaal gevonden."
+    },
+    "availability": {
+      "title": "Prijs en beschikbaarheid",
+      "description": "Bepaal de prijs en de beschikbaarheidsstatus van uw materiaal.",
+      "price": "Prijs per uur",
+      "priceUnit": "€/uur",
+      "priceHint": "Uurtarief voor het gebruik van het materiaal.",
+      "status": "Beschikbaarheid van het materiaal",
+      "statusHint": "Gebruikers toestaan dit materiaal te reserveren."
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "save": "Wijzigingen opslaan",
+      "requiredFields": "Verplichte velden"
+    },
+    "notifications": {
+      "successTitle": "Wijziging geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "validationError": "Controleer de verplichte velden en corrigeer de fouten in het formulier.",
+      "successMessage": "Uw dienst is succesvol gewijzigd.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van uw dienst. Probeer het opnieuw."
+    }
+  },
   "rentalCreate": {
     "title": "Materiaalverhuur",
     "subtitle": "Stel de begin- en einddatum en de tijdstippen van uw verhuur in.",

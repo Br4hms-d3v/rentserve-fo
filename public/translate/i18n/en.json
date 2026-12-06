@@ -1044,6 +1044,41 @@
       "httpError": "Deletion failed (HTTP {{status}})."
     }
   },
+  "userFavorEdit": {
+    "title": "Edit my service",
+    "headerDescription": "Update your equipment information and its availability conditions.",
+    "general": {
+      "title": "General information",
+      "description": "Information about your equipment.",
+      "favorName": "Equipment name",
+      "favorNamePlaceholder": "e.g. Electric drill",
+      "descriptionFavor": "Description",
+      "descriptionPlaceholder": "Describe your equipment and its features...",
+      "descriptionHint": "A clear description will help users better understand your offer.",
+      "emptyFavor": "No equipment found."
+    },
+    "availability": {
+      "title": "Pricing and availability",
+      "description": "Set the price and availability status of your equipment.",
+      "price": "Price per hour",
+      "priceUnit": "€/hour",
+      "priceHint": "Hourly equipment rental rate.",
+      "status": "Equipment availability",
+      "statusHint": "Allow users to book this equipment."
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "save": "Save changes",
+      "requiredFields": "Required fields"
+    },
+    "notifications": {
+      "successTitle": "Update successful",
+      "errorTitle": "An error occurred",
+      "validationError": "Please check the required fields and correct any form errors.",
+      "successMessage": "Your service has been successfully updated.",
+      "updateError": "An error occurred while updating your service. Please try again."
+    }
+  },
   "rentalCreate": {
     "title": "Equipment rental",
     "subtitle": "Set the dates and times of your rental.",

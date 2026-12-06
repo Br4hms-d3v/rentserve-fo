@@ -1044,6 +1044,41 @@
       "httpError": "Löschen fehlgeschlagen (HTTP {{status}})."
     }
   },
+  "userFavorEdit": {
+    "title": "Mein Angebot bearbeiten",
+    "headerDescription": "Aktualisieren Sie die Informationen zu Ihrem Material und dessen Verfügbarkeitsbedingungen.",
+    "general": {
+      "title": "Allgemeine Informationen",
+      "description": "Informationen zu Ihrem Material.",
+      "favorName": "Name des Materials",
+      "favorNamePlaceholder": "Z. B.: Elektrische Bohrmaschine",
+      "descriptionFavor": "Beschreibung",
+      "descriptionPlaceholder": "Beschreiben Sie Ihr Material und seine Eigenschaften...",
+      "descriptionHint": "Eine klare Beschreibung hilft anderen Nutzern, Ihr Angebot besser zu verstehen.",
+      "emptyFavor": "Kein Material gefunden."
+    },
+    "availability": {
+      "title": "Preisgestaltung und Verfügbarkeit",
+      "description": "Legen Sie den Preis und die Verfügbarkeit Ihres Materials fest.",
+      "price": "Preis pro Stunde",
+      "priceUnit": "€/Stunde",
+      "priceHint": "Stundensatz für die Bereitstellung des Materials.",
+      "status": "Verfügbarkeit des Materials",
+      "statusHint": "Anderen Nutzern erlauben, dieses Material zu reservieren."
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "save": "Änderungen speichern",
+      "requiredFields": "Pflichtfelder"
+    },
+    "notifications": {
+      "successTitle": "Änderung erfolgreich",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "validationError": "Bitte überprüfen Sie die Pflichtfelder und korrigieren Sie die Formularfehler.",
+      "successMessage": "Ihr Angebot wurde erfolgreich geändert.",
+      "updateError": "Beim Ändern Ihres Angebots ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
   "rentalCreate": {
     "title": "Gerätevermietung",
     "subtitle": "Legen Sie die Mietdaten und Mietzeiten fest.",
