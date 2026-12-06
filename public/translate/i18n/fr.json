@@ -970,6 +970,51 @@
       "description": "Les informations de cette prestation ne sont pas disponibles."
     }
   },
+  "userFavorCreate": {
+    "header": {
+      "eyebrow": "GESTION DES SERVICES",
+      "title": "Ajouter mon service",
+      "description": "Renseignez les informations de votre service afin de le proposer aux utilisateurs."
+    },
+    "general": {
+      "title": "Informations générales",
+      "description": "Présentez votre service et ses caractéristiques.",
+      "name": "Nom du service",
+      "placeholder": "Sélectionnez un service",
+      "empty": "Aucun service trouvé.",
+      "serviceDescription": "Description du service",
+      "descriptionPlaceholder": "Décrivez votre service en quelques mots...",
+      "hint": "Décrivez clairement les prestations proposées."
+    },
+    "pricing": {
+      "title": "Tarification et disponibilité",
+      "description": "Définissez le prix et le statut de votre service.",
+      "price": "Prix par heure",
+      "hint": "Tarif horaire en euros.",
+      "availability": "Disponibilité du service",
+      "availabilityDescription": "Autoriser les utilisateurs à consulter ce service."
+    },
+    "gallery": {
+      "title": "Images du service",
+      "description": "Ajoutez des images pour illustrer votre prestation.",
+      "maxFiles": "Erreur : la limite est de 6 images",
+      "addPhotos": "Vous devez ajouter les photos"
+    },
+    "actions": {
+      "back": "Retour",
+      "cancel": "Annuler",
+      "create": "Créer le service"
+    },
+    "notification": {
+      "success": "Succès",
+      "error": "Erreur",
+      "close": "Fermer",
+      "created": "Le service a bien été créé.",
+      "creationError": "Erreur lors de la création de votre service.",
+      "noService": "Aucun service trouvé.",
+      "emptyForm": "Formulaire vide."
+    }
+  },
   "rentalCreate": {
     "title": "Location du matériel",
     "subtitle": "Définissez les dates et les horaires de votre location.",

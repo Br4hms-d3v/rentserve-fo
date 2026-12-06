@@ -1,239 +1,282 @@
-
 <div
   class="createUserFavor-container"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
 >
-  <div class="page-header">
-    <div class="header-content">
-      <span class="page-eyebrow">GESTION DES SERVICES</span>
+  <ng-container *transloco="let t">
 
-      <h1 class="titleEditUserFavor">
-        {{ title }}
-      </h1>
+    <div class="page-header">
+      <div class="header-content">
 
-      <p class="page-description">
-        Renseignez les informations de votre service afin de le proposer
-        aux utilisateurs.
-      </p>
-    </div>
-  </div>
-
-  <form
-    [formGroup]="createUserFavorForm"
-    (ngSubmit)="createUserFavor()"
-    class="userFavor-form"
-  >
-    <!-- Informations générales -->
-    <section class="form-section">
-      <div class="section-header">
-        <div>
-          <h2>Informations générales</h2>
-          <p>Présentez votre service et ses caractéristiques.</p>
-        </div>
-      </div>
-
-      <div class="inputNameFavor">
-        <tui-textfield tuiChevron [stringify]="stringify">
-          <label tuiLabel>Nom du service</label>
-
-          <input
-            tuiComboBox
-            formControlName="favor"
-            placeholder="Sélectionnez un service"
-          />
-
-          <tui-data-list-wrapper
-            *tuiDropdown
-            new
-            [items]="favourList | tuiFilterByInput"
-            [emptyContent]="emptyFavor"
-          />
-
-          <ng-template #emptyFavor>
-            <div class="empty-list">
-              <p>Aucun service trouvé.</p>
-            </div>
-          </ng-template>
-        </tui-textfield>
-      </div>
-
-      <div class="textDescription">
-        <tui-textfield>
-          <label tuiLabel>Description du service</label>
-
-          <textarea
-            placeholder="Décrivez votre service en quelques mots..."
-            tuiTextarea
-            formControlName="descriptionFavor"
-            [limit]="150"
-            [max]="6"
-            [min]="3"
-          ></textarea>
-        </tui-textfield>
-
-        <span class="field-hint">
-          Décrivez clairement les prestations proposées.
+        <span class="page-eyebrow">
+          {{ t('userFavorCreate.header.eyebrow') }}
         </span>
+
+        <h1 class="titleEditUserFavor">
+          {{ t('userFavorCreate.header.title') }}
+        </h1>
+
+        <p class="page-description">
+          {{ t('userFavorCreate.header.description') }}
+        </p>
+
       </div>
-    </section>
+    </div>
 
-    <!-- Tarification et disponibilité -->
-    <section class="form-section">
-      <div class="section-header">
-        <div>
-          <h2>Tarification et disponibilité</h2>
-          <p>Définissez le prix et le statut de votre service.</p>
-        </div>
-      </div>
+    <form
+      [formGroup]="createUserFavorForm"
+      (ngSubmit)="createUserFavor()"
+      class="userFavor-form"
+    >
 
-      <div class="favor-options">
+      <!-- INFORMATIONS GÉNÉRALES -->
+      <section class="form-section">
 
-        <div class="inputPrice">
-          <tui-textfield>
-            <label tuiLabel>Prix par heure</label>
+        <div class="section-header">
+          <div>
+            <h2>
+              {{ t('userFavorCreate.general.title') }}
+            </h2>
 
-            <input
-              postfix=" €"
-              tuiInputNumber
-              formControlName="priceHourFavor"
-              [min]="1"
-            />
-          </tui-textfield>
-
-          <span class="field-hint">
-            Tarif horaire en euros.
-          </span>
-        </div>
-
-        <div class="inputAvailability">
-          <div class="availability-content">
-            <div class="availability-text">
-              <span class="availability-title">
-                Disponibilité du service
-              </span>
-              <span class="availability-description">
-                Autoriser les utilisateurs à consulter ce service.
-              </span>
-            </div>
-
-            <input
-              tuiSwitch
-              type="checkbox"
-              formControlName="isAvailable"
-            />
+            <p>
+              {{ t('userFavorCreate.general.description') }}
+            </p>
           </div>
         </div>
 
-      </div>
-    </section>
+        <!-- NOM DU SERVICE -->
+        <div class="inputNameFavor">
+          <tui-textfield tuiChevron [stringify]="stringify">
+            <label tuiLabel>
+              {{ t('userFavorCreate.general.name') }}
+            </label>
 
-    <!-- Galerie d'images -->
-    <section class="form-section">
-      <div class="section-header">
-        <div>
-          <h2>Images du service</h2>
-          <p>Ajoutez des images pour illustrer votre prestation.</p>
+            <input
+              tuiComboBox
+              formControlName="favor"
+              [placeholder]="t('userFavorCreate.general.placeholder')"
+            />
+
+            <tui-data-list-wrapper
+              *tuiDropdown
+              new
+              [items]="favourList | tuiFilterByInput"
+              [emptyContent]="emptyFavor"
+            />
+
+            <ng-template #emptyFavor>
+              <div class="empty-list">
+                <p>
+                  {{ t('userFavorCreate.general.empty') }}
+                </p>
+              </div>
+            </ng-template>
+          </tui-textfield>
+        </div>
+
+        <!-- DESCRIPTION -->
+        <div class="textDescription">
+          <tui-textfield>
+            <label tuiLabel>
+              {{ t('userFavorCreate.general.serviceDescription') }}
+            </label>
+
+            <textarea
+              [placeholder]="t('userFavorCreate.general.descriptionPlaceholder')"
+              tuiTextarea
+              formControlName="descriptionFavor"
+              [limit]="150"
+              [max]="6"
+              [min]="3"
+            ></textarea>
+          </tui-textfield>
+
+          <span class="field-hint">
+            {{ t('userFavorCreate.general.hint') }}
+          </span>
+        </div>
+      </section>
+
+      <!-- TARIFICATION ET DISPONIBILITÉ -->
+      <section class="form-section">
+
+        <div class="section-header">
+          <div>
+            <h2>
+              {{ t('userFavorCreate.pricing.title') }}
+            </h2>
+
+            <p>
+              {{ t('userFavorCreate.pricing.description') }}
+            </p>
+          </div>
+        </div>
+
+        <div class="favor-options">
+
+          <!-- PRIX -->
+          <div class="inputPrice">
+            <tui-textfield>
+              <label tuiLabel>
+                {{ t('userFavorCreate.pricing.price') }}
+              </label>
+
+              <input
+                postfix=" €"
+                tuiInputNumber
+                formControlName="priceHourFavor"
+                [min]="1"
+              />
+            </tui-textfield>
+
+            <span class="field-hint">
+              {{ t('userFavorCreate.pricing.hint') }}
+            </span>
+          </div>
+
+          <!-- DISPONIBILITÉ -->
+          <div class="inputAvailability">
+
+            <div class="availability-content">
+              <div class="availability-text">
+
+                <span class="availability-title">
+                  {{ t('userFavorCreate.pricing.availability') }}
+                </span>
+
+                <span class="availability-description">
+                  {{ t('userFavorCreate.pricing.availabilityDescription') }}
+                </span>
+              </div>
+
+              <input
+                tuiSwitch
+                type="checkbox"
+                formControlName="isAvailable"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALERIE D'IMAGES -->
+      <section class="form-section">
+
+        <div class="section-header">
+          <div>
+            <h2>
+              {{ t('userFavorCreate.gallery.title') }}
+            </h2>
+
+            <p>
+              {{ t('userFavorCreate.gallery.description') }}
+            </p>
+          </div>
+        </div>
+
+        <div class="inputImage">
+
+          <label tuiInputFiles>
+            <input
+              #validator="tuiInputFilesValidator"
+              accept="image/*"
+              tuiInputFiles
+              formControlName="pictures"
+              [multiple]="true"
+              (reject)="onReject($event)"
+            />
+          </label>
+
+          <tui-files class="tui-space_top-1">
+            @for (file of accepted$ | async; track file) {
+              <tui-file
+                [file]="file"
+                (remove)="onRemove(file)"
+              />
+            }
+
+            @for (file of rejected; track file) {
+              <tui-file
+                state="error"
+                [file]="(file | tuiFileRejected: validator | async) || file"
+                (remove)="onRemove(file)"
+              />
+            }
+          </tui-files>
+
+          <tui-error
+            formControlName="pictures"
+            [order]="['maxLength']"
+          />
+        </div>
+      </section>
+
+      <!-- ACTIONS -->
+      <div class="favor-buttons">
+
+        <button
+          [routerLink]="['/user-favor', 'my-user-favor']"
+          id="btn-back"
+          tuiButton
+          type="button"
+          size="l"
+        >
+          <span>
+            {{ t('userFavorCreate.actions.back') }}
+          </span>
+        </button>
+
+        <div class="primary-actions">
+          <button
+            (click)="onBack()"
+            type="button"
+            id="btn-cancel"
+            tuiButton
+            size="l"
+          >
+            {{ t('userFavorCreate.actions.cancel') }}
+          </button>
+
+          <button
+            type="submit"
+            id="btn-new"
+            tuiButton
+            size="l"
+          >
+            {{ t('userFavorCreate.actions.create') }}
+          </button>
         </div>
       </div>
+    </form>
 
-      <div class="inputImage">
-        <label tuiInputFiles>
-          <input
-            #validator="tuiInputFilesValidator"
-            accept="image/*"
-            tuiInputFiles
-            formControlName="pictures"
-            [multiple]="true"
-            (reject)="onReject($event)"
-          />
-        </label>
-
-        <tui-files class="tui-space_top-1">
-          @for (file of accepted$ | async; track file) {
-            <tui-file
-              [file]="file"
-              (remove)="onRemove(file)"
-            />
-          }
-
-          @for (file of rejected; track file) {
-            <tui-file
-              state="error"
-              [file]="(file | tuiFileRejected: validator | async) || file"
-              (remove)="onRemove(file)"
-            />
-          }
-        </tui-files>
-
-        <tui-error
-          formControlName="pictures"
-          [order]="['maxLength']"
-        ></tui-error>
-      </div>
-    </section>
-
-    <!-- Actions -->
-    <div class="favor-buttons">
-
-      <button
-        [routerLink]="['/user-favor', 'my-user-favor']"
-        id="btn-back"
-        tuiButton
-        type="button"
-        size="l"
-      >
-        <span>Retour</span>
-      </button>
-
-      <div class="primary-actions">
-        <button
-          (click)="onBack()"
-          type="button"
-          id="btn-cancel"
-          tuiButton
-          size="l"
-        >
-          Annuler
-        </button>
-
-        <button
-          type="submit"
-          id="btn-new"
-          tuiButton
-          size="l"
-        >
-          Créer le service
-        </button>
-      </div>
-
-    </div>
-
-  </form>
-</div>
-
-<!-- Notification -->
-<ng-template
-  [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Succès' : 'Erreur',
-    autoClose: 0,
-    closable: false,
-    appearance: isSuccess() ? 'positive' : 'negative'
-  }"
-  [(tuiNotification)]="show"
->
-  <div class="notification-content">
-    <span tuiSubtitle>
-      {{ messageSuccess || messageError }}
-    </span>
-
-    <button
-      tuiButton
-      type="button"
-      size="s"
-      (click)="show.set(false)"
+    <!-- NOTIFICATION -->
+    <ng-template
+      [tuiNotificationOptions]="{
+        label: isSuccess()
+          ? t('userFavorCreate.notification.success')
+          : t('userFavorCreate.notification.error'),
+        autoClose: 0,
+        closable: false,
+        appearance: isSuccess() ? 'positive' : 'negative'
+      }"
+      [(tuiNotification)]="show"
     >
-      Fermer
-    </button>
-  </div>
-</ng-template>
+
+      <div class="notification-content">
+        <span tuiSubtitle>
+          {{ messageSuccess || messageError }}
+        </span>
+
+        <button
+          tuiButton
+          type="button"
+          size="s"
+          (click)="show.set(false)"
+        >
+          {{ t('userFavorCreate.notification.close') }}
+        </button>
+      </div>
+    </ng-template>
+
+  </ng-container>
+</div>

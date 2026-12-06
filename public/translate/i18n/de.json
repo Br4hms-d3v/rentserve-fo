@@ -970,6 +970,51 @@
       "description": "Die Informationen zu dieser Dienstleistung sind nicht verfügbar."
     }
   },
+  "userFavorCreate": {
+    "header": {
+      "eyebrow": "DIENSTLEISTUNGSVERWALTUNG",
+      "title": "Meine Dienstleistung hinzufügen",
+      "description": "Geben Sie die Informationen zu Ihrer Dienstleistung ein, um sie anderen Nutzern anzubieten."
+    },
+    "general": {
+      "title": "Allgemeine Informationen",
+      "description": "Stellen Sie Ihre Dienstleistung und ihre Eigenschaften vor.",
+      "name": "Name der Dienstleistung",
+      "placeholder": "Dienstleistung auswählen",
+      "empty": "Keine Dienstleistung gefunden.",
+      "serviceDescription": "Beschreibung der Dienstleistung",
+      "descriptionPlaceholder": "Beschreiben Sie Ihre Dienstleistung mit wenigen Worten...",
+      "hint": "Beschreiben Sie die angebotenen Leistungen genau."
+    },
+    "pricing": {
+      "title": "Preisgestaltung und Verfügbarkeit",
+      "description": "Legen Sie den Preis und die Verfügbarkeit Ihrer Dienstleistung fest.",
+      "price": "Preis pro Stunde",
+      "hint": "Stundensatz in Euro.",
+      "availability": "Verfügbarkeit der Dienstleistung",
+      "availabilityDescription": "Erlauben Sie anderen Nutzern, diese Dienstleistung anzusehen."
+    },
+    "gallery": {
+      "title": "Bilder der Dienstleistung",
+      "description": "Fügen Sie Bilder hinzu, um Ihre Dienstleistung zu präsentieren.",
+      "maxFiles": "Fehler: maximal 6 Bilder erlaubt.",
+      "addPhotos": "Sie müssen Fotos hinzufügen."
+    },
+    "actions": {
+      "back": "Zurück",
+      "cancel": "Abbrechen",
+      "create": "Dienstleistung erstellen"
+    },
+    "notification": {
+      "success": "Erfolgreich",
+      "error": "Fehler",
+      "close": "Schließen",
+      "created": "Ihre Dienstleistung wurde erfolgreich erstellt.",
+      "creationError": "Beim Erstellen Ihrer Dienstleistung ist ein Fehler aufgetreten.",
+      "noService": "Keine Dienstleistung gefunden.",
+      "emptyForm": "Leeres Formular."
+    }
+  },
   "rentalCreate": {
     "title": "Gerätevermietung",
     "subtitle": "Legen Sie die Mietdaten und Mietzeiten fest.",

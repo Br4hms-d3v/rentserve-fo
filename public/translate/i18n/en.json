@@ -970,6 +970,51 @@
       "description": "The information for this service is unavailable."
     }
   },
+  "userFavorCreate": {
+    "header": {
+      "eyebrow": "SERVICE MANAGEMENT",
+      "title": "Add my service",
+      "description": "Enter your service information to offer it to other users."
+    },
+    "general": {
+      "title": "General information",
+      "description": "Introduce your service and its features.",
+      "name": "Service name",
+      "placeholder": "Select a service",
+      "empty": "No service found.",
+      "serviceDescription": "Service description",
+      "descriptionPlaceholder": "Describe your service in a few words...",
+      "hint": "Clearly describe the services you offer."
+    },
+    "pricing": {
+      "title": "Pricing and availability",
+      "description": "Set the price and availability status of your service.",
+      "price": "Price per hour",
+      "hint": "Hourly rate in euros.",
+      "availability": "Service availability",
+      "availabilityDescription": "Allow users to view this service."
+    },
+    "gallery": {
+      "title": "Service images",
+      "description": "Add images to showcase your service.",
+      "maxFiles": "Error: the maximum limit is 6 images.",
+      "addPhotos": "You must add photos."
+    },
+    "actions": {
+      "back": "Back",
+      "cancel": "Cancel",
+      "create": "Create service"
+    },
+    "notification": {
+      "success": "Success",
+      "error": "Error",
+      "close": "Close",
+      "created": "Your service has been successfully created.",
+      "creationError": "An error occurred while creating your service.",
+      "noService": "No service found.",
+      "emptyForm": "Empty form."
+    }
+  },
   "rentalCreate": {
     "title": "Equipment rental",
     "subtitle": "Set the dates and times of your rental.",

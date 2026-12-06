@@ -970,6 +970,51 @@
       "description": "De informatie over deze dienst is niet beschikbaar."
     }
   },
+  "userFavorCreate": {
+    "header": {
+      "eyebrow": "BEHEER VAN DIENSTEN",
+      "title": "Mijn dienst toevoegen",
+      "description": "Vul de gegevens van je dienst in om deze aan andere gebruikers aan te bieden."
+    },
+    "general": {
+      "title": "Algemene informatie",
+      "description": "Stel je dienst en de kenmerken ervan voor.",
+      "name": "Naam van de dienst",
+      "placeholder": "Selecteer een dienst",
+      "empty": "Geen dienst gevonden.",
+      "serviceDescription": "Beschrijving van de dienst",
+      "descriptionPlaceholder": "Beschrijf je dienst in enkele woorden...",
+      "hint": "Beschrijf duidelijk welke diensten je aanbiedt."
+    },
+    "pricing": {
+      "title": "Prijs en beschikbaarheid",
+      "description": "Bepaal de prijs en beschikbaarheid van je dienst.",
+      "price": "Prijs per uur",
+      "hint": "Uurtarief in euro's.",
+      "availability": "Beschikbaarheid van de dienst",
+      "availabilityDescription": "Sta gebruikers toe deze dienst te bekijken."
+    },
+    "gallery": {
+      "title": "Afbeeldingen van de dienst",
+      "description": "Voeg afbeeldingen toe om je dienst te illustreren.",
+      "maxFiles": "Fout: maximaal 6 afbeeldingen toegestaan.",
+      "addPhotos": "Je moet foto's toevoegen."
+    },
+    "actions": {
+      "back": "Terug",
+      "cancel": "Annuleren",
+      "create": "Dienst aanmaken"
+    },
+    "notification": {
+      "success": "Succes",
+      "error": "Fout",
+      "close": "Sluiten",
+      "created": "Je dienst is succesvol aangemaakt.",
+      "creationError": "Er is een fout opgetreden bij het aanmaken van je dienst.",
+      "noService": "Geen dienst gevonden.",
+      "emptyForm": "Leeg formulier."
+    }
+  },
   "rentalCreate": {
     "title": "Materiaalverhuur",
     "subtitle": "Stel de begin- en einddatum en de tijdstippen van uw verhuur in.",
