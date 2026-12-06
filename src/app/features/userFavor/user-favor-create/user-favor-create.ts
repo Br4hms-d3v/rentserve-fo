@@ -4,20 +4,45 @@ import { UserFavorService } from '../service/user-favor-service';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { Router, RouterLink } from '@angular/router';
 import { FavorModel } from '../../favor/model/favor';
-import { AbstractControl, FormControl, FormGroup, FormsModule, ReactiveFormsModule, Validators } from '@angular/forms';
+import {
+  AbstractControl,
+  FormControl,
+  FormGroup,
+  FormsModule,
+  ReactiveFormsModule,
+  Validators,
+} from '@angular/forms';
 import { map, startWith } from 'rxjs';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { UserFavorCreateForm } from '../model/user-favor-create-form';
-import { TuiChevron, TuiComboBoxDirective, TuiDataListWrapperComponent, TuiFile, TuiFileRejectedPipe, tuiFilesAccepted,
-  TuiFilesComponent, TuiInputFiles, TuiInputFilesDirective, TuiInputNumberDirective, TuiSwitch,
-  TuiTextareaComponent, TuiTextareaDirective
+import {
+  TuiChevron,
+  TuiComboBoxDirective,
+  TuiDataListWrapperComponent,
+  TuiFile,
+  TuiFileRejectedPipe,
+  tuiFilesAccepted,
+  TuiFilesComponent,
+  TuiInputFiles,
+  TuiInputFilesDirective,
+  TuiInputNumberDirective,
+  TuiSwitch,
+  TuiTextareaComponent,
+  TuiTextareaDirective,
 } from '@taiga-ui/kit';
 import { TuiValidationError } from '@taiga-ui/cdk';
 import { AsyncPipe } from '@angular/common';
-import { TuiButton,
-  TuiDropdown, TuiErrorComponent, TuiErrorDirective, TuiFilterByInputPipe, TuiLabel, TuiNotificationTemplate,
-  TuiTextfieldComponent
+import {
+  TuiButton,
+  TuiDropdown,
+  TuiErrorComponent,
+  TuiErrorDirective,
+  TuiFilterByInputPipe,
+  TuiLabel,
+  TuiNotificationTemplate,
+  TuiTextfieldComponent,
 } from '@taiga-ui/core';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-favor-create',
@@ -46,6 +71,7 @@ import { TuiButton,
     TuiDropdown,
     RouterLink,
     TuiInputFiles,
+    TranslocoDirective,
   ],
   templateUrl: './user-favor-create.html',
   styleUrl: './user-favor-create.less',
@@ -55,6 +81,7 @@ export class UserFavorCreate implements OnInit {
   private userFavorService = inject(UserFavorService); // Call the service to create a new userFavor
   private _themeService = inject(ThemeService); // Call the service to change color theme
   private readonly _router = inject(Router); // Tool to navigate
+  private readonly _translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
@@ -92,7 +119,7 @@ export class UserFavorCreate implements OnInit {
 
     pictures: new FormControl<File[]>([], {
       nonNullable: true,
-      validators: [maxFilesLength(6)],
+      validators: [maxFilesLength(6, this._translocoService)],
     }),
   });
 
@@ -110,7 +137,11 @@ export class UserFavorCreate implements OnInit {
   protected getFavour() {
     this._favorService.getFavour().subscribe({
       next: (listFav) => (this.favourList = listFav),
-      error: () => (this.messageError = 'Aucun service trouvé'),
+      error: () => {
+        this.messageError = this._translocoService.translate(
+          'userFavorCreate.notification.noService',
+        );
+      },
     });
   }
 
@@ -130,7 +161,9 @@ export class UserFavorCreate implements OnInit {
   protected createUserFavor() {
     if (this.createUserFavorForm.invalid) {
       this.createUserFavorForm.markAllAsTouched();
-      this.messageError = 'Formulaire vide';
+      this.messageError = this._translocoService.translate(
+        'userFavorCreate.notification.emptyForm',
+      );
       this.isSuccess.set(false);
       this.show.set(true);
       return;
@@ -140,7 +173,9 @@ export class UserFavorCreate implements OnInit {
 
     // Security: select only the favor selected
     if (!raw.favor || typeof raw.favor !== 'object') {
-      this.createUserFavorForm.controls.favor.setErrors({ required: true });
+      this.createUserFavorForm.controls.favor.setErrors({
+        required: true,
+      });
       return;
     }
 
@@ -154,22 +189,32 @@ export class UserFavorCreate implements OnInit {
 
     this.userFavorService.createUserFavor(form, raw.pictures).subscribe({
       next: () => {
-        this.messageSuccess = 'Le service a bien été créée';
+        this.messageSuccess = this._translocoService.translate(
+          'userFavorCreate.notification.created',
+        );
         this.isSuccess.set(true);
         this.show.set(true);
-        this.createUserFavorForm.reset({ priceHourFavor: 5.0, isAvailable: true });
+
+        this.createUserFavorForm.reset({
+          priceHourFavor: 5.0,
+          isAvailable: true,
+        });
+
         this.rejected = [];
         this._router.navigate(['user-favor', 'my-user-favor']).then();
       },
+
       error: () => {
-        this.messageError = 'Erreur lors de la création de votre service';
+        this.messageError = this._translocoService.translate(
+          'userFavorCreate.notification.creationError',
+        );
+
+        if (this.pictures.length === 0) {
+          this.messageError = this._translocoService.translate('userFavorCreate.gallery.addPhotos');
+        }
+
         this.isSuccess.set(false);
         this.show.set(true);
-        if (this.pictures.length == 0) {
-          this.messageError = 'Vous devez ajouter les photos';
-          this.isSuccess.set(false);
-          this.show.set(true);
-        }
       },
     });
   }
@@ -203,11 +248,13 @@ export class UserFavorCreate implements OnInit {
   }
 }
 
-export function maxFilesLength(maxLength: number) {
+export function maxFilesLength(maxLength: number, transloco: TranslocoService) {
   return ({ value }: AbstractControl) =>
     value.length > maxLength
       ? {
-          maxLength: new TuiValidationError('Erreur: La limite est de 6 images'),
+          maxLength: new TuiValidationError(
+            transloco.translate('userFavorCreate.gallery.maxFiles'),
+          ),
         }
       : null;
 }

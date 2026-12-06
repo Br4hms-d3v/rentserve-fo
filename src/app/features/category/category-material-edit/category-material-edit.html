@@ -1,11 +1,11 @@
-
 <div
   class="edit-category"
   [ngClass]="isDarkMode ? 'dark-mode' : 'light-mode'"
+  *transloco="let t; prefix: 'categoryMaterialEdit'"
 >
   <div class="edit-category__content">
 
-    <!-- Fil d’Ariane -->
+    <!-- Fil d'Ariane -->
     <tui-breadcrumbs class="edit-category__breadcrumbs">
       @for (link of links; track link.caption) {
         <a
@@ -13,7 +13,7 @@
           tuiLink
           [routerLink]="link.routerLink"
         >
-          {{ link.caption }}
+          {{ t(link.caption) }}
         </a>
       }
     </tui-breadcrumbs>
@@ -21,11 +21,11 @@
     <!-- En-tête -->
     <header class="edit-category__header">
       <h1 id="titleEditCategory">
-        {{ title }}
+        {{ t('title') }}
       </h1>
 
       <p class="edit-category__description">
-        Modifiez les informations de la catégorie ci-dessous.
+        {{ t('description') }}
       </p>
     </header>
 
@@ -36,11 +36,11 @@
     >
       <div class="edit-category__card-header">
         <h2 id="category-form-title">
-          Informations générales
+          {{ t('form.title') }}
         </h2>
 
         <p>
-          Les champs marqués d’un astérisque sont obligatoires.
+          {{ t('form.requiredInfo') }}
         </p>
       </div>
 
@@ -52,7 +52,7 @@
         <div class="category-form__field">
           <tui-textfield>
             <label tuiLabel for="nameCategory">
-              Nom de la catégorie *
+              {{ t('form.categoryName') }}
             </label>
 
             <input
@@ -60,7 +60,7 @@
               id="nameCategory"
               type="text"
               formControlName="nameCategory"
-              placeholder="Ex. : Matériel informatique"
+              [placeholder]="t('form.placeholder')"
               autocomplete="off"
               required
               maxlength="100"
@@ -76,7 +76,7 @@
             id="nameCategory-help"
             class="category-form__help"
           >
-            Choisissez un nom clair et facilement identifiable.
+            {{ t('form.help') }}
           </p>
 
           @if (
@@ -88,7 +88,16 @@
               class="category-form__error"
               role="alert"
             >
-              Le nom de la catégorie est obligatoire.
+              {{ t('form.requiredError') }}
+            </p>
+          }
+
+          @if (
+            editCategoryForm.controls.nameCategory.touched &&
+            editCategoryForm.controls.nameCategory.hasError('maxlength')
+            ) {
+            <p class="category-form__error" role="alert">
+              {{ t('form.maxLengthError') }}
             </p>
           }
         </div>
@@ -102,7 +111,7 @@
             class="category-form__cancel"
             [routerLink]="['/dashboard']"
           >
-            Annuler
+            {{ t('form.cancel') }}
           </button>
 
           <button
@@ -113,7 +122,7 @@
             class="category-form__submit"
             [disabled]="editCategoryForm.invalid"
           >
-            Enregistrer les modifications
+            {{ t('form.submit') }}
           </button>
         </div>
       </form>
@@ -124,14 +133,19 @@
 <!-- Notification de résultat -->
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Modification réussie' : 'Une erreur est survenue',
+    label: isSuccess()
+      ? ('categoryMaterialEdit.notification.success' | transloco)
+      : ('categoryMaterialEdit.notification.error' | transloco),
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
   }"
   [(tuiNotification)]="show"
 >
-  <div class="edit-category__notification">
+  <div
+    class="edit-category__notification"
+    *transloco="let t; prefix: 'categoryMaterialEdit'"
+  >
     <span tuiSubtitle>
       {{ messageSuccess || messageError }}
     </span>
@@ -143,7 +157,7 @@
       size="s"
       (click)="show.set(false)"
     >
-      Fermer
+      {{ t('notification.close') }}
     </button>
   </div>
 </ng-template>

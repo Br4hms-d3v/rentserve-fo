@@ -1,4 +1,3 @@
-
 <div
   class="rental-container"
   [class.dark-mode]="isDarkMode"
@@ -6,74 +5,104 @@
 >
   <main class="rental-content">
 
-    <!-- En-tête -->
+    <!-- Header -->
     <header class="page-header">
       <div>
-        <span class="page-eyebrow">ESPACE CLIENT</span>
-        <h1>Mon panier</h1>
-        <p>Consultez vos locations en attente de paiement.</p>
+        <span class="page-eyebrow">
+          {{ 'rentalNotPaid.header.eyebrow' | transloco }}
+        </span>
+
+        <h1>
+          {{ 'rentalNotPaid.header.title' | transloco }}
+        </h1>
+
+        <p>
+          {{ 'rentalNotPaid.header.description' | transloco }}
+        </p>
       </div>
 
       <div class="rental-count">
         <span class="count-number">{{ rentalsNotPaid.length }}</span>
-        <span>location(s)</span>
+        <span>{{ 'rentalNotPaid.header.rentalCount' | transloco }}</span>
       </div>
     </header>
 
     @if (rentalsNotPaid.length > 0) {
 
-      <!-- Tableau ordinateur / tablette -->
+      <!-- Desktop / Tablet table -->
       <section class="table-card">
+
         <div class="section-heading">
-          <h2>Mes locations</h2>
-          <span>En attente de paiement</span>
+          <h2>{{ 'rentalNotPaid.table.title' | transloco }}</h2>
+
+          <span>
+            {{ 'rentalNotPaid.table.status' | transloco }}
+          </span>
         </div>
 
         <div class="rental-table-wrapper">
           <table tuiTable class="rental-table">
+
             <thead>
             <tr tuiThGroup>
-              <th tuiTh>Matériel</th>
-              <th tuiTh>Service</th>
-              <th tuiTh>Période</th>
-              <th tuiTh>Horaires</th>
-              <th tuiTh>Durée</th>
-              <th tuiTh>Montant</th>
-              <th tuiTh>Actions</th>
+              <th tuiTh>{{ 'rentalNotPaid.table.material' | transloco }}</th>
+              <th tuiTh>{{ 'rentalNotPaid.table.service' | transloco }}</th>
+              <th tuiTh>{{ 'rentalNotPaid.table.period' | transloco }}</th>
+              <th tuiTh>{{ 'rentalNotPaid.table.schedule' | transloco }}</th>
+              <th tuiTh>{{ 'rentalNotPaid.table.duration' | transloco }}</th>
+              <th tuiTh>{{ 'rentalNotPaid.table.amount' | transloco }}</th>
+              <th tuiTh>{{ 'rentalNotPaid.table.actions' | transloco }}</th>
             </tr>
             </thead>
 
             <tbody>
               @for (rental of rentalsNotPaid; track rental.id) {
                 <tr>
+
                   <td tuiTd>
                     <span class="material-name">
-                      {{ rental.userMaterial?.nameMaterial ?? 'Non renseigné' }}
+                      {{
+                        rental.userMaterial?.nameMaterial ??
+                        ('rentalNotPaid.values.notSpecified' | transloco)
+                      }}
                     </span>
                   </td>
 
                   <td tuiTd>
-                    {{ rental.userFavor?.nameFavor ?? 'Aucun service' }}
+                    {{
+                      rental.userFavor?.nameFavor ??
+                      ('rentalNotPaid.values.noService' | transloco)
+                    }}
                   </td>
 
                   <td tuiTd>
                     <div class="cell-stack">
                       <span>{{ rental.dateStart }}</span>
-                      <span class="secondary-text">au {{ rental.dateEnd }}</span>
-                    </div>
-                  </td>
-
-                  <td tuiTd>
-                    <div class="cell-stack">
-                      <span>{{ rental.startTime }} - {{ rental.endTime }}</span>
-                    </div>
-                  </td>
-
-                  <td tuiTd>
-                    <div class="cell-stack">
-                      <span>{{ rental.durationDays }} jour(s)</span>
                       <span class="secondary-text">
-                        {{ rental.durationHours }} heure(s)
+                        {{ 'rentalNotPaid.values.to' | transloco }}
+                        {{ rental.dateEnd }}
+                      </span>
+                    </div>
+                  </td>
+
+                  <td tuiTd>
+                    <div class="cell-stack">
+                      <span>
+                        {{ rental.startTime }} - {{ rental.endTime }}
+                      </span>
+                    </div>
+                  </td>
+
+                  <td tuiTd>
+                    <div class="cell-stack">
+                      <span>
+                        {{ rental.durationDays }}
+                        {{ 'rentalNotPaid.values.days' | transloco }}
+                      </span>
+
+                      <span class="secondary-text">
+                        {{ rental.durationHours }}
+                        {{ 'rentalNotPaid.values.hours' | transloco }}
                       </span>
                     </div>
                   </td>
@@ -86,6 +115,7 @@
 
                   <td tuiTd>
                     <div class="action-buttons">
+
                       <button
                         tuiButton
                         type="button"
@@ -93,9 +123,9 @@
                         size="s"
                         iconStart="@tui.pencil"
                         (click)="onEditRental(rental)"
-                        aria-label="Modifier cette location"
+                        [attr.aria-label]="'rentalNotPaid.actions.editAriaLabel' | transloco"
                       >
-                        Modifier
+                        {{ 'rentalNotPaid.actions.edit' | transloco }}
                       </button>
 
                       <button
@@ -105,76 +135,105 @@
                         size="s"
                         iconStart="@tui.trash"
                         (click)="onDeleteRental(rental)"
-                        aria-label="Supprimer cette location"
+                        [attr.aria-label]="'rentalNotPaid.actions.deleteAriaLabel' | transloco"
                       >
-                        Supprimer
+                        {{ 'rentalNotPaid.actions.delete' | transloco }}
                       </button>
+
                     </div>
                   </td>
+
                 </tr>
               }
             </tbody>
+
           </table>
         </div>
       </section>
 
-      <!-- Cartes smartphone -->
+      <!-- Mobile cards -->
       <section class="mobile-rentals">
-        <h2>Mes locations</h2>
+
+        <h2>{{ 'rentalNotPaid.table.title' | transloco }}</h2>
 
         @for (rental of rentalsNotPaid; track rental.id) {
           <article class="rental-mobile-card">
 
             <div class="mobile-card-header">
               <div>
-                <span class="mobile-label">MATÉRIEL</span>
+                <span class="mobile-label">
+                  {{ 'rentalNotPaid.mobile.material' | transloco }}
+                </span>
+
                 <h3>
-                  {{ rental.userMaterial?.nameMaterial ?? 'Non renseigné' }}
+                  {{
+                    rental.userMaterial?.nameMaterial ??
+                    ('rentalNotPaid.values.notSpecified' | transloco)
+                  }}
                 </h3>
               </div>
 
-              <span class="status-badge">À payer</span>
+              <span class="status-badge">
+                {{ 'rentalNotPaid.status.toPay' | transloco }}
+              </span>
             </div>
 
             <div class="mobile-card-details">
+
               <div class="detail-item">
-                <span>Service</span>
-                <strong>{{ rental.userFavor?.nameFavor ?? 'Aucun service' }}</strong>
+                <span>{{ 'rentalNotPaid.mobile.service' | transloco }}</span>
+                <strong>
+                  {{
+                    rental.userFavor?.nameFavor ??
+                    ('rentalNotPaid.values.noService' | transloco)
+                  }}
+                </strong>
               </div>
 
               <div class="detail-item">
-                <span>Date de début</span>
+                <span>{{ 'rentalNotPaid.mobile.startDate' | transloco }}</span>
                 <strong>{{ rental.dateStart }}</strong>
               </div>
 
               <div class="detail-item">
-                <span>Date de fin</span>
+                <span>{{ 'rentalNotPaid.mobile.endDate' | transloco }}</span>
                 <strong>{{ rental.dateEnd }}</strong>
               </div>
 
               <div class="detail-item">
-                <span>Horaires</span>
-                <strong>{{ rental.startTime }} - {{ rental.endTime }}</strong>
+                <span>{{ 'rentalNotPaid.mobile.schedule' | transloco }}</span>
+                <strong>
+                  {{ rental.startTime }} - {{ rental.endTime }}
+                </strong>
               </div>
 
               <div class="detail-item">
-                <span>Durée</span>
+                <span>{{ 'rentalNotPaid.mobile.duration' | transloco }}</span>
+
                 <strong>
-                  {{ rental.durationDays }} jour(s),
-                  {{ rental.durationHours }} heure(s)
+                  {{ rental.durationDays }}
+                  {{ 'rentalNotPaid.values.days' | transloco }},
+                  {{ rental.durationHours }}
+                  {{ 'rentalNotPaid.values.hours' | transloco }}
                 </strong>
               </div>
+
             </div>
 
             <div class="mobile-card-footer">
+
               <div>
-                <span class="mobile-label">MONTANT</span>
+                <span class="mobile-label">
+                  {{ 'rentalNotPaid.mobile.amount' | transloco }}
+                </span>
+
                 <strong class="amount">
                   {{ rental.amount | number:'1.2-2' }} €
                 </strong>
               </div>
 
               <div class="action-buttons">
+
                 <button
                   tuiButton
                   type="button"
@@ -182,7 +241,7 @@
                   size="s"
                   iconStart="@tui.pencil"
                   (click)="onEditRental(rental)"
-                  aria-label="Modifier cette location"
+                  [attr.aria-label]="'rentalNotPaid.actions.editAriaLabel' | transloco"
                 ></button>
 
                 <button
@@ -192,25 +251,39 @@
                   size="s"
                   iconStart="@tui.trash"
                   (click)="onDeleteRental(rental)"
-                  aria-label="Supprimer cette location"
+                  [attr.aria-label]="'rentalNotPaid.actions.deleteAriaLabel' | transloco"
                 ></button>
+
               </div>
             </div>
 
           </article>
         }
+
       </section>
 
-      <!-- Récapitulatif -->
+      <!-- Payment summary -->
       <section class="payment-summary">
+
         <div class="summary-information">
-          <span>Total de votre panier</span>
-          <p>{{ rentalsNotPaid.length }} location(s) à régler</p>
+          <span>
+            {{ 'rentalNotPaid.summary.title' | transloco }}
+          </span>
+
+          <p>
+            {{ rentalsNotPaid.length }}
+            {{ 'rentalNotPaid.summary.rentalsToPay' | transloco }}
+          </p>
         </div>
 
         <div class="summary-total">
-          <span>Montant total</span>
-          <strong>{{ totalAmount | number:'1.2-2' }} €</strong>
+          <span>
+            {{ 'rentalNotPaid.summary.totalAmount' | transloco }}
+          </span>
+
+          <strong>
+            {{ totalAmount | number:'1.2-2' }} €
+          </strong>
         </div>
 
         <button
@@ -221,25 +294,30 @@
           [disabled]="!billId"
           class="pay-button"
         >
-          Procéder au paiement
+          {{ 'rentalNotPaid.actions.pay' | transloco }}
         </button>
+
       </section>
 
     } @else {
 
-      <!-- Panier vide -->
+      <!-- Empty cart -->
       <section class="empty-state">
+
         <div class="empty-icon">
           <tui-icon icon="@tui.shopping-basket" />
         </div>
 
-        <h2>Votre panier est vide</h2>
+        <h2>
+          {{ 'rentalNotPaid.empty.title' | transloco }}
+        </h2>
+
         <p>
-          Vous n'avez aucune location en attente de paiement pour le moment.
+          {{ 'rentalNotPaid.empty.description' | transloco }}
         </p>
+
       </section>
 
     }
-
   </main>
 </div>

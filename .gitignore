@@ -44,8 +44,10 @@ __screenshots__/
 Thumbs.db
 
 # Ignore pictures
-/public/
+/public/*
 
-# Don't Ignore translate
+# Don't ignore translate folder
 !/public/translate/
+
+# Don't ignore translation files
 !/public/translate/**

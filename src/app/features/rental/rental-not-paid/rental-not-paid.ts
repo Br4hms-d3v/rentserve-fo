@@ -7,10 +7,11 @@ import { TuiButton, TuiIcon } from '@taiga-ui/core';
 import { BillService } from '../../bill/service/bill-service';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-rental-not-paid',
-  imports: [TuiTable, TuiButton, DecimalPipe, TuiIcon],
+  imports: [TuiTable, TuiButton, DecimalPipe, TuiIcon, TranslocoPipe],
   templateUrl: './rental-not-paid.html',
   styleUrl: './rental-not-paid.less',
 })
@@ -21,6 +22,7 @@ export class RentalNotPaid implements OnInit {
   private _stripe = inject(BillService); // Call the service to pay
   private readonly _cdr = inject(ChangeDetectorRef);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly _translocoService = inject(TranslocoService);
 
   protected isDarkMode = false; // Get a false for change theme
   userId!: number;
@@ -61,21 +63,35 @@ export class RentalNotPaid implements OnInit {
     });
   }
 
-  protected onPay() {
-    this._stripe.payStripe(this.billId).subscribe({
-      next: (payment) => {
-        // console.log(payment);
+  protected onPay(): void {
+    if (!this.billId) {
+      return;
+    }
 
-        if (payment.checkoutUrl) {
-          window.location.href = payment.checkoutUrl;
-        } else {
-          console.error('URL de paiement Stripe introuvable');
+    this._stripe.payStripe(this.billId)
+      .pipe(takeUntilDestroyed(this.destroyRef))
+      .subscribe({
+        next: (payment) => {
+          if (payment.checkoutUrl) {
+            window.location.href = payment.checkoutUrl;
+          } else {
+            console.error(
+              this._translocoService.translate(
+                'rentalNotPaid.payment.urlNotFound'
+              )
+            );
+          }
+        },
+
+        error: (error) => {
+          console.error(
+            this._translocoService.translate(
+              'rentalNotPaid.payment.error'
+            ),
+            error
+          );
         }
-      },
-      error: (error) => {
-        console.error('Erreur lors du paiement :', error);
-      },
-    });
+      });
   }
 
   protected get totalAmount(): number {

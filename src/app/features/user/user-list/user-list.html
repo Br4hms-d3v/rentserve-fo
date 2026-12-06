@@ -1,3 +1,4 @@
+
 <div
   class="user-container"
   [class.dark-mode]="isDarkMode"
@@ -6,24 +7,25 @@
   <!-- Header -->
   <div class="page-header">
     <div class="page-heading">
-      <h2>Gestion des utilisateurs</h2>
-      <p>Consultez et gérez les rôles des utilisateurs.</p>
+      <h2>{{ 'user-list.title' | transloco }}</h2>
+
+      <p>{{ 'user-list.description' | transloco }}</p>
     </div>
   </div>
 
   <!-- Filters -->
-
   <div class="filter-container">
 
     <!-- Filtre par rôle -->
     <tui-textfield tuiChevron>
-      <label tuiLabel>Filtrer par rôle</label>
+      <label tuiLabel>
+        {{ 'user-list.filters.role' | transloco }}
+      </label>
 
       <input
         tuiSelect
-        [ngModel]="role"
+        [ngModel]="roleLabel"
         (ngModelChange)="onChangeRole($event)"
-        [value]="role"
       />
 
       <tui-data-list-wrapper
@@ -37,12 +39,14 @@
       class="search-field"
       iconStart="@tui.search"
     >
-      <label tuiLabel>Rechercher un utilisateur</label>
+      <label tuiLabel>
+        {{ 'user-list.filters.search' | transloco }}
+      </label>
 
       <input
         tuiInput
         type="text"
-        placeholder="Saisir un nom..."
+        [placeholder]="'user-list.filters.searchPlaceholder' | transloco"
         [ngModel]="searchName"
         (ngModelChange)="onSearchName($event)"
       />
@@ -56,12 +60,13 @@
       (click)="sortByName()"
     >
       <tui-icon
-        [icon]="sortAscending ? '@tui.arrow-up' : '@tui.arrow-down'"></tui-icon>
-      Trier par nom
+        [icon]="sortAscending ? '@tui.arrow-up' : '@tui.arrow-down'"
+      ></tui-icon>
+
+      {{ 'user-list.sort.name' | transloco }}
     </button>
 
   </div>
-
 
   <!-- Table -->
   <div class="table-container">
@@ -69,16 +74,19 @@
 
       <thead>
       <tr tuiThGroup>
-        <th>Nom</th>
-        <th>Prénom</th>
-        <th>Rôle</th>
-        <th class="action-column">Actions</th>
+        <th>{{ 'user-list.table.name' | transloco }}</th>
+        <th>{{ 'user-list.table.firstName' | transloco }}</th>
+        <th>{{ 'user-list.table.role' | transloco }}</th>
+        <th class="action-column">
+          {{ 'user-list.table.actions' | transloco }}
+        </th>
       </tr>
       </thead>
 
       <tbody tuiTbody>
         @for (user of paginationUSerRole(); track user.id) {
           <tr tuiTr>
+
             <td tuiTd class="user-name">
               {{ user.name }}
             </td>
@@ -94,7 +102,7 @@
                 [class.moderator]="user.role === 'MODERATOR'"
                 [class.member]="user.role === 'MEMBER'"
               >
-                {{ user.role }}
+                {{ getRoleTranslation(user.role) | transloco }}
               </span>
             </td>
 
@@ -104,12 +112,13 @@
                 type="button"
                 appearance="flat"
                 class="action-btn"
-                aria-label="Modifier le rôle de l'utilisateur"
+                [attr.aria-label]="'user-list.table.editRole' | transloco"
                 (click)="openRoleModal($event, user)"
               >
                 <tui-icon icon="@tui.user-pen" />
               </button>
             </td>
+
           </tr>
         } @empty {
           <tr tuiTr>
@@ -118,7 +127,7 @@
               colspan="4"
               class="empty-message"
             >
-              Aucun utilisateur ne correspond à votre recherche.
+              {{ 'user-list.table.empty' | transloco }}
             </td>
           </tr>
         }
@@ -129,9 +138,10 @@
 
   <!-- Footer -->
   <div class="table-footer">
+
     <span class="users-count">
       <strong>{{ filteredUsersRole.length }}</strong>
-      utilisateur(s)
+      {{ 'user-list.footer.users' | transloco }}
     </span>
 
     @if (length > 0) {
@@ -140,5 +150,6 @@
         [(index)]="index"
       />
     }
+
   </div>
 </div>

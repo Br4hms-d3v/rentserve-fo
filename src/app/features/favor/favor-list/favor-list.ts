@@ -25,6 +25,7 @@ import { TuiCardMedium } from '@taiga-ui/layout';
 import { TuiPopout } from '@taiga-ui/experimental';
 
 import { FavorById } from '../favor-by-id/favor-by-id';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-favor-list',
@@ -46,6 +47,7 @@ import { FavorById } from '../favor-by-id/favor-by-id';
     TuiTitle,
     TuiDropdown,
     FavorById,
+    TranslocoDirective,
   ],
   templateUrl: './favor-list.html',
   styleUrl: './favor-list.less',
@@ -56,35 +58,31 @@ export class FavorList implements OnInit {
   private readonly favorService = inject(FavorService);
   private readonly cdr = inject(ChangeDetectorRef);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly translocoService = inject(TranslocoService);
 
   // Thème
   readonly isDarkMode = signal(false);
-
   // Utilisateur et autorisations
   role: string | undefined;
-
   // Données
   favoursList: FavorModel[] = [];
   searchedFavor: FavorModel[] = [];
-
   // Erreurs
   protected messageError = '';
-
   // Fenêtre de détails
   readonly open = signal(false);
   openFavorId: number | null = null;
-
   // Menu déroulant
   openDropdownFavorId: number | null = null;
 
   // Fil d'Ariane
   protected readonly links = [
     {
-      caption: 'Accueil',
+      caption: 'favorList.breadcrumb.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Services',
+      caption: 'favorList.breadcrumb.services',
       routerLink: '/favor/all-favors',
     },
   ];
@@ -131,7 +129,8 @@ export class FavorList implements OnInit {
 
       error: (error) => {
         this.messageError =
-          error?.error?.message ?? 'Une erreur est survenue lors du chargement des services.';
+          error?.error?.message ??
+          this.translocoService.translate('favorList.errors.load');
 
         this.cdr.detectChanges();
       },

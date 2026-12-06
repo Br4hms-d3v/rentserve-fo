@@ -1,9 +1,9 @@
+
 <div
   class="userMaterialDetail"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
 >
-
   @if (userMaterialDetail; as userMaterial) {
 
     <main class="page-container">
@@ -13,13 +13,13 @@
         <div class="header-content">
 
           <span class="page-subtitle">
-            Détail de votre matériel
+            {{ 'USER_MATERIAL_DETAIL.SUBTITLE' | transloco }}
           </span>
 
           <h1>{{ userMaterial.material.nameMaterial }}</h1>
 
           <p class="header-description">
-            Retrouvez toutes les informations relatives à ce matériel.
+            {{ 'USER_MATERIAL_DETAIL.HEADER_DESCRIPTION' | transloco }}
           </p>
 
         </div>
@@ -32,13 +32,20 @@
         <section class="material-info">
 
           <div class="section-heading">
-            <h2>Informations générales</h2>
-            <p>Les caractéristiques de ce matériel.</p>
+            <h2>
+              {{ 'USER_MATERIAL_DETAIL.GENERAL_INFORMATION' | transloco }}
+            </h2>
+
+            <p>
+              {{ 'USER_MATERIAL_DETAIL.GENERAL_DESCRIPTION' | transloco }}
+            </p>
           </div>
 
           <!-- DESCRIPTION -->
           <div class="info-item description-item">
-            <span class="info-label">Description</span>
+            <span class="info-label">
+              {{ 'USER_MATERIAL_DETAIL.DESCRIPTION' | transloco }}
+            </span>
 
             <p class="info-value">
               {{ userMaterial.descriptionMaterial }}
@@ -47,17 +54,21 @@
 
           <!-- PRICE -->
           <div class="info-item price-item">
-            <span class="info-label">Tarif horaire</span>
+            <span class="info-label">
+              {{ 'USER_MATERIAL_DETAIL.HOURLY_RATE' | transloco }}
+            </span>
 
             <div class="price-value">
               <strong>{{ userMaterial.priceHourMaterial }}</strong>
-              <span>€/heure</span>
+              <span>{{ 'USER_MATERIAL_DETAIL.PER_HOUR' | transloco }}</span>
             </div>
           </div>
 
           <!-- AVAILABILITY -->
           <div class="info-item">
-            <span class="info-label">Disponibilité</span>
+            <span class="info-label">
+              {{ 'USER_MATERIAL_DETAIL.AVAILABILITY' | transloco }}
+            </span>
 
             <span
               class="availability-badge"
@@ -66,13 +77,19 @@
             >
               <span class="status-dot"></span>
 
-              {{ userMaterial.isAvailable ? 'Disponible' : 'Indisponible' }}
+              {{
+                (userMaterial.isAvailable
+                  ? 'USER_MATERIAL_DETAIL.AVAILABLE'
+                  : 'USER_MATERIAL_DETAIL.UNAVAILABLE') | transloco
+              }}
             </span>
           </div>
 
           <!-- MATERIAL STATE -->
           <div class="info-item">
-            <span class="info-label">État du matériel</span>
+            <span class="info-label">
+              {{ 'USER_MATERIAL_DETAIL.MATERIAL_STATE' | transloco }}
+            </span>
 
             <span class="material-state">
               {{ userMaterial.state }}
@@ -81,7 +98,9 @@
 
           <!-- OWNER -->
           <div class="info-item owner-item">
-            <span class="info-label">Propriétaire du matériel</span>
+            <span class="info-label">
+              {{ 'USER_MATERIAL_DETAIL.OWNER' | transloco }}
+            </span>
 
             <div class="owner-content">
 
@@ -91,7 +110,10 @@
 
               <div class="owner-details">
                 <strong>{{ userMaterial.user.pseudo }}</strong>
-                <span>Propriétaire</span>
+
+                <span>
+                  {{ 'USER_MATERIAL_DETAIL.OWNER_ROLE' | transloco }}
+                </span>
               </div>
 
             </div>
@@ -103,75 +125,69 @@
         <section class="material-gallery">
 
           <div class="section-heading">
-            <h2>Galerie photos</h2>
+            <h2>
+              {{ 'USER_MATERIAL_DETAIL.PHOTO_GALLERY' | transloco }}
+            </h2>
 
             <p>
-              {{ userMaterial.pictures.length }}
-              {{ userMaterial.pictures.length > 1 ? 'photos' : 'photo' }}
-              associée{{ userMaterial.pictures.length > 1 ? 's' : '' }}
-              à ce matériel.
+              {{
+                'USER_MATERIAL_DETAIL.PHOTO_COUNT'
+                  | transloco: { count: userMaterial.pictures.length }
+              }}
             </p>
           </div>
 
           @if (userMaterial.pictures.length > 0) {
 
             <div class="gallery-grid">
-
               @for (picture of userMaterial.pictures; track picture) {
 
                 <div class="picture-container">
-
                   <img
                     [src]="'/userMaterials/' + picture"
-                    [alt]="'Photo du matériel ' + userMaterial.material.nameMaterial"
+                    [alt]="
+                      'USER_MATERIAL_DETAIL.MATERIAL_PHOTO_ALT'
+                      | transloco: { name: userMaterial.material.nameMaterial }
+                    "
                     loading="lazy"
                   />
-
                 </div>
-
               }
-
             </div>
-
           } @else {
-
             <div class="empty-gallery">
               <span class="empty-icon">▧</span>
 
               <p>
-                Aucune photo n'est disponible pour ce matériel.
+                {{ 'USER_MATERIAL_DETAIL.NO_PHOTOS' | transloco }}
               </p>
             </div>
-
           }
-
         </section>
-
       </div>
-
     </main>
 
   } @else {
 
     <div class="empty-state">
-
       <div class="empty-state-content">
         <span class="empty-icon">ⓘ</span>
 
-        <h2>Aucun matériel trouvé</h2>
+        <h2>
+          {{ 'USER_MATERIAL_DETAIL.NOT_FOUND_TITLE' | transloco }}
+        </h2>
 
         <p>
-          Les informations de ce matériel ne sont actuellement pas disponibles.
+          {{ 'USER_MATERIAL_DETAIL.NOT_FOUND_DESCRIPTION' | transloco }}
         </p>
       </div>
-
     </div>
 
   }
 
   <!-- USER REVIEWS -->
   <section class="review-section">
-    <app-review-user-material  />
+    <app-review-user-material />
   </section>
 
 </div>

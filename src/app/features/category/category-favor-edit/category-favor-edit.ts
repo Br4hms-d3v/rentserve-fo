@@ -22,6 +22,7 @@ import { ThemeService } from '../../../core/services/ThemeService';
 import { CategoryDetailModel } from '../model/categoryDetail';
 import { CategoryForm } from '../model/category-form';
 import { NgClass } from '@angular/common';
+import { TranslocoDirective, TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-category-favor-edit',
@@ -38,6 +39,8 @@ import { NgClass } from '@angular/common';
     TuiItem,
     RouterLink,
     NgClass,
+    TranslocoPipe,
+    TranslocoDirective,
   ],
   templateUrl: './category-favor-edit.html',
   styleUrl: './category-favor-edit.less',
@@ -47,6 +50,7 @@ export class CategoryFavorEdit implements OnInit {
   private readonly _route = inject(ActivatedRoute); // Get the id of the material (by url)s
   private readonly _router = inject(Router); // Tool to navigate
   private themeService = inject(ThemeService); // Call the service to change color theme
+  private readonly _translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
@@ -61,11 +65,12 @@ export class CategoryFavorEdit implements OnInit {
   // Breadcrumbs
   protected links = [
     {
-      caption: "Page d\'accueil",
+      caption: 'breadcrumbs.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Modification catégorie',
+      caption: 'breadcrumbs.editCategory',
+      routerLink: null,
     },
   ];
 
@@ -126,9 +131,9 @@ export class CategoryFavorEdit implements OnInit {
     this._categoryService.editCategory(this.categoryId, categoryData).subscribe({
       next: (nameCategoryData) => {
         this.editCategoryFavorForm.patchValue(nameCategoryData);
-
-        this.messageSuccess = 'La catégorie a été modifiée avec succès.';
-
+        this.messageSuccess = this._translocoService.translate(
+          'categoryFavorEdit.messages.success',
+        );
         this.messageError = '';
         this.isSuccess.set(true);
         this.show.set(true);
@@ -139,10 +144,9 @@ export class CategoryFavorEdit implements OnInit {
       },
 
       error: (error: { error?: { message?: string } }) => {
-        this.messageError =
-          error.error?.message ??
-          'Une erreur est survenue lors de la modification de la catégorie.';
-
+        this.messageError = this._translocoService.translate(
+          'categoryFavorEdit.messages.updateError',
+        );
         this.messageSuccess = '';
         this.isSuccess.set(false);
         this.show.set(true);

@@ -16,10 +16,20 @@ import { TuiIcon, TuiLabel } from '@taiga-ui/core';
 import { FormsModule } from '@angular/forms';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { catchError, distinctUntilChanged, filter, map, of, switchMap } from 'rxjs';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-earn-this-month',
-  imports: [TuiArcChart, DecimalPipe, TuiSensitive, TuiLabel, TuiSwitch, TuiIcon, FormsModule],
+  imports: [
+    TuiArcChart,
+    DecimalPipe,
+    TuiSensitive,
+    TuiLabel,
+    TuiSwitch,
+    TuiIcon,
+    FormsModule,
+    TranslocoDirective,
+  ],
   templateUrl: './earn-this-month.html',
   styleUrl: './earn-this-month.less',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -30,6 +40,7 @@ export class EarnThisMonth implements OnInit {
   private readonly _route = inject(ActivatedRoute); // Get the id of the material (by url)s
   private readonly _cdr = inject(ChangeDetectorRef); // Check if there is any change on the page
   private readonly _destroyRef = inject(DestroyRef);
+  private readonly _translocoService = inject(TranslocoService);
 
   protected userId!: number;
   protected isDarkMode = false; // Change theme from light to dark
@@ -38,10 +49,12 @@ export class EarnThisMonth implements OnInit {
   protected sensitive = true;
   protected readonly value = [4500, 2500];
 
-  protected readonly currentMonth = new Intl.DateTimeFormat('fr-FR', {
-    month: 'long',
-    year: 'numeric',
-  }).format(new Date());
+  private readonly localeMap: Record<string, string> = {
+    fr: 'fr-BE',
+    en: 'en-GB',
+    nl: 'nl-BE',
+    de: 'de-DE',
+  };
 
   ngOnInit() {
     this.getRoute();
@@ -59,8 +72,7 @@ export class EarnThisMonth implements OnInit {
           return this._earnService.getEarnThisMonth(userId);
         }),
         catchError((error) => {
-          console.error('Unable to retrieve monthly earnings:', error);
-
+          // console.error('Unable to retrieve monthly earnings:', error);
           this.salary = 0;
           return of(null);
         }),
@@ -87,11 +99,22 @@ export class EarnThisMonth implements OnInit {
 
   private changeTheme(): void {
     this.isDarkMode = this._themeService.isDarkMode();
-
     this._themeService.darkMode$
       .pipe(distinctUntilChanged(), takeUntilDestroyed(this._destroyRef))
       .subscribe((mode: boolean) => {
         this.isDarkMode = mode;
       });
+  }
+
+  protected get currentLocale(): string {
+    const activeLang = this._translocoService.getActiveLang();
+    return this.localeMap[activeLang] ?? 'fr-FR';
+  }
+
+  protected get currentMonth(): string {
+    return new Intl.DateTimeFormat(this.currentLocale, {
+      month: 'long',
+      year: 'numeric',
+    }).format(new Date());
   }
 }

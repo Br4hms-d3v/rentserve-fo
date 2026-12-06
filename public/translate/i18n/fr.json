@@ -1,0 +1,1567 @@
+{
+  "header": {
+    "language": "Choisir la langue",
+    "theme": {
+      "dark": "Thème sombre",
+      "light": "Thème clair",
+      "enableDark": "Activer le thème sombre",
+      "enableLight": "Activer le thème clair"
+    }
+  },
+  "nav": {
+    "home": "RentServe — Accueil",
+    "mainNavigation": "Navigation principale",
+    "materials": "Matériels",
+    "services": "Services",
+    "cart": "Panier",
+    "login": "Connexion",
+    "account": {
+      "title": "Mon compte",
+      "open": "Ouvrir le menu de {{name}}",
+      "welcome": "Bienvenue, {{name}}",
+      "close": "Fermer le menu",
+      "menu": "Menu utilisateur",
+      "profile": "Mon profil",
+      "myTools": "Mes outils",
+      "myServices": "Mes services",
+      "balance": "Mon solde",
+      "logout": "Déconnexion"
+    }
+  },
+  "footer": {
+    "home": "Accueil",
+    "brandDescription": "Une plateforme pensée pour simplifier votre quotidien, grâce à une expérience intuitive, performante et sécurisée.",
+    "navigation": "Navigation",
+    "about": "À propos",
+    "contact": "Nous contacter",
+    "helpCenter": "Centre d'aide",
+    "legalInformation": "Informations légales",
+    "legalNotice": "Mentions légales",
+    "privacyPolicy": "Politique de confidentialité",
+    "cookieManagement": "Gestion des cookies",
+    "terms": "Conditions générales",
+    "contactDetails": "Coordonnées",
+    "company": "Entreprise",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "companyNumber": "N° d'entreprise (BCE)",
+    "vatNumber": "N° TVA",
+    "socialNetworks": "Réseaux sociaux",
+    "followUs": "Suivez-nous",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "copyright": "Tous droits réservés.",
+    "accessibility": "Accessibilité",
+    "backToTop": "Retour en haut",
+    "backToTopAriaLabel": "Revenir en haut de la page",
+    "secondaryNavigation": "Navigation secondaire",
+    "legalNavigation": "Informations légales",
+    "complementaryNavigation": "Liens complémentaires",
+    "homeAriaLabel": "Accueil"
+  },
+  "login": {
+    "brandSubtitle": "Heureux de vous retrouver !",
+    "title": "Connexion",
+    "description": "Connectez-vous à votre compte RentServe pour continuer.",
+    "username": "Nom d'utilisateur",
+    "usernamePlaceholder": "Votre pseudo",
+    "usernameRequired": "Veuillez saisir votre nom d'utilisateur.",
+    "usernameMinLength": "Votre pseudo doit contenir au moins 3 caractères.",
+    "usernameMaxLength": "Votre pseudo ne peut pas dépasser 100 caractères.",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Votre mot de passe",
+    "passwordRequired": "Veuillez saisir votre mot de passe.",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "submit": "Se connecter",
+    "notification": {
+      "errorTitle": "Connexion impossible",
+      "errorMessage": "Le nom d'utilisateur ou le mot de passe est incorrect.",
+      "successTitle": "Connexion réussie",
+      "successMessage": "Vous êtes maintenant connecté.",
+      "close": "Fermer"
+    }
+  },
+  "register": {
+    "title": "Créer un compte",
+    "description": "Rejoignez RentServe pour louer du matériel et découvrir des services près de chez vous.",
+
+    "fields": {
+      "name": {
+        "label": "Nom",
+        "placeholder": "Votre nom",
+        "required": "Veuillez saisir votre nom."
+      },
+      "firstName": {
+        "label": "Prénom",
+        "placeholder": "Votre prénom",
+        "required": "Veuillez saisir votre prénom."
+      },
+      "email": {
+        "label": "Adresse e-mail",
+        "placeholder": "exemple@domaine.be",
+        "required": "Veuillez saisir votre adresse e-mail.",
+        "invalid": "Veuillez saisir une adresse e-mail valide."
+      },
+      "pseudo": {
+        "label": "Pseudo",
+        "placeholder": "Choisissez un pseudo",
+        "required": "Veuillez choisir un pseudo.",
+        "minlength": "Le pseudo doit contenir au moins 3 caractères.",
+        "maxlength": "Le pseudo ne peut pas dépasser 100 caractères."
+      },
+      "password": {
+        "label": "Mot de passe",
+        "placeholder": "Choisissez un mot de passe",
+        "required": "Veuillez saisir un mot de passe.",
+        "show": "Afficher le mot de passe",
+        "hide": "Masquer le mot de passe"
+      },
+      "birthdate": {
+        "label": "Date de naissance",
+        "required": "Veuillez sélectionner votre date de naissance."
+      },
+      "street": {
+        "label": "Rue et numéro",
+        "placeholder": "Ex. : Rue de la Gare, 12",
+        "required": "Veuillez saisir votre rue et votre numéro."
+      },
+      "city": {
+        "label": "Ville",
+        "placeholder": "Votre ville",
+        "required": "Veuillez saisir votre ville."
+      },
+      "zipCode": {
+        "label": "Code postal",
+        "placeholder": "Ex. : 5000",
+        "required": "Veuillez saisir votre code postal."
+      }
+    },
+
+    "requiredNote": "Tous les champs sont obligatoires.",
+    "submit": "Créer mon compte",
+
+    "notification": {
+      "success": "Inscription réussie",
+      "error": "Inscription impossible",
+      "successMessage": "Veuillez vérifier votre boîte e-mail pour activer votre compte.",
+      "errorMessage": "Une erreur est survenue lors de l'inscription. Veuillez réessayer.",
+      "close": "Fermer"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Le partage au service de tous",
+      "title": "Le bon équipement,",
+      "highlight": "au bon moment.",
+      "description": "Vous avez besoin d'un outil pour un projet ou du matériel que vous utilisez rarement ? RentServe vous permet de louer des équipements auprès d'autres particuliers ou de proposer les vôtres à la location pour générer des revenus complémentaires.",
+      "descriptionSecondary": "Économisez, partagez et valorisez vos équipements tout en favorisant l'entraide au sein de votre communauté.",
+      "benefits": {
+        "savings": "Faites des économies",
+        "trust": "Partagez en toute confiance",
+        "income": "Générez des revenus complémentaires"
+      },
+      "community": {
+        "title": "Une communauté basée sur l'entraide",
+        "description": "Donnez une seconde vie à vos équipements et contribuez à une consommation plus responsable."
+      }
+    },
+    "registration": {
+      "eyebrow": "Bienvenue sur RentServe",
+      "title": "Rejoignez la communauté",
+      "description": "Créez votre compte pour commencer à louer ou à proposer votre matériel."
+    },
+    "benefits": {
+      "eyebrow": "Comment ça fonctionne ?",
+      "title": "Le partage qui profite",
+      "highlight": "à tout le monde.",
+      "description": "Que vous souhaitiez louer un équipement ou rentabiliser votre matériel, RentServe simplifie les échanges entre particuliers.",
+      "items": {
+        "equipment": {
+          "alt": "Illustration d'outils et d'équipements",
+          "title": "Trouvez le matériel nécessaire",
+          "description": "Louez les outils et les équipements dont vous avez besoin pour réaliser vos projets sans devoir tout acheter."
+        },
+        "sharing": {
+          "alt": "Illustration de l'entraide et du partage",
+          "title": "Partagez avec votre communauté",
+          "description": "Mettez vos équipements à disposition d'autres particuliers et participez à une dynamique d'entraide locale."
+        },
+        "income": {
+          "alt": "Illustration des revenus issus de la location",
+          "title": "Valorisez vos équipements",
+          "description": "Louez le matériel que vous utilisez peu et générez des revenus complémentaires tout en prolongeant sa durée d'utilisation."
+        }
+      }
+    },
+    "sharing": {
+      "eyebrow": "Une autre façon de consommer",
+      "title": "Moins acheter,",
+      "highlight": "mieux partager.",
+      "description": "Un équipement peut servir à plusieurs personnes. Ensemble, faisons du partage un réflexe simple et utile."
+    }
+  },
+  "dashboard": {
+    "title": "Bienvenue sur RentServe",
+    "description": "Découvrez le matériel à louer et les services disponibles près de chez vous.",
+    "categories": {
+      "ariaLabel": "Catégories disponibles"
+    }
+  },
+  "categoryDelete": {
+    "title": "Confirmer la suppression",
+    "defaultMessage": "Voulez-vous vraiment supprimer cette catégorie ?",
+    "irreversible": "Cette action est irréversible.",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "close": "Fermer",
+    "notification": {
+      "success": "Suppression réussie",
+      "error": "Échec de la suppression"
+    },
+    "messages": {
+      "success": "La catégorie a été supprimée avec succès.",
+      "error": "Impossible de supprimer cette catégorie. Veuillez réessayer."
+    },
+    "customMessages": {
+      "deleteCategory": "Voulez-vous vraiment supprimer cette catégorie ?",
+      "deleteCategoryWarning": "Attention ! Vous allez supprimer définitivement cette catégorie."
+    }
+  },
+  "categoryMaterial": {
+    "search": {
+      "label": "Rechercher une catégorie",
+      "placeholder": "Ex. : perceuse, jardinage..."
+    },
+    "table": {
+      "number": "N°",
+      "category": "Catégorie",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "empty": "Aucune catégorie trouvée.",
+      "ariaLabel": "Liste des catégories de matériel"
+    },
+    "actions": {
+      "view": "Voir les matériels de la catégorie {{name}}",
+      "edit": "Modifier la catégorie {{name}}",
+      "delete": "Supprimer la catégorie {{name}}"
+    },
+    "dialog": {
+      "title": "Confirmation de suppression",
+      "message": "Voulez-vous vraiment supprimer cette catégorie ?"
+    },
+    "errors": {
+      "emptyList": "La liste est vide",
+      "load": "Erreur lors du chargement des catégories"
+    }
+  },
+  "categoryMaterialEdit": {
+    "title": "Modifier la catégorie",
+    "description": "Modifiez les informations de la catégorie ci-dessous.",
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "editCategory": "Modification catégorie"
+    },
+    "form": {
+      "title": "Informations générales",
+      "requiredInfo": "Les champs marqués d'un astérisque sont obligatoires.",
+      "categoryName": "Nom de la catégorie *",
+      "placeholder": "Ex. : Matériel informatique",
+      "help": "Choisissez un nom clair et facilement identifiable.",
+      "requiredError": "Le nom de la catégorie est obligatoire.",
+      "maxLengthError": "Le nom de la catégorie ne peut pas dépasser 100 caractères.",
+      "cancel": "Annuler",
+      "submit": "Enregistrer les modifications"
+    },
+    "notification": {
+      "success": "Modification réussie",
+      "error": "Une erreur est survenue",
+      "close": "Fermer"
+    },
+    "messages": {
+      "success": "La catégorie a été modifiée avec succès.",
+      "getError": "Impossible de récupérer les informations de la catégorie.",
+      "requiredError": "Veuillez renseigner le nom de la catégorie.",
+      "updateError": "Une erreur est survenue lors de la modification de la catégorie."
+    }
+  },
+  "categoryFavor": {
+    "search": {
+      "label": "Rechercher une catégorie",
+      "placeholder": "Ex. : jardinage, nettoyage..."
+    },
+    "table": {
+      "number": "N°",
+      "category": "Catégorie",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "empty": "Aucune catégorie trouvée.",
+      "ariaLabel": "Liste des catégories de services"
+    },
+    "actions": {
+      "view": "Voir les services de la catégorie {{name}}",
+      "edit": "Modifier la catégorie {{name}}",
+      "delete": "Supprimer la catégorie {{name}}"
+    },
+    "dialog": {
+      "title": "Confirmation de suppression",
+      "message": "Voulez-vous vraiment supprimer cette catégorie ?"
+    },
+    "errors": {
+      "load": "Erreur lors du chargement des catégories de services"
+    }
+  },
+  "categoryFavorEdit": {
+    "title": "Modifier la catégorie",
+    "description": "Modifiez les informations de la catégorie ci-dessous.",
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "editCategory": "Modification catégorie"
+    },
+    "form": {
+      "title": "Informations générales",
+      "requiredInfo": "Les champs marqués d'un astérisque sont obligatoires.",
+      "categoryName": "Nom de la catégorie *",
+      "placeholder": "Ex. : Accessoires",
+      "help": "Choisissez un nom clair et facilement identifiable.",
+      "requiredError": "Le nom de la catégorie est obligatoire.",
+      "maxLengthError": "Le nom de la catégorie ne peut pas dépasser 100 caractères.",
+      "cancel": "Annuler",
+      "submit": "Enregistrer les modifications"
+    },
+    "notification": {
+      "success": "Modification réussie",
+      "error": "Une erreur est survenue",
+      "close": "Fermer"
+    },
+    "messages": {
+      "success": "La catégorie a été modifiée avec succès.",
+      "getError": "Impossible de récupérer les informations de la catégorie.",
+      "requiredError": "Veuillez renseigner le nom de la catégorie.",
+      "updateError": "Une erreur est survenue lors de la modification de la catégorie."
+    }
+  },
+  "materialList": {
+    "breadcrumb": {
+      "home": "Accueil",
+      "materials": "Matériels"
+    },
+    "header": {
+      "title": "Liste des matériels",
+      "description": "Consultez et gérez les catégories de matériels disponibles."
+    },
+    "search": {
+      "label": "Rechercher un matériel",
+      "placeholder": "Ex. : Ordinateur, écran...",
+      "ariaLabel": "Rechercher un matériel"
+    },
+    "sort": {
+      "label": "Trier par nom",
+      "ascending": "Trier par nom croissant",
+      "descending": "Trier par nom décroissant"
+    },
+    "create": "Créer un matériel",
+    "error": {
+      "load": "Une erreur est survenue lors du chargement des matériels."
+    },
+    "empty": {
+      "title": "Aucun matériel trouvé",
+      "search": "Aucun matériel ne correspond à votre recherche. Essayez avec un autre terme ou créez un matériel.",
+      "noData": "Aucun matériel n'est disponible pour le moment."
+    },
+    "results": {
+      "singular": "matériel",
+      "plural": "matériels"
+    },
+    "actions": {
+      "title": "Actions du matériel",
+      "ariaLabel": "Ouvrir les actions du matériel",
+      "details": "Consulter les détails",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "view": "Voir",
+      "viewAriaLabel": "Voir les matériels : {{name}}"
+    },
+    "pagination": {
+      "ariaLabel": "Pagination des matériels"
+    }
+  },
+  "materialById": {
+    "catalogue": "CATALOGUE",
+    "title": "Détails du matériau",
+    "category": "CATÉGORIE",
+    "material": "MATÉRIAU",
+    "availability": "DISPONIBILITÉ",
+    "available": "Disponible",
+    "unavailable": "Indisponible",
+    "loading": "Chargement des informations du matériau..."
+  },
+  "materialEdit": {
+    "page": {
+      "eyebrow": "GESTION DU STOCK",
+      "title": "Modification",
+      "description": "Modifiez les informations de votre matériel et gérez sa disponibilité."
+    },
+    "breadcrumb": {
+      "home": "Page d'accueil",
+      "materials": "Liste des matériels",
+      "edit": "Modifier un matériel"
+    },
+    "card": {
+      "title": "Informations du matériel",
+      "description": "Renseignez les informations ci-dessous."
+    },
+    "category": {
+      "label": "Catégorie",
+      "placeholder": "Sélectionnez une catégorie",
+      "hint": "Sélectionnez la catégorie à laquelle appartient ce matériel.",
+      "empty": "Aucune catégorie trouvée."
+    },
+    "name": {
+      "label": "Nom du matériel",
+      "placeholder": "Ex. : Ordinateur portable",
+      "hint": "Indiquez un nom clair pour identifier le matériel."
+    },
+    "availability": {
+      "title": "Matériel disponible",
+      "description": "Autoriser la consultation de ce matériel par les utilisateurs."
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "save": "Enregistrer les modifications"
+    },
+    "notification": {
+      "success": "Succès",
+      "error": "Erreur",
+      "close": "Fermer"
+    },
+    "messages": {
+      "required": "Veuillez renseigner correctement tous les champs obligatoires.",
+      "success": "Les modifications ont été enregistrées avec succès.",
+      "updateError": "Une erreur est survenue lors de la modification du matériel.",
+      "categoryError": "Une erreur est survenue lors du chargement des catégories."
+    }
+  },
+  "materialDelete": {
+    "title": "Suppression du matériel",
+    "description": "Gérez votre inventaire en toute simplicité.",
+    "confirmationTitle": "Confirmer la suppression",
+    "confirmationDescription": "Êtes-vous sûr de vouloir supprimer définitivement ce matériel de votre inventaire ?",
+    "informationLabel": "MATÉRIEL CONCERNÉ",
+    "loading": "Chargement...",
+    "warning": "Cette action est irréversible. Le matériel supprimé ne pourra plus être récupéré.",
+    "actions": {
+      "back": "Retour",
+      "delete": "Supprimer",
+      "close": "Fermer"
+    },
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "materials": "Liste des matériels",
+      "delete": "Suppression du matériel"
+    },
+    "notifications": {
+      "successTitle": "Opération réussie",
+      "errorTitle": "Erreur",
+      "invalidId": "Identifiant du matériel invalide.",
+      "getError": "Impossible de récupérer les informations du matériel.",
+      "deleteSuccess": "Le matériel a été supprimé avec succès.",
+      "deleteError": "Une erreur est survenue lors de la suppression du matériel."
+    }
+  },
+  "materialCreate": {
+    "title": "Nouveau matériel",
+    "description": "Ajoutez un nouveau matériel à votre inventaire en renseignant les informations ci-dessous.",
+
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "materials": "Liste des matériels",
+      "create": "Créer un matériel"
+    },
+
+    "form": {
+      "title": "Informations du matériel",
+      "requiredInfo": "Les champs marqués d'un astérisque sont obligatoires."
+    },
+
+    "fields": {
+      "category": "Catégorie",
+      "name": "Nom du matériel",
+      "available": "Rendre ce matériel public",
+      "availableDescription": "Autoriser les utilisateurs à consulter ce matériel."
+    },
+
+    "placeholders": {
+      "category": "Sélectionner une catégorie",
+      "name": "Ex. : Ordinateur portable"
+    },
+
+    "emptyCategory": "Aucune catégorie trouvée.",
+
+    "validation": {
+      "category": "Veuillez sélectionner une catégorie.",
+      "name": "Veuillez renseigner le nom du matériel."
+    },
+
+    "actions": {
+      "reset": "Réinitialiser",
+      "save": "Enregistrer le matériel",
+      "close": "Fermer"
+    },
+
+    "notifications": {
+      "successTitle": "Opération réussie",
+      "errorTitle": "Une erreur est survenue",
+      "success": "Le matériel a été enregistré avec succès.",
+      "error": "Une erreur est survenue lors de l'enregistrement du matériel."
+    },
+
+    "errors": {
+      "categories": "Impossible de récupérer la liste des catégories."
+    }
+  },
+  "userMaterialList": {
+    "title": "Matériels disponibles",
+    "description": "Découvrez les matériels proposés à la location.",
+    "materialCount": "matériel(s)",
+    "imageAlt": "Photo du matériel {{id}}",
+    "rentalPrice": "Tarif de location",
+    "perHour": "€ / heure",
+    "detail": "Détail",
+    "rent": "Louer",
+    "emptyTitle": "Aucun matériel disponible",
+    "emptyDescription": "Aucun matériel n'est actuellement disponible dans cette catégorie.",
+    "loadingError": "Impossible de charger les matériels. Veuillez réessayer.",
+    "breadcrumbs": {
+      "home": "Accueil",
+      "materials": "Matériels",
+      "availableMaterials": "Matériels disponibles"
+    }
+  },
+  "userMaterialDetail": {
+    "eyebrow": "MATÉRIEL EN LOCATION",
+    "subtitle": "Découvrez les caractéristiques et les conditions de location de ce matériel.",
+    "availability": {
+      "available": "Disponible",
+      "unavailable": "Indisponible"
+    },
+    "information": "INFORMATIONS",
+    "about": "À propos du matériel",
+    "description": "Description",
+    "noDescription": "Aucune description disponible.",
+    "rentalPrice": "Tarif de location",
+    "priceUnit": "€/heure",
+    "state": "État du matériel",
+    "notSpecified": "Non renseigné",
+    "owner": "Propriétaire",
+    "photographs": "PHOTOGRAPHIES",
+    "gallery": "Galerie du matériel",
+    "photoCount": {
+      "one": "{{ count }} photo",
+      "other": "{{ count }} photos"
+    },
+    "imageAlt": "Photo de {{ name }}",
+    "emptyGallery": {
+      "title": "Aucune photo disponible",
+      "description": "Aucune photographie n'a été ajoutée pour ce matériel."
+    },
+    "notFound": {
+      "title": "Matériel introuvable",
+      "description": "Les informations de ce matériel ne sont pas disponibles."
+    }
+  },
+  "userMaterialCreate": {
+    "title": "Ajouter mon matériel",
+    "description": "Ajoutez un équipement à votre inventaire et définissez ses caractéristiques.",
+    "sections": {
+      "general": {
+        "title": "Informations générales",
+        "description": "Identifiez le matériel que vous souhaitez ajouter."
+      },
+      "characteristics": {
+        "title": "Caractéristiques du matériel",
+        "description": "Définissez son état, son tarif et sa disponibilité."
+      },
+      "pictures": {
+        "title": "Photos du matériel",
+        "description": "Ajoutez des images pour présenter votre équipement."
+      }
+    },
+    "fields": {
+      "material": "Nom du matériel *",
+      "materialPlaceholder": "Rechercher ou sélectionner un matériel",
+      "noMaterial": "Aucun matériel trouvé.",
+      "description": "Description *",
+      "descriptionPlaceholder": "Décrivez votre matériel, ses caractéristiques ou ses conditions d'utilisation...",
+      "descriptionHint": "Ajoutez une description claire pour aider les utilisateurs à mieux comprendre votre matériel.",
+      "state": "État du matériel *",
+      "statePlaceholder": "Sélectionner un état",
+      "price": "Prix par heure *",
+      "priceHint": "Tarif horaire de location.",
+      "availability": "Disponibilité",
+      "availabilityDescription": "Autoriser la location",
+      "available": "Disponible",
+      "unavailable": "Indisponible"
+    },
+    "pictures": {
+      "title": "Ajouter des photos",
+      "description": "Sélectionnez jusqu'à 6 images au format accepté par votre navigateur.",
+      "maxFiles": "Vous pouvez ajouter un maximum de {{ max }} images."
+    },
+    "required": "* Champs obligatoires",
+    "buttons": {
+      "back": "Retour",
+      "reset": "Réinitialiser",
+      "submit": "Ajouter le matériel"
+    },
+    "notifications": {
+      "success": "Succès",
+      "error": "Erreur",
+      "materialsLoadError": "Impossible de récupérer la liste des matériels.",
+      "requiredFields": "Veuillez renseigner tous les champs obligatoires.",
+      "selectMaterial": "Veuillez sélectionner un matériel dans la liste.",
+      "createSuccess": "Votre matériel a été ajouté avec succès.",
+      "createError": "Une erreur est survenue lors de la création du matériel."
+    },
+    "validation": {
+      "required": "Ce champ est obligatoire.",
+      "min": "La valeur minimale autorisée est de {{ min }}.",
+      "maxLength": "Vous pouvez ajouter un maximum de {{ max }} images."
+    }
+  },
+  "userMaterialDelete": {
+    "title": "Supprimer mon matériel",
+    "subtitle": "Vous êtes sur le point de supprimer définitivement ce matériel.",
+    "warning": {
+      "title": "Avant de continuer",
+      "description": "Assurez-vous que vous êtes bien le propriétaire de ce matériel et que les informations associées sont correctes."
+    },
+    "information": {
+      "paragraph1": "Une fois la suppression confirmée, votre matériel sera retiré de votre espace RentServe et ne sera plus disponible à la location sur la plateforme.",
+      "paragraph2": "Cette action est définitive et ne pourra pas être annulée."
+    },
+    "thankYou": "Nous vous remercions d'avoir partagé votre matériel et d'avoir contribué à la communauté RentServe. Votre participation permet à chacun de découvrir et de louer facilement du matériel auprès d'autres utilisateurs.",
+    "actions": {
+      "back": "Retour",
+      "delete": "Supprimer définitivement",
+      "deleting": "Suppression en cours...",
+      "close": "Fermer"
+    },
+    "notification": {
+      "successTitle": "Suppression réussie",
+      "errorTitle": "Erreur de suppression",
+      "successMessage": "Votre matériel a été supprimé avec succès.",
+      "errorMessage": "Une erreur est survenue lors de la suppression de votre matériel. Veuillez réessayer."
+    }
+  },
+  "userMaterialEdit": {
+    "title": "Modifier mon matériel",
+    "description": "Modifiez les informations et les paramètres de votre matériel.",
+    "form": {
+      "title": "Informations du matériel",
+      "requiredInfo": "Les champs marqués comme obligatoires doivent être renseignés."
+    },
+    "fields": {
+      "materialName": {
+        "label": "Nom du matériel",
+        "placeholder": "Ex. : Perceuse électrique",
+        "empty": "Aucun matériel trouvé.",
+        "required": "Veuillez renseigner le nom du matériel."
+      },
+      "state": {
+        "label": "État du matériel",
+        "placeholder": "Ex. : Bon état"
+      },
+      "price": {
+        "label": "Prix de location par heure",
+        "hint": "Indiquez le prix de location pour une heure."
+      },
+      "availability": {
+        "title": "Disponibilité du matériel",
+        "description": "Autoriser ou non la location de ce matériel.",
+        "available": "Disponible",
+        "unavailable": "Indisponible"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Décrivez votre matériel, ses caractéristiques et ses conditions d'utilisation...",
+        "hint": "Ajoutez une description claire pour informer les futurs locataires."
+      }
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "save": "Enregistrer les modifications"
+    },
+    "footer": "Vérifiez les informations avant d'enregistrer vos modifications.",
+    "validation": {
+      "invalidId": "Identifiant du matériel invalide.",
+      "requiredFields": "Veuillez vérifier les informations renseignées."
+    },
+    "notification": {
+      "successTitle": "Modification réussie",
+      "errorTitle": "Attention",
+      "successMessage": "Les modifications ont été enregistrées avec succès.",
+      "errorMessage": "Une erreur est survenue lors de la modification du matériel.",
+      "loadError": "Impossible de récupérer les informations du matériel."
+    }
+  },
+  "userMaterialReturn": {
+    "title": "Retour du matériel",
+    "description": "Renseignez les informations relatives au retour du matériel mis à votre disposition.",
+    "verification": {
+      "title": "Vérifications avant validation",
+      "description": "Avant d'enregistrer le retour, veuillez vous assurer que les points suivants ont été vérifiés.",
+      "complete": {
+        "title": "Matériel complet",
+        "description": "Vérifiez que tous les éléments et accessoires fournis avec le matériel sont présents."
+      },
+      "condition": {
+        "title": "État du matériel",
+        "description": "Assurez-vous que le matériel ne présente aucun dommage ni signe de détérioration."
+      },
+      "documents": {
+        "title": "Documents complets",
+        "description": "Vérifiez que tous les documents nécessaires sont présents et correctement renseignés."
+      },
+      "warning": "En cas d'anomalie, veuillez la signaler avant de valider le retour du matériel."
+    },
+    "form": {
+      "title": "Informations du retour",
+      "description": "Complétez les informations ci-dessous pour finaliser le retour du matériel.",
+      "required": "Champs obligatoires"
+    },
+    "fields": {
+      "availability": {
+        "label": "Disponibilité du matériel",
+        "available": "Disponible",
+        "unavailable": "Indisponible",
+        "hint": "Indiquez si le matériel peut être réutilisé."
+      },
+      "state": {
+        "label": "État du matériel",
+        "placeholder": "Sélectionner un état",
+        "required": "Veuillez sélectionner un état du matériel."
+      }
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "save": "Enregistrer le retour",
+      "close": "Fermer"
+    },
+    "validation": {
+      "requiredFields": "Veuillez renseigner tous les champs obligatoires.",
+      "invalidId": "Impossible d'identifier le matériel concerné."
+    },
+    "notification": {
+      "title": "Retour du matériel",
+      "success": "Le retour du matériel a bien été enregistré.",
+      "error": "Une erreur est survenue lors de la mise à jour du matériel. Veuillez réessayer."
+    }
+  },
+  "favorList": {
+    "breadcrumb": {
+      "home": "Accueil",
+      "services": "Services"
+    },
+    "header": {
+      "title": "Liste des services",
+      "description": "Consultez et gérez les services disponibles."
+    },
+    "search": {
+      "label": "Rechercher un service",
+      "placeholder": "Ex. : Informatique, maintenance..."
+    },
+    "sort": {
+      "label": "Trier par nom",
+      "ascending": "Trier par nom croissant",
+      "descending": "Trier par nom décroissant"
+    },
+    "actions": {
+      "create": "Créer un service",
+      "serviceActions": "Actions du service",
+      "openActions": "Ouvrir les actions du service",
+      "details": "Consulter les détails",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "view": "Voir",
+      "viewElements": "Voir les éléments du service : {{name}}"
+    },
+    "empty": {
+      "title": "Aucun service trouvé",
+      "search": "Aucun service ne correspond à votre recherche. Essayez avec un autre terme ou créez-en un",
+      "available": "Aucun service n'est disponible pour le moment.",
+      "here": "ici"
+    },
+    "results": {
+      "service": "service",
+      "services": "services"
+    },
+    "pagination": {
+      "label": "Pagination des services"
+    },
+    "errors": {
+      "load": "Une erreur est survenue lors du chargement des services."
+    }
+  },
+  "favorCreate": {
+    "breadcrumb": {
+      "home": "Page d'accueil",
+      "services": "Liste des services",
+      "create": "Création du service"
+    },
+    "header": {
+      "eyebrow": "GESTION DES SERVICES",
+      "title": "Nouveau service",
+      "description": "Ajoutez un nouveau service en renseignant les informations nécessaires ci-dessous."
+    },
+    "form": {
+      "title": "Informations du service",
+      "description": "Les champs marqués sont obligatoires.",
+      "required": "Les champs marqués d'un astérisque sont obligatoires."
+    },
+    "fields": {
+      "category": "Catégorie",
+      "categoryPlaceholder": "Sélectionnez une catégorie",
+      "categoryEmpty": "Aucune catégorie trouvée.",
+      "name": "Nom du service",
+      "namePlaceholder": "Ex. : Assistance informatique",
+      "availability": "Rendre ce service public",
+      "availabilityDescription": "Autoriser les autres utilisateurs à consulter ce service."
+    },
+    "validation": {
+      "categoryRequired": "Veuillez sélectionner une catégorie.",
+      "nameRequired": "Veuillez renseigner le nom du service.",
+      "nameMaxLength": "Le nom du service ne doit pas dépasser 100 caractères."
+    },
+    "actions": {
+      "save": "Enregistrer le service",
+      "saving": "Enregistrement..."
+    },
+    "notification": {
+      "successTitle": "Opération réussie",
+      "errorTitle": "Une erreur est survenue",
+      "successMessage": "Votre service a été enregistré avec succès.",
+      "errorMessage": "Une erreur est survenue lors de l'enregistrement du service."
+    },
+    "errors": {
+      "categories": "Impossible de récupérer la liste des catégories.",
+      "invalidForm": "Veuillez remplir correctement tous les champs obligatoires."
+    }
+  },
+  "common": {
+    "home": "Page d'accueil",
+    "cancel": "Annuler",
+    "success": "Succès",
+    "error": "Erreur",
+    "close": "Fermer"
+  },
+  "favorEdit": {
+    "title": "Modification",
+    "description": "Modifiez les informations et les paramètres de visibilité de votre service.",
+    "breadcrumb": {
+      "list": "Liste des services",
+      "edit": "Modification du service"
+    },
+    "information": {
+      "title": "Informations du service",
+      "subtitle": "Renseignez les informations de votre service."
+    },
+    "fields": {
+      "category": "Catégorie",
+      "categoryPlaceholder": "Sélectionner une catégorie",
+      "noCategory": "Aucune catégorie trouvée.",
+      "serviceName": "Nom du service",
+      "serviceNamePlaceholder": "Ex. : Développement web"
+    },
+    "visibility": {
+      "title": "Visibilité du service",
+      "description": "Activez cette option pour rendre votre service accessible aux autres utilisateurs.",
+      "ariaLabel": "Rendre le service public"
+    },
+    "actions": {
+      "save": "Enregistrer les modifications"
+    },
+    "notifications": {
+      "registrationError": "Erreur d'inscription",
+      "validationError": "Veuillez vérifier les champs obligatoires du formulaire.",
+      "updateSuccess": "Les modifications ont été enregistrées avec succès.",
+      "updateError": "Une erreur est survenue lors de la modification du service."
+    }
+  },
+  "favorDelete": {
+    "title": "Suppression du service",
+    "description": "Gérez la suppression de vos services.",
+    "confirmTitle": "Confirmer la suppression",
+    "confirmMessage": "Êtes-vous sûr de vouloir supprimer définitivement ce service ? Cette action est irréversible.",
+    "serviceLabel": "Service concerné",
+    "cancel": "Annuler",
+    "delete": "Supprimer définitivement",
+    "notification": "Notification",
+    "close": "Fermer",
+    "success": "Le service a été supprimé avec succès.",
+    "errors": {
+      "invalidId": "Identifiant du service invalide.",
+      "deleteError": "Une erreur est survenue lors de la suppression du service."
+    },
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "services": "Liste des services",
+      "delete": "Suppression du service"
+    }
+  },
+  "userFavorList": {
+    "title": "Liste des services",
+    "description": "Découvrez les services proposés par nos prestataires et trouvez celui qui répond à vos besoins.",
+    "results": {
+      "one": "{{ count }} service disponible",
+      "other": "{{ count }} services disponibles"
+    },
+    "sort": {
+      "ascending": "Prix croissant",
+      "descending": "Prix décroissant"
+    },
+    "errors": {
+      "loadError": "Impossible de charger les services. Veuillez réessayer."
+    },
+    "service": "Service",
+    "priceLabel": "Tarif de prestation",
+    "priceUnit": "€ / heure",
+    "details": "Détails",
+    "request": "Demander",
+    "imageAlt": "Photo du service {{ id }}",
+    "pagination": "Pagination des services",
+    "empty": {
+      "title": "Aucun service disponible",
+      "description": "Aucun service n'est actuellement disponible dans cette catégorie."
+    },
+    "breadcrumbs": {
+      "home": "Page d'accueil",
+      "service": "Service",
+      "list": "Liste des services"
+    }
+  },
+  "userFavorById": {
+    "header": {
+      "eyebrow": "DÉTAIL DE LA PRESTATION",
+      "subtitle": "Découvrez les informations et les disponibilités de cette prestation."
+    },
+    "information": {
+      "eyebrow": "INFORMATIONS",
+      "title": "À propos de cette prestation",
+      "description": "Description",
+      "noDescription": "Aucune description disponible.",
+      "hourlyRate": "Tarif horaire",
+      "perHour": "/ heure",
+      "availability": "Disponibilité",
+      "available": "Disponible",
+      "unavailable": "Indisponible",
+      "proposedBy": "Proposé par"
+    },
+    "gallery": {
+      "eyebrow": "GALERIE",
+      "title": "Photos de la prestation",
+      "photo": "photo",
+      "photos": "photos",
+      "alt": "Photo de {{name}}",
+      "empty": "Aucune photo disponible pour cette prestation."
+    },
+    "emptyState": {
+      "title": "Aucune prestation trouvée",
+      "description": "Les informations de cette prestation ne sont pas disponibles."
+    }
+  },
+  "userFavorCreate": {
+    "header": {
+      "eyebrow": "GESTION DES SERVICES",
+      "title": "Ajouter mon service",
+      "description": "Renseignez les informations de votre service afin de le proposer aux utilisateurs."
+    },
+    "general": {
+      "title": "Informations générales",
+      "description": "Présentez votre service et ses caractéristiques.",
+      "name": "Nom du service",
+      "placeholder": "Sélectionnez un service",
+      "empty": "Aucun service trouvé.",
+      "serviceDescription": "Description du service",
+      "descriptionPlaceholder": "Décrivez votre service en quelques mots...",
+      "hint": "Décrivez clairement les prestations proposées."
+    },
+    "pricing": {
+      "title": "Tarification et disponibilité",
+      "description": "Définissez le prix et le statut de votre service.",
+      "price": "Prix par heure",
+      "hint": "Tarif horaire en euros.",
+      "availability": "Disponibilité du service",
+      "availabilityDescription": "Autoriser les utilisateurs à consulter ce service."
+    },
+    "gallery": {
+      "title": "Images du service",
+      "description": "Ajoutez des images pour illustrer votre prestation.",
+      "maxFiles": "Erreur : la limite est de 6 images",
+      "addPhotos": "Vous devez ajouter les photos"
+    },
+    "actions": {
+      "back": "Retour",
+      "cancel": "Annuler",
+      "create": "Créer le service"
+    },
+    "notification": {
+      "success": "Succès",
+      "error": "Erreur",
+      "close": "Fermer",
+      "created": "Le service a bien été créé.",
+      "creationError": "Erreur lors de la création de votre service.",
+      "noService": "Aucun service trouvé.",
+      "emptyForm": "Formulaire vide."
+    }
+  },
+  "userFavorDelete": {
+    "header": {
+      "title": "Supprimer votre service",
+      "subtitle": "Vous êtes sur le point de supprimer définitivement votre service."
+    },
+    "warning": {
+      "title": "Avant de continuer",
+      "paragraph1": "Avant de supprimer votre service, veuillez vous assurer que le prestataire a bien été rémunéré ou que la prestation n'a pas encore commencé.",
+      "paragraph2": "Une fois la suppression confirmée, votre service sera définitivement retiré de votre espace RentServe. Il ne sera alors plus visible ni accessible sur la plateforme."
+    },
+    "confirmation": {
+      "message": "Cette opération est irréversible. Veuillez vérifier votre décision avant de continuer."
+    },
+    "actions": {
+      "back": "Retour",
+      "delete": "Supprimer définitivement",
+      "deleting": "Suppression en cours..."
+    },
+    "footer": {
+      "message": "Merci de faire confiance à RentServe."
+    },
+    "notification": {
+      "title": "Suppression du service",
+      "success": "Votre service a été supprimé avec succès.",
+      "error": "Une erreur est survenue lors de la suppression de votre service.",
+      "invalidId": "Identifiant du service invalide.",
+      "httpError": "Échec de la suppression (HTTP {{status}})."
+    }
+  },
+  "userFavorEdit": {
+    "title": "Modifier mon service",
+    "headerDescription": "Mettez à jour les informations de votre matériel et ses conditions de mise à disposition.",
+    "general": {
+      "title": "Informations générales",
+      "description": "Les informations relatives à votre matériel.",
+      "favorName": "Nom du matériel",
+      "favorNamePlaceholder": "Ex. : Perceuse électrique",
+      "descriptionFavor": "Description",
+      "descriptionPlaceholder": "Décrivez votre matériel et ses caractéristiques...",
+      "descriptionHint": "Une description claire permettra aux utilisateurs de mieux comprendre votre offre.",
+      "emptyFavor": "Aucun matériel trouvé."
+    },
+    "availability": {
+      "title": "Tarification et disponibilité",
+      "description": "Définissez le prix et le statut de votre matériel.",
+      "price": "Prix par heure",
+      "priceUnit": "€/heure",
+      "priceHint": "Tarif de mise à disposition par heure.",
+      "status": "Disponibilité du matériel",
+      "statusHint": "Autoriser les utilisateurs à réserver ce matériel."
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "save": "Enregistrer les modifications",
+      "requiredFields": "Champs obligatoires"
+    },
+    "notifications": {
+      "successTitle": "Modification réussie",
+      "errorTitle": "Une erreur est survenue",
+      "validationError": "Veuillez vérifier les champs obligatoires et corriger les erreurs du formulaire.",
+      "successMessage": "Votre service a été modifié avec succès.",
+      "updateError": "Une erreur est survenue lors de la modification de votre service. Veuillez réessayer."
+    }
+  },
+  "rentalCreate": {
+    "title": "Location du matériel",
+    "subtitle": "Définissez les dates et les horaires de votre location.",
+    "period": {
+      "title": "Période de location",
+      "description": "Sélectionnez les dates souhaitées.",
+      "dateStart": "Date de début",
+      "dateEnd": "Date de fin",
+      "dateStartRequired": "Veuillez sélectionner une date de début.",
+      "dateEndRequired": "Veuillez sélectionner une date de fin."
+    },
+    "schedule": {
+      "title": "Horaires de location",
+      "description": "Précisez les heures de début et de fin.",
+      "startTime": "Heure de début",
+      "endTime": "Heure de fin",
+      "startTimeRequired": "Veuillez sélectionner une heure de début.",
+      "endTimeRequired": "Veuillez sélectionner une heure de fin."
+    },
+    "validation": {
+      "invalidPeriod": "La date et l'heure de fin doivent être postérieures à la date et à l'heure de début."
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "confirm": "Confirmer la location",
+      "submitting": "Enregistrement..."
+    },
+    "notification": {
+      "title": "Location",
+      "close": "Fermer",
+      "success": "Votre location a été enregistrée avec succès.",
+      "error": "Une erreur est survenue lors de l'enregistrement de votre location.",
+      "identificationError": "Impossible d'identifier l'utilisateur ou le matériel."
+    }
+  },
+  "rentalNotPaid": {
+    "header": {
+      "eyebrow": "ESPACE CLIENT",
+      "title": "Mon panier",
+      "description": "Consultez vos locations en attente de paiement.",
+      "rentalCount": "location(s)"
+    },
+    "table": {
+      "title": "Mes locations",
+      "status": "En attente de paiement",
+      "material": "Matériel",
+      "service": "Service",
+      "period": "Période",
+      "schedule": "Horaires",
+      "duration": "Durée",
+      "amount": "Montant",
+      "actions": "Actions"
+    },
+    "values": {
+      "notSpecified": "Non renseigné",
+      "noService": "Aucun service",
+      "to": "au",
+      "days": "jour(s)",
+      "hours": "heure(s)"
+    },
+    "mobile": {
+      "material": "MATÉRIEL",
+      "amount": "MONTANT",
+      "service": "Service",
+      "startDate": "Date de début",
+      "endDate": "Date de fin",
+      "schedule": "Horaires",
+      "duration": "Durée"
+    },
+    "status": {
+      "toPay": "À payer"
+    },
+    "actions": {
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "editAriaLabel": "Modifier cette location",
+      "deleteAriaLabel": "Supprimer cette location",
+      "pay": "Procéder au paiement"
+    },
+    "summary": {
+      "title": "Total de votre panier",
+      "rentalsToPay": "location(s) à régler",
+      "totalAmount": "Montant total"
+    },
+    "empty": {
+      "title": "Votre panier est vide",
+      "description": "Vous n'avez aucune location en attente de paiement pour le moment."
+    },
+    "payment": {
+      "urlNotFound": "URL de paiement Stripe introuvable.",
+      "error": "Une erreur est survenue lors du paiement."
+    }
+  },
+  "reviewCreateUserMaterial": {
+    "title": "Partagez votre expérience",
+    "description": "Votre avis aidera les autres utilisateurs à mieux connaître ce matériel.",
+    "comment": {
+      "label": "Votre commentaire",
+      "placeholder": "Décrivez votre expérience avec ce matériel...",
+      "hint": "Décrivez votre expérience de manière claire et constructive.",
+      "required": "Veuillez saisir un commentaire."
+    },
+    "rating": {
+      "label": "Votre note",
+      "hint": "Évaluez ce matériel sur une échelle de 1 à 5 étoiles.",
+      "required": "Veuillez attribuer une note entre 1 et 5 étoiles."
+    },
+    "actions": {
+      "saving": "Enregistrement...",
+      "submit": "Enregistrer mon avis"
+    },
+    "notification": {
+      "label": "Commentaire",
+      "validationError": "Veuillez compléter le formulaire et attribuer une note.",
+      "success": "Votre avis a été enregistré avec succès.",
+      "error": "Une erreur est survenue lors de l’enregistrement de votre avis. Veuillez réessayer."
+    }
+  },
+  "reviewDelete": {
+    "title": "Supprimer votre avis",
+    "subtitle": "Cette action nécessite votre confirmation.",
+    "question": "Souhaitez-vous vraiment supprimer votre commentaire ?",
+    "warning": "Cette action est irréversible. Votre commentaire sera définitivement supprimé.",
+    "cancel": "Annuler",
+    "delete": "Supprimer définitivement",
+    "deleting": "Suppression...",
+    "notification": {
+      "successTitle": "Suppression réussie",
+      "errorTitle": "Une erreur est survenue",
+      "successMessage": "Votre commentaire a été supprimé avec succès.",
+      "errorMessage": "Une erreur est survenue lors de la suppression. Veuillez réessayer.",
+      "close": "Fermer"
+    }
+  },
+  "reviewEdit": {
+    "title": "Modifier votre avis",
+    "subtitle": "Partagez votre expérience et ajustez votre note.",
+    "comment": {
+      "label": "Votre commentaire",
+      "placeholder": "Décrivez votre expérience...",
+      "required": "Veuillez saisir un commentaire.",
+      "hint": "Votre commentaire doit être clair et constructif."
+    },
+    "rating": {
+      "label": "Votre évaluation",
+      "description": "Sélectionnez une note de 1 à 5 étoiles.",
+      "required": "Veuillez sélectionner une note."
+    },
+    "requiredHint": "* Champs obligatoires",
+    "save": "Enregistrer les modifications",
+    "saving": "Enregistrement...",
+    "notification": {
+      "successTitle": "Modification réussie",
+      "errorTitle": "Une erreur est survenue",
+      "loadError": "Impossible de charger votre avis. Veuillez réessayer.",
+      "successMessage": "Votre avis a été mis à jour avec succès.",
+      "errorMessage": "Une erreur est survenue lors de la mise à jour de votre avis. Veuillez réessayer.",
+      "close": "Fermer"
+    }
+  },
+  "reviewMaterial": {
+    "title": "Commentaires",
+    "subtitle": "Consultez les avis et les retours des utilisateurs sur ce contenu.",
+    "create": "Ajouter un commentaire",
+    "empty": {
+      "title": "Aucun commentaire pour le moment",
+      "description": "Soyez le premier à partager votre avis sur ce contenu."
+    },
+    "table": {
+      "comment": "Commentaire",
+      "rating": "Note",
+      "user": "Utilisateur",
+      "actions": "Actions"
+    },
+    "actions": {
+      "edit": "Modifier",
+      "delete": "Supprimer"
+    },
+    "pagination": {
+      "countOne": "commentaire",
+      "countMany": "commentaires"
+    },
+    "dialogs": {
+      "create": "Nouveau commentaire",
+      "edit": "Modifier votre commentaire",
+      "delete": "Confirmer la suppression"
+    },
+    "errors": {
+      "load": "Une erreur est survenue lors du chargement des commentaires."
+    }
+  },
+  "user-delete": {
+    "title": "Suppression du compte",
+    "description": "Vous êtes sur le point de supprimer définitivement votre compte. Cette action est irréversible et entraînera la suppression de toutes les données associées à votre profil.",
+    "warningTitle": "Attention : suppression définitive",
+    "warningDescription": "Une fois votre compte supprimé, vous ne pourrez plus accéder à vos informations ni récupérer vos données.",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "passwordToggle": "Afficher ou masquer le mot de passe",
+    "deleteButton": "Supprimer mon compte",
+    "dialog": {
+      "title": "Confirmer la suppression",
+      "question": "Êtes-vous sûr de vouloir supprimer votre compte ?",
+      "description": "Cette opération est définitive. Toutes les données associées à votre compte seront supprimées.",
+      "cancel": "Annuler",
+      "confirm": "Confirmer la suppression"
+    },
+    "notification": {
+      "success": "Succès",
+      "error": "Erreur"
+    },
+    "messages": {
+      "identifyError": "Impossible d’identifier votre compte. Veuillez vous reconnecter.",
+      "validationError": "Veuillez saisir une adresse e-mail valide et votre mot de passe.",
+      "deleteSuccess": "Votre compte a été supprimé avec succès.",
+      "deleteError": "Une erreur est survenue lors de la suppression de votre compte. Vérifiez vos informations et réessayez."
+    }
+  },
+  "user-edit": {
+    "name": "Nom",
+    "firstName": "Prénom",
+    "email": "Adresse e-mail",
+    "pseudo": "Pseudo",
+    "birthdate": "Date de naissance",
+    "street": "Rue",
+    "city": "Ville",
+    "zipCode": "Code postal",
+    "cancel": "Annuler",
+    "save": "Sauvegarder",
+    "notification": {
+      "label": "Modification du profil",
+      "close": "Fermer"
+    },
+    "messages": {
+      "invalidForm": "Le formulaire est invalide.",
+      "updateSuccess": "La mise à jour a été effectuée avec succès.",
+      "updateError": "Erreur lors de la mise à jour !",
+      "cancelSuccess": "Les modifications ont été annulées."
+    }
+  },
+  "user-list": {
+    "title": "Gestion des utilisateurs",
+    "description": "Consultez et gérez les rôles des utilisateurs.",
+    "filters": {
+      "role": "Filtrer par rôle",
+      "search": "Rechercher un utilisateur",
+      "searchPlaceholder": "Saisir un nom..."
+    },
+    "sort": {
+      "name": "Trier par nom"
+    },
+    "table": {
+      "name": "Nom",
+      "firstName": "Prénom",
+      "role": "Rôle",
+      "actions": "Actions",
+      "editRole": "Modifier le rôle de l'utilisateur",
+      "empty": "Aucun utilisateur ne correspond à votre recherche."
+    },
+    "roles": {
+      "admin": "Administrateur",
+      "moderator": "Modérateur",
+      "member": "Membre"
+    },
+    "footer": {
+      "users": "utilisateur(s)"
+    },
+    "dialog": {
+      "editRole": "Modifier le rôle de : {{name}}"
+    }
+  },
+  "user-password": {
+    "title": "Changer le mot de passe",
+    "description": "Modifiez votre mot de passe pour garantir la sécurité de votre compte.",
+    "email": "Adresse e-mail",
+    "newPassword": "Nouveau mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "passwordToggle": "Afficher ou masquer le mot de passe",
+    "confirmPasswordToggle": "Afficher ou masquer la confirmation",
+    "security": {
+      "title": "Conseil de sécurité",
+      "description": "Pour renforcer la sécurité de votre compte, utilisez un mot de passe long et unique."
+    },
+    "actions": {
+      "update": "Modifier le mot de passe",
+      "cancel": "Annuler"
+    },
+    "notification": {
+      "success": "Succès",
+      "error": "Erreur"
+    },
+    "messages": {
+      "emptyForm": "Le formulaire est vide ou invalide.",
+      "invalidEmail": "Votre adresse e-mail est erronée.",
+      "passwordMismatch": "Les deux mots de passe doivent être identiques.",
+      "updateSuccess": "Votre mot de passe a été mis à jour avec succès.",
+      "updateError": "Une erreur s'est produite lors de la modification de votre mot de passe.",
+      "cancelSuccess": "La modification a bien été annulée."
+    }
+  },
+  "userProfile": {
+    "title": "Paramètres du compte",
+    "description": "Gérez vos informations personnelles ainsi que les paramètres de sécurité de votre compte.",
+    "navigation": {
+      "ariaLabel": "Navigation des paramètres du compte",
+      "editProfile": "Modifier le profil",
+      "password": "Mot de passe",
+      "deleteAccount": "Supprimer le compte",
+      "userList": "Liste des utilisateurs"
+    }
+  },
+  "userRole": {
+    "title": "Modifier le rôle",
+    "description": "Gérez les autorisations associées à cet utilisateur.",
+    "user": "Utilisateur",
+    "form": {
+      "roleLabel": "Rôle à attribuer",
+      "rolePlaceholder": "Sélectionner un rôle",
+      "roleRequired": "Veuillez sélectionner un rôle.",
+      "submit": "Enregistrer les modifications"
+    },
+    "notification": {
+      "successTitle": "Modification effectuée",
+      "errorTitle": "Une erreur est survenue",
+      "close": "Fermer"
+    },
+    "messages": {
+      "updateSuccess": "Le rôle de {{name}} a été mis à jour avec succès.",
+      "updateError": "Impossible de mettre à jour le rôle. Veuillez réessayer."
+    },
+    "roles": {
+      "MEMBER": "Membre",
+      "MODERATOR": "Modérateur"
+    }
+  },
+  "userFavorDetail": {
+    "pageSubtitle": "Détail de votre service",
+    "headerDescription": "Retrouvez toutes les informations relatives à ce service.",
+    "generalInformation": "Informations générales",
+    "generalDescription": "Les caractéristiques de ce service.",
+    "description": "Description",
+    "hourlyRate": "Tarif horaire",
+    "perHour": "€/heure",
+    "availability": "Disponibilité",
+    "available": "Disponible",
+    "unavailable": "Indisponible",
+    "serviceOwner": "Propriétaire du service",
+    "owner": "Propriétaire",
+    "photoGallery": "Galerie photos",
+    "photo": "photo",
+    "photos": "photos",
+    "associatedWithService": "associée à ce service.",
+    "associatedWithServicePlural": "associées à ce service.",
+    "servicePhotoAlt": "Photo du service {{name}}",
+    "noPhotoAvailable": "Aucune photo n'est disponible pour ce service.",
+    "noServiceFound": "Aucun service trouvé",
+    "serviceNotAvailable": "Les informations de ce service ne sont actuellement pas disponibles."
+  },
+  "userFavorUser": {
+    "pageEyebrow": "GESTION DE VOS PRESTATIONS",
+    "title": "Mes services",
+    "pageDescription": "Retrouvez et gérez facilement l'ensemble des services que vous proposez.",
+    "requestService": "Demander un service",
+    "emptyTitle": "Aucun service enregistré",
+    "emptyDescription": "Vous n'avez pas encore enregistré de service. Faites votre première demande pour commencer.",
+    "requestFirstService": "Demander mon premier service",
+    "registeredServices": "Services enregistrés",
+    "available": "Disponibles",
+    "unavailable": "Indisponibles",
+    "sectionTitle": "Mes services",
+    "sectionDescription": "Consultez et gérez vos prestations.",
+    "searchPlaceholder": "Rechercher un service...",
+    "searchAriaLabel": "Rechercher un service par son nom",
+    "clearSearch": "Effacer la recherche",
+    "image": "Image",
+    "serviceName": "Nom du service",
+    "hourlyRate": "Tarif horaire",
+    "perHour": "/ heure",
+    "availability": "Disponibilité",
+    "actions": "Actions",
+    "viewService": "Consulter le service",
+    "editService": "Modifier le service",
+    "deleteService": "Supprimer le service",
+    "view": "Voir",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "noSearchResult": "Aucun service ne correspond à votre recherche.",
+    "fetchError": "Impossible de récupérer vos services."
+  },
+  "USER_MATERIAL_DETAIL": {
+    "SUBTITLE": "Détail de votre matériel",
+    "HEADER_DESCRIPTION": "Retrouvez toutes les informations relatives à ce matériel.",
+    "GENERAL_INFORMATION": "Informations générales",
+    "GENERAL_DESCRIPTION": "Les caractéristiques de ce matériel.",
+    "DESCRIPTION": "Description",
+    "HOURLY_RATE": "Tarif horaire",
+    "PER_HOUR": "€/heure",
+    "AVAILABILITY": "Disponibilité",
+    "AVAILABLE": "Disponible",
+    "UNAVAILABLE": "Indisponible",
+    "MATERIAL_STATE": "État du matériel",
+    "OWNER": "Propriétaire du matériel",
+    "OWNER_ROLE": "Propriétaire",
+    "PHOTO_GALLERY": "Galerie photos",
+    "PHOTO_COUNT": "{{count}} photo(s) associée(s) à ce matériel.",
+    "MATERIAL_PHOTO_ALT": "Photo du matériel {{name}}",
+    "NO_PHOTOS": "Aucune photo n'est disponible pour ce matériel.",
+    "NOT_FOUND_TITLE": "Aucun matériel trouvé",
+    "NOT_FOUND_DESCRIPTION": "Les informations de ce matériel ne sont actuellement pas disponibles."
+  },
+  "USER_MATERIAL_USER": {
+    "PAGE_EYEBROW": "GESTION DE VOTRE ÉQUIPEMENT",
+    "TITLE": "Mon matériel",
+    "PAGE_DESCRIPTION": "Retrouvez et gérez facilement l'ensemble de vos matériels.",
+    "ADD_MATERIAL": "Ajouter un matériel",
+    "EMPTY_TITLE": "Aucun matériel enregistré",
+    "EMPTY_DESCRIPTION": "Vous n'avez pas encore ajouté de matériel. Commencez dès maintenant à constituer votre inventaire.",
+    "ADD_FIRST_MATERIAL": "Ajouter mon premier matériel",
+    "REGISTERED_MATERIALS": "Matériels enregistrés",
+    "AVAILABLE": "Disponibles",
+    "UNAVAILABLE": "Indisponibles",
+    "INVENTORY_TITLE": "Mon inventaire",
+    "INVENTORY_DESCRIPTION": "Consultez et gérez vos équipements.",
+    "SEARCH_PLACEHOLDER": "Rechercher un matériel...",
+    "SEARCH_ARIA_LABEL": "Rechercher un matériel par son nom",
+    "CLEAR_SEARCH": "Effacer la recherche",
+    "IMAGE": "Image",
+    "MATERIAL_NAME": "Nom du matériel",
+    "HOURLY_RATE": "Tarif horaire",
+    "PER_HOUR": "/ heure",
+    "AVAILABILITY": "Disponibilité",
+    "ACTIONS": "Actions",
+    "VIEW_MATERIAL": "Consulter le matériel",
+    "EDIT_MATERIAL": "Modifier le matériel",
+    "DELETE_MATERIAL": "Supprimer le matériel",
+    "RETURN_MATERIAL": "Retourner le matériel",
+    "NO_SEARCH_RESULTS": "Aucun matériel ne correspond à votre recherche.",
+    "VIEW": "Voir",
+    "EDIT": "Modifier",
+    "RETURN": "Retour",
+    "DELETE": "Supprimer",
+    "LOAD_ERROR": "Impossible de récupérer vos matériels."
+  },
+  "states": {
+    "GOOD_STATE": "Bon état",
+    "BAD_STATE": "Mauvais état",
+    "DAMAGED_STATE": "Endommagé"
+  },
+  "paymentSuccess": {
+    "badge": "PAIEMENT CONFIRMÉ",
+    "title": "Félicitations !",
+    "subtitle": "Votre paiement a bien été effectué.",
+    "description": "Votre transaction a été traitée avec succès. Vous pouvez dès maintenant télécharger votre facture ou retourner à votre tableau de bord.",
+    "transactionStatus": "Statut de la transaction",
+    "paymentValidated": "Paiement validé",
+    "success": "Réussi",
+    "downloading": "Téléchargement...",
+    "downloadInvoice": "Télécharger ma facture",
+    "backToDashboard": "Retour au tableau de bord",
+    "thankYou": "Merci de votre confiance.",
+    "team": "L'équipe RentServe"
+  },
+  "earn": {
+    "title": "Mes revenus mensuels",
+    "description": "Suivez vos revenus et votre objectif mensuel.",
+    "card": {
+      "title": "Solde de ce mois-ci",
+      "description": "Progression vers votre plafond mensuel"
+    },
+    "chart": {
+      "earned": "Revenus perçus",
+      "outOf": "sur"
+    },
+    "progress": {
+      "title": "Progression mensuelle",
+      "ariaLabel": "Progression des revenus mensuels"
+    },
+    "statistics": {
+      "earned": "Revenus perçus",
+      "remaining": "Reste à percevoir"
+    },
+    "privacy": {
+      "hideAmounts": "Masquer les montants"
+    }
+  }
+}

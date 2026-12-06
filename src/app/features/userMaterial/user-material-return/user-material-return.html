@@ -1,4 +1,5 @@
 <div
+  *transloco="let t"
   class="userMaterialReturn"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
@@ -7,7 +8,6 @@
 
     <!-- EN-TÊTE -->
     <header class="page-header">
-
       <div class="header-content">
 
         <div class="header-icon">
@@ -15,22 +15,17 @@
         </div>
 
         <div class="header-text">
-          <h1>Retour du matériel</h1>
+          <h1>{{ t('userMaterialReturn.title') }}</h1>
 
           <p>
-            Renseignez les informations relatives au retour
-            du matériel mis à votre disposition.
+            {{ t('userMaterialReturn.description') }}
           </p>
         </div>
-
       </div>
-
     </header>
-
 
     <!-- VÉRIFICATIONS AVANT VALIDATION -->
     <section class="verification-section">
-
       <div class="verification-header">
 
         <div class="verification-icon">
@@ -38,18 +33,13 @@
         </div>
 
         <div class="verification-title">
-
-          <h2>Vérifications avant validation</h2>
+          <h2>{{ t('userMaterialReturn.verification.title') }}</h2>
 
           <p>
-            Avant d'enregistrer le retour, veuillez vous assurer
-            que les points suivants ont été vérifiés.
+            {{ t('userMaterialReturn.verification.description') }}
           </p>
-
         </div>
-
       </div>
-
 
       <div class="verification-list">
 
@@ -61,100 +51,79 @@
           </div>
 
           <div class="verification-item-content">
-
-            <strong>Matériel complet</strong>
+            <strong>
+              {{ t('userMaterialReturn.verification.complete.title') }}
+            </strong>
 
             <p>
-              Vérifiez que tous les éléments et accessoires
-              fournis avec le matériel sont présents.
+              {{ t('userMaterialReturn.verification.complete.description') }}
             </p>
-
           </div>
-
         </div>
-
 
         <!-- ÉTAT DU MATÉRIEL -->
         <div class="verification-item">
-
           <div class="verification-item-icon">
             <tui-icon icon="@tui.shield-check"></tui-icon>
           </div>
 
           <div class="verification-item-content">
-
-            <strong>État du matériel</strong>
+            <strong>
+              {{ t('userMaterialReturn.verification.condition.title') }}
+            </strong>
 
             <p>
-              Assurez-vous que le matériel ne présente
-              aucun dommage ni signe de détérioration.
+              {{ t('userMaterialReturn.verification.condition.description') }}
             </p>
-
           </div>
-
         </div>
-
 
         <!-- DOCUMENTS COMPLETS -->
         <div class="verification-item">
-
           <div class="verification-item-icon">
             <tui-icon icon="@tui.file-text"></tui-icon>
           </div>
 
           <div class="verification-item-content">
-
-            <strong>Documents complets</strong>
+            <strong>
+              {{ t('userMaterialReturn.verification.documents.title') }}
+            </strong>
 
             <p>
-              Vérifiez que tous les documents nécessaires
-              sont présents et correctement renseignés.
+              {{ t('userMaterialReturn.verification.documents.description') }}
             </p>
-
           </div>
-
         </div>
 
       </div>
-
 
       <!-- INFORMATION -->
       <div class="verification-footer">
-
         <tui-icon icon="@tui.info"></tui-icon>
 
         <p>
-          En cas d'anomalie, veuillez la signaler avant
-          de valider le retour du matériel.
+          {{ t('userMaterialReturn.verification.warning') }}
         </p>
-
       </div>
-
     </section>
-
 
     <!-- FORMULAIRE -->
     <section class="return-card">
-
       <div class="card-header">
 
         <div>
-
-          <h2>Informations du retour</h2>
+          <h2>{{ t('userMaterialReturn.form.title') }}</h2>
 
           <p>
-            Complétez les informations ci-dessous pour
-            finaliser le retour du matériel.
+            {{ t('userMaterialReturn.form.description') }}
           </p>
-
         </div>
 
         <div class="required-indicator">
-          <span>*</span> Champs obligatoires
+          <span>*</span>
+          {{ t('userMaterialReturn.form.required') }}
         </div>
-
       </div>
-
 
       <form
         [formGroup]="returnUserMaterialForm"
@@ -167,12 +136,11 @@
           <div class="inputAvailability">
 
             <label tuiLabel for="material-availability">
-              Disponibilité du matériel
+              {{ t('userMaterialReturn.fields.availability.label') }}
               <span class="required-star">*</span>
             </label>
 
             <div class="switch-container">
-
               <input
                 id="material-availability"
                 tuiSwitch
@@ -183,55 +151,50 @@
               <span class="availability-text">
                 {{
                   returnUserMaterialForm.controls.isAvailable.value
-                    ? 'Disponible'
-                    : 'Indisponible'
+                    ? t('userMaterialReturn.fields.availability.available')
+                    : t('userMaterialReturn.fields.availability.unavailable')
                 }}
               </span>
-
             </div>
 
             <small>
-              Indiquez si le matériel peut être réutilisé.
+              {{ t('userMaterialReturn.fields.availability.hint') }}
             </small>
-
           </div>
-
 
           <!-- ÉTAT DU MATÉRIEL -->
           <div class="inputState">
 
-            <label tuiLabel class="field-label">
-              État du matériel
-              <span class="required-star">*</span>
-            </label>
+            <tui-textfield
+              tuiChevron
+              [stringify]="stringifyState"
+            >
 
-            <tui-textfield tuiChevron>
+              <label tuiLabel>
+                {{ t('userMaterialReturn.fields.state.label') }}
+                <span class="required-star">*</span>
+              </label>
 
               <input
                 tuiSelect
                 formControlName="state"
-                placeholder="Sélectionner un état"
+                [placeholder]="t('userMaterialReturn.fields.state.placeholder')"
               />
 
               <tui-data-list-wrapper
                 *tuiDropdown
                 new
                 [items]="states"
+                [itemContent]="stateContent"
               />
 
+              <ng-template #stateContent let-item>
+                {{ t('states.' + item) }}
+              </ng-template>
+
             </tui-textfield>
-
-            @if (returnUserMaterialForm.controls.state.invalid &&
-            returnUserMaterialForm.controls.state.touched) {
-              <small class="error-message">
-                Veuillez sélectionner un état du matériel.
-              </small>
-            }
-
           </div>
-
         </div>
-
 
         <!-- ACTIONS -->
         <div class="form-actions">
@@ -243,40 +206,32 @@
             appearance="outline"
             (click)="onBack()"
           >
-
             <tui-icon icon="@tui.chevron-left"></tui-icon>
-
-            Annuler
-
+            {{ t('userMaterialReturn.actions.cancel') }}
           </button>
-
 
           <button
             id="btn-return"
             tuiButton
             type="submit"
           >
-
             <tui-icon icon="@tui.check"></tui-icon>
-
-            Enregistrer le retour
-
+            {{ t('userMaterialReturn.actions.save') }}
           </button>
 
         </div>
 
       </form>
-
     </section>
 
   </div>
 </div>
 
-
 <!-- NOTIFICATION -->
 <ng-template
+  *transloco="let t"
   [tuiNotificationOptions]="{
-    label: 'Retour du matériel',
+    label: t('userMaterialReturn.notification.title'),
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -285,7 +240,7 @@
 >
 
   <span tuiSubtitle>
-    {{ messageSuccess || messageError }}
+    {{ notificationMessage() }}
   </span>
 
   <button
@@ -293,7 +248,7 @@
     type="button"
     (click)="show.set(false)"
   >
-    Fermer
+    {{ t('userMaterialReturn.actions.close') }}
   </button>
 
 </ng-template>

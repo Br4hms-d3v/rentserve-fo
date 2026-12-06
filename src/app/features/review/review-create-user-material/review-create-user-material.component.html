@@ -2,6 +2,7 @@
   class="userMaterialReview"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
+  *transloco="let t"
 >
   <form
     [formGroup]="createReviewUserMaterialForm"
@@ -15,33 +16,30 @@
       </div>
 
       <div class="review-intro">
-        <h3>Partagez votre expérience</h3>
-        <p>
-          Votre avis aidera les autres utilisateurs à mieux connaître
-          ce matériel.
-        </p>
+        <h3>{{ t('reviewCreateUserMaterial.title') }}</h3>
+        <p>{{ t('reviewCreateUserMaterial.description') }}</p>
       </div>
     </div>
 
     <!-- Commentaire -->
     <div class="review-section">
       <label class="field-label" tuiLabel>
-        Votre commentaire
+        {{ t('reviewCreateUserMaterial.comment.label') }}
         <span class="required">*</span>
       </label>
 
       <tui-textfield iconStart="@tui.pencil">
-      <textarea
-        tuiTextarea
-        formControlName="comment"
-        placeholder="Décrivez votre expérience avec ce matériel..."
-        [limit]="500"
-      ></textarea>
+        <textarea
+          tuiTextarea
+          formControlName="comment"
+          [placeholder]="t('reviewCreateUserMaterial.comment.placeholder')"
+          [limit]="500"
+        ></textarea>
       </tui-textfield>
 
       <div class="field-footer">
         <span class="field-hint">
-          Décrivez votre expérience de manière claire et constructive.
+          {{ t('reviewCreateUserMaterial.comment.hint') }}
         </span>
 
         <span class="character-count">
@@ -49,10 +47,12 @@
         </span>
       </div>
 
-      @if (createReviewUserMaterialForm.controls.comment.touched &&
-      createReviewUserMaterialForm.controls.comment.invalid) {
+      @if (
+        createReviewUserMaterialForm.controls.comment.touched &&
+        createReviewUserMaterialForm.controls.comment.invalid
+        ) {
         <p class="field-error">
-          Veuillez saisir un commentaire.
+          {{ t('reviewCreateUserMaterial.comment.required') }}
         </p>
       }
     </div>
@@ -62,12 +62,12 @@
       <div class="rating-header">
         <div>
           <label class="field-label" tuiLabel>
-            Votre note
+            {{ t('reviewCreateUserMaterial.rating.label') }}
             <span class="required">*</span>
           </label>
 
           <p class="field-hint">
-            Évaluez ce matériel sur une échelle de 1 à 5 étoiles.
+            {{ t('reviewCreateUserMaterial.rating.hint') }}
           </p>
         </div>
 
@@ -82,10 +82,12 @@
         formControlName="rating"
       />
 
-      @if (createReviewUserMaterialForm.controls.rating.touched &&
-      createReviewUserMaterialForm.controls.rating.invalid) {
+      @if (
+        createReviewUserMaterialForm.controls.rating.touched &&
+        createReviewUserMaterialForm.controls.rating.invalid
+        ) {
         <p class="field-error">
-          Veuillez attribuer une note entre 1 et 5 étoiles.
+          {{ t('reviewCreateUserMaterial.rating.required') }}
         </p>
       }
     </div>
@@ -100,7 +102,11 @@
         iconStart="@tui.save"
         [disabled]="isSubmitting"
       >
-        {{ isSubmitting ? 'Enregistrement...' : 'Enregistrer mon avis' }}
+        {{
+          isSubmitting
+            ? t('reviewCreateUserMaterial.actions.saving')
+            : t('reviewCreateUserMaterial.actions.submit')
+        }}
       </button>
     </div>
   </form>
@@ -109,7 +115,7 @@
 <!-- Notification -->
 <ng-template
   [tuiNotificationOptions]="{
-    label: 'Commentaire',
+    label: 'reviewCreateUserMaterial.notification.label' | transloco,
     autoClose: 5000,
     closable: true,
     appearance: isSuccess() ? 'positive' : 'negative'

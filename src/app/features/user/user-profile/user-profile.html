@@ -1,4 +1,3 @@
-
 <div
   class="profile-page"
   [class.dark-mode]="isDarkMode"
@@ -9,14 +8,14 @@
     <!-- En-tête -->
     <header class="profile-header">
       <div class="profile-header-icon">
-        <tui-icon icon="@tui.user-round" />
+        <tui-icon icon="@tui.user-round"></tui-icon>
       </div>
 
       <div class="profile-header-content">
-        <h1>Paramètres du compte</h1>
+        <h1>{{ 'userProfile.title' | transloco }}</h1>
+
         <p>
-          Gérez vos informations personnelles ainsi que
-          les paramètres de sécurité de votre compte.
+          {{ 'userProfile.description' | transloco }}
         </p>
       </div>
     </header>
@@ -24,7 +23,7 @@
     <!-- Navigation -->
     <nav
       class="profile-navigation"
-      aria-label="Navigation des paramètres du compte"
+      [attr.aria-label]="'userProfile.navigation.ariaLabel' | transloco"
     >
       <tui-tabs>
 
@@ -33,8 +32,10 @@
           routerLinkActive="active"
           tuiTab
         >
-          <tui-icon icon="@tui.user-round-pen" />
-          <span>Modifier le profil</span>
+          <tui-icon icon="@tui.user-round-pen"></tui-icon>
+          <span>
+            {{ 'userProfile.navigation.editProfile' | transloco }}
+          </span>
         </a>
 
         <a
@@ -42,8 +43,10 @@
           routerLinkActive="active"
           tuiTab
         >
-          <tui-icon icon="@tui.lock-keyhole" />
-          <span>Mot de passe</span>
+          <tui-icon icon="@tui.lock-keyhole"></tui-icon>
+          <span>
+            {{ 'userProfile.navigation.password' | transloco }}
+          </span>
         </a>
 
         <a
@@ -51,8 +54,10 @@
           routerLinkActive="active"
           tuiTab
         >
-          <tui-icon icon="@tui.user-x" />
-          <span>Supprimer le compte</span>
+          <tui-icon icon="@tui.user-x"></tui-icon>
+          <span>
+            {{ 'userProfile.navigation.deleteAccount' | transloco }}
+          </span>
         </a>
 
         @if (role === 'ADMIN') {
@@ -61,8 +66,10 @@
             routerLinkActive="active"
             tuiTab
           >
-            <tui-icon icon="@tui.users" />
-            <span>Liste des utilisateurs</span>
+            <tui-icon icon="@tui.users"></tui-icon>
+            <span>
+              {{ 'userProfile.navigation.userList' | transloco }}
+            </span>
           </a>
         }
 

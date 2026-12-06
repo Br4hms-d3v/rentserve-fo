@@ -1,4 +1,4 @@
-import { Component, DestroyRef, inject, OnInit, signal } from '@angular/core';
+import { ChangeDetectorRef, Component, DestroyRef, inject, OnInit, signal } from '@angular/core';
 import { AsyncPipe } from '@angular/common';
 import {
   AbstractControl,
@@ -40,6 +40,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { TuiValidationError } from '@taiga-ui/cdk';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { Router, RouterLink } from '@angular/router';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-material-create',
@@ -64,6 +65,7 @@ import { Router, RouterLink } from '@angular/router';
     TuiError,
     RouterLink,
     TuiIcon,
+    TranslocoDirective,
   ],
   templateUrl: './user-material-create.html',
   styleUrl: './user-material-create.less',
@@ -73,19 +75,27 @@ export class UserMaterialCreate implements OnInit {
   private userMaterialService = inject(UserMaterialService); // Call the service to create a new usermaterial
   private _themeService = inject(ThemeService); // Call the service to change color theme
   private readonly _router = inject(Router); // Tool to navigate
+  private readonly _cdr = inject(ChangeDetectorRef);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly _translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
   protected readonly isSuccess = signal(false); // Change color Green for success or Red error
-  title = 'Ajouter mon matériel';
   materialsList: MaterialModel[] = []; // Get a list of material
+  protected readonly stringifyState = (state: State): string =>
+    this._translocoService.translate(`states.${state}`);
   protected readonly stringify = (material: MaterialModel): string => material.nameMaterial;
   protected readonly states = Object.values(State);
   protected rejected: readonly File[] = []; // Tab for reject picture
   protected pictures: File[] = []; // Tab for pictures
   protected messageError = '';
   protected messageSuccess = '';
+
+  // Title
+  get title(): string {
+    return this._translocoService.translate('userMaterialCreate.title');
+  }
 
   protected readonly createUserMaterialForm = new FormGroup({
     material: new FormControl<MaterialModel | null>(null, Validators.required),
@@ -114,7 +124,7 @@ export class UserMaterialCreate implements OnInit {
 
     pictures: new FormControl<File[]>([], {
       nonNullable: true,
-      validators: [maxFilesLength(6)],
+      validators: [maxFilesLength(6, this._translocoService)],
     }),
   });
 
@@ -122,6 +132,11 @@ export class UserMaterialCreate implements OnInit {
     this.createUserMaterialForm.controls.material.valueChanges
       .pipe(takeUntilDestroyed())
       .subscribe((material) => this.onMaterialSelected(material));
+
+    // Actualiser l'affichage lorsque la langue change
+    this._translocoService.langChanges$.pipe(takeUntilDestroyed()).subscribe(() => {
+      this._cdr.markForCheck();
+    });
   }
 
   ngOnInit() {
@@ -139,7 +154,7 @@ export class UserMaterialCreate implements OnInit {
         },
 
         error: () => {
-          this.notifyError('Impossible de récupérer la liste des matériels.');
+          this.notifyError('userMaterialCreate.notifications.materialsLoadError');
         },
       });
   }
@@ -150,7 +165,6 @@ export class UserMaterialCreate implements OnInit {
     this.createUserMaterialForm.patchValue(
       {
         materialId: selected?.id ?? null,
-
         materialName: selected?.nameMaterial ?? '',
       },
       {
@@ -163,7 +177,7 @@ export class UserMaterialCreate implements OnInit {
     if (this.createUserMaterialForm.invalid) {
       this.createUserMaterialForm.markAllAsTouched();
 
-      this.notifyError('Veuillez renseigner tous les champs obligatoires.');
+      this.notifyError('userMaterialCreate.notifications.requiredFields');
 
       return;
     }
@@ -173,22 +187,17 @@ export class UserMaterialCreate implements OnInit {
     if (!raw.material || typeof raw.material !== 'object') {
       this.createUserMaterialForm.controls.material.setErrors({ required: true });
 
-      this.notifyError('Veuillez sélectionner un matériel dans la liste.');
+      this.notifyError('userMaterialCreate.notifications.selectMaterial');
 
       return;
     }
 
     const form: UserMaterialCreateForm = {
       materialId: raw.material.id,
-
       materialName: raw.material.nameMaterial,
-
       descriptionMaterial: raw.descriptionMaterial,
-
       priceHourMaterial: raw.priceHourMaterial,
-
       isAvailable: raw.isAvailable,
-
       state: raw.state!,
     };
 
@@ -197,7 +206,7 @@ export class UserMaterialCreate implements OnInit {
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe({
         next: () => {
-          this.notifySuccess('Votre matériel a été ajouté avec succès.');
+          this.notifySuccess('userMaterialCreate.notifications.createSuccess');
 
           this.resetForm();
 
@@ -205,7 +214,7 @@ export class UserMaterialCreate implements OnInit {
         },
 
         error: () => {
-          this.notifyError('Une erreur est survenue lors de la création du matériel.');
+          this.notifyError('userMaterialCreate.notifications.createError');
         },
       });
   }
@@ -275,15 +284,18 @@ export class UserMaterialCreate implements OnInit {
   }
 }
 
-export function maxFilesLength(maxLength: number): ValidatorFn {
+export function maxFilesLength(maxLength: number, translocoService: TranslocoService): ValidatorFn {
   return ({ value }: AbstractControl) => {
     if (!Array.isArray(value)) {
       return null;
     }
+
     return value.length > maxLength
       ? {
           maxLength: new TuiValidationError(
-            `Vous pouvez ajouter un maximum de ${maxLength} images.`,
+            translocoService.translate('userMaterialCreate.validation.maxLength', {
+              max: maxLength,
+            }),
           ),
         }
       : null;

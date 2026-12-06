@@ -20,6 +20,7 @@ import { CategoryService } from '../../category/service/category-service';
 import { FavorForm } from '../model/FavorForm';
 import { RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-favor-create',
@@ -40,6 +41,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
     TuiNotification,
     TuiIcon,
     TuiLink,
+    TranslocoDirective,
   ],
   templateUrl: './favor-create.html',
   styleUrl: './favor-create.less',
@@ -49,6 +51,7 @@ export class FavorCreate implements OnInit {
   private categoryService = inject(CategoryService); // Service to call list of category
   private themeService = inject(ThemeService); // Call the service to change color theme
   private destroyRef = inject(DestroyRef);
+  private translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   isSubmitting = false;
@@ -57,20 +60,19 @@ export class FavorCreate implements OnInit {
   categoriesList: string[] = []; // Get a list of categories
   protected messageError = '';
   protected messageSuccess = '';
-  title = 'Nouveau materiel';
 
   // Breadcrumbs
   protected links = [
     {
-      caption: "Page d\'accueil",
+      caption: 'favorCreate.breadcrumb.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Liste des services',
+      caption: 'favorCreate.breadcrumb.services',
       routerLink: '/favor/all-favour',
     },
     {
-      caption: 'Création du service',
+      caption: 'favorCreate.breadcrumb.create',
     },
   ];
 
@@ -103,12 +105,14 @@ export class FavorCreate implements OnInit {
         next: (listCat) => {
           this.categoriesList = listCat
             .map((category) => category.nameCategory)
-            .sort((a, b) => a.localeCompare(b, 'fr'));
+            .sort((a, b) => a.localeCompare(b, this.translocoService.getActiveLang()));
         },
 
         error: () => {
           this.categoriesList = [];
-          this.messageError = 'Impossible de récupérer la liste des catégories.';
+
+          this.messageError = this.translocoService.translate('favorCreate.errors.categories');
+
           this.isSuccess.set(false);
           this.show.set(true);
         },
@@ -124,13 +128,16 @@ export class FavorCreate implements OnInit {
     // Validate form
     if (this.newFavorForm.invalid) {
       this.newFavorForm.markAllAsTouched();
-      this.messageError = 'Veuillez remplir correctement tous les champs obligatoires.';
+
+      this.messageError = this.translocoService.translate('favorCreate.errors.invalidForm');
+
       this.isSuccess.set(false);
       this.show.set(true);
       return;
     }
 
     this.isSubmitting = true;
+
     const favorData = this.newFavorForm.getRawValue() as FavorForm;
 
     this.favorService
@@ -138,8 +145,12 @@ export class FavorCreate implements OnInit {
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe({
         next: () => {
-          this.messageSuccess = 'Votre service a été enregistré avec succès.';
+          this.messageSuccess = this.translocoService.translate(
+            'favorCreate.notification.successMessage',
+          );
+
           this.messageError = '';
+
           this.isSuccess.set(true);
           this.show.set(true);
 
@@ -148,14 +159,18 @@ export class FavorCreate implements OnInit {
             nameFavor: '',
             isAvailable: false,
           });
+
           this.isSubmitting = false;
         },
 
         error: (err) => {
           this.messageError =
-            err.error?.message ?? "Une erreur est survenue lors de l'enregistrement du service.";
+            err.error?.message ??
+            this.translocoService.translate('favorCreate.notification.errorMessage');
+
           this.isSuccess.set(false);
           this.show.set(true);
+
           this.isSubmitting = false;
         },
       });
@@ -169,5 +184,9 @@ export class FavorCreate implements OnInit {
       .subscribe((mode: boolean) => {
         this.isDarkMode = mode;
       });
+  }
+
+  protected translate(key: string): string {
+    return this.translocoService.translate(key);
   }
 }

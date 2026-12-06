@@ -1,15 +1,25 @@
 import { ChangeDetectorRef, Component, DestroyRef, inject, OnInit, signal } from '@angular/core';
 import { TuiBreadcrumbs } from '@taiga-ui/kit';
-import { TuiButton, TuiIcon, TuiNotificationTemplate } from '@taiga-ui/core';
+import { TuiButton, TuiIcon, TuiLink, TuiNotificationTemplate } from '@taiga-ui/core';
 import { TuiItem } from '@taiga-ui/cdk';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { FavorService } from '../service/favor-service';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-favor-delete',
-  imports: [TuiBreadcrumbs, TuiItem, RouterLink, TuiButton, TuiNotificationTemplate, TuiIcon],
+  imports: [
+    TuiBreadcrumbs,
+    TuiItem,
+    RouterLink,
+    TuiButton,
+    TuiNotificationTemplate,
+    TuiIcon,
+    TuiLink,
+    TranslocoDirective,
+  ],
   templateUrl: './favor-delete.html',
   styleUrl: './favor-delete.less',
 })
@@ -20,6 +30,7 @@ export class FavorDelete implements OnInit {
   private readonly _themeService = inject(ThemeService); // Call the service to change color theme
   private readonly cdr = inject(ChangeDetectorRef); // Checks if something has changed in the HTML
   private readonly destroyRef = inject(DestroyRef);
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
@@ -27,30 +38,33 @@ export class FavorDelete implements OnInit {
   protected readonly isDeleting = signal(false);
   protected messageError = '';
   protected messageSuccess = '';
-  protected title = 'Suppression du service';
   favorId!: number;
   nameFavor!: string;
 
   // Breadcrumbs
   protected links = [
     {
-      caption: "Page d\'accueil",
+      caption: 'favorDelete.breadcrumbs.home',
       routerLink: '/dashboard',
     },
     {
-      caption: 'Liste des services',
+      caption: 'favorDelete.breadcrumbs.services',
       routerLink: '/favor/all-favour',
     },
     {
-      caption: 'Suppression du service',
+      caption: 'favorDelete.breadcrumbs.delete',
     },
   ];
+
+  protected get title(): string {
+    return this.translocoService.translate('favorDelete.title');
+  }
 
   ngOnInit(): void {
     this.favorId = Number(this._route.snapshot.paramMap.get('id'));
 
     if (!Number.isInteger(this.favorId) || this.favorId <= 0) {
-      this.handleError('Identifiant du service invalide.');
+      this.handleError(this.translocoService.translate('favorDelete.errors.invalidId'));
       return;
     }
 
@@ -84,7 +98,7 @@ export class FavorDelete implements OnInit {
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe({
         next: () => {
-          this.messageSuccess = 'Le service a été supprimé avec succès.';
+          this.messageSuccess = this.translocoService.translate('favorDelete.success');
 
           this.isSuccess.set(true);
           this.show.set(true);
@@ -98,7 +112,7 @@ export class FavorDelete implements OnInit {
         error: () => {
           this.isDeleting.set(false);
 
-          this.handleError('Une erreur est survenue lors de la suppression du service.');
+          this.handleError(this.translocoService.translate('favorDelete.errors.deleteError'));
         },
       });
   }

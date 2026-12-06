@@ -13,10 +13,11 @@ import { ReviewUserMaterial } from '../../../review/review-user-material/review-
 import { UserMaterialService } from '../../../userMaterial/service/user-material-service';
 import { ThemeService } from '../../../../core/services/ThemeService';
 import { UserMaterialDetailModel } from '../../../userMaterial/model/user-material-detail';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-material-detail',
-  imports: [ReviewUserMaterial],
+  imports: [ReviewUserMaterial, TranslocoPipe],
   templateUrl: './user-material-detail.html',
   styleUrl: './user-material-detail.less',
   changeDetection: ChangeDetectionStrategy.OnPush,

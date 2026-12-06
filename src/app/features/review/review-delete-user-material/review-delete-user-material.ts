@@ -1,4 +1,4 @@
-import { Component, DestroyRef, inject, OnInit, signal } from '@angular/core';
+import { ChangeDetectorRef, Component, DestroyRef, inject, OnInit, signal } from '@angular/core';
 import {
   TuiButton,
   TuiDialogContext,
@@ -10,10 +10,11 @@ import { ReviewService } from '../service/review-service';
 import { ThemeService } from '../../../core/services/ThemeService';
 import { timer } from 'rxjs';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-review-delete',
-  imports: [TuiButton, TuiNotificationTemplate, TuiIcon],
+  imports: [TuiButton, TuiNotificationTemplate, TuiIcon, TranslocoPipe],
   templateUrl: './review-delete-user-material.html',
   styleUrl: './review-delete-user-material.less',
 })
@@ -23,6 +24,8 @@ export class ReviewDeleteUserMaterial implements OnInit {
   private readonly destroyRef = inject(DestroyRef);
   private readonly context =
     inject<TuiDialogContext<void, { reviewId: number }>>(POLYMORPHEUS_CONTEXT);
+  private _cdr = inject(ChangeDetectorRef);
+  private readonly translocoService = inject(TranslocoService);
 
   protected readonly reviewId = this.context.data.reviewId;
   protected readonly isDarkMode = signal(false); // Change theme from light to dark
@@ -49,13 +52,13 @@ export class ReviewDeleteUserMaterial implements OnInit {
       .subscribe({
         next: () => {
           this.isDeleting.set(false);
-
-          this.messageSuccess = 'Votre commentaire a été supprimé avec succès.';
-
+          this.messageSuccess = this.translocoService.translate(
+            'reviewDelete.notification.successMessage',
+          );
           this.messageError = '';
-
           this.isSuccess.set(true);
           this.show.set(true);
+          this._cdr.detectChanges();
 
           // Fermer le dialogue après l'affichage
           // de la notification de succès.
@@ -67,14 +70,12 @@ export class ReviewDeleteUserMaterial implements OnInit {
         },
 
         error: (error: any) => {
-          console.error('Erreur lors de la suppression du commentaire :', error);
-
+          // console.error('Erreur lors de la suppression du commentaire :', error);
           this.isDeleting.set(false);
-
           this.messageSuccess = '';
-
-          this.messageError = 'Une erreur est survenue lors de la suppression. Veuillez réessayer.';
-
+          this.messageError = this.translocoService.translate(
+            'reviewDelete.notification.errorMessage',
+          );
           this.isSuccess.set(false);
           this.show.set(true);
         },
@@ -90,7 +91,6 @@ export class ReviewDeleteUserMaterial implements OnInit {
 
   private changeTheme(): void {
     this.isDarkMode.set(this._themeService.isDarkMode());
-
     this._themeService.darkMode$
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe((mode: boolean) => {

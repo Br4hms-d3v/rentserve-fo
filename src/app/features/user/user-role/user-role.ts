@@ -14,6 +14,7 @@ import {
 import { Role } from '../enum/role';
 import { TuiChevron, TuiDataListWrapper, TuiSelect } from '@taiga-ui/kit';
 import { Router } from '@angular/router';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-role',
@@ -27,6 +28,7 @@ import { Router } from '@angular/router';
     TuiButton,
     TuiNotificationTemplate,
     TuiIcon,
+    TranslocoPipe,
   ],
   templateUrl: './user-role.html',
   styleUrl: './user-role.less',
@@ -36,6 +38,7 @@ export class UserRole {
   private _userService = inject(UserService); // Call the service to get a list of users
   private themeService = inject(ThemeService); // Call the service to change color theme
   private readonly _router = inject(Router); // Tool to navigate
+  private readonly translocoService = inject(TranslocoService);
 
   // The user transit from userList
   user = (this.context as any).data;
@@ -46,7 +49,10 @@ export class UserRole {
   protected messageError = '';
   protected messageSuccess = '';
 
-  protected readonly roles = [Role.MEMBER, Role.MODERATOR];
+  protected readonly roles = [Role.MEMBER, Role.MODERATOR].map((role) => ({
+    value: role,
+    label: this.translocoService.translate(`userRole.roles.${role}`),
+  }));
 
   protected editUserRoleForm = new FormGroup({
     role: new FormControl('', {
@@ -58,7 +64,7 @@ export class UserRole {
   protected updateUserRole(): void {
     if (this.editUserRoleForm.invalid) {
       this.editUserRoleForm.markAllAsTouched();
-      this.messageError = 'Veuillez sélectionner un rôle.';
+      this.messageError = this.translocoService.translate('userRole.form.roleRequired');
       return;
     }
 
@@ -69,20 +75,19 @@ export class UserRole {
 
     this._userService.updateUserRole(this.user.id, formValue as UserRoleForm).subscribe({
       next: () => {
-        this.messageSuccess = `Le rôle de ${this.user.name} a été mis à jour avec succès.`;
-
+        this.messageSuccess = this.translocoService.translate('userRole.messages.updateSuccess', {
+          name: this.user.name,
+        });
         this.messageError = '';
         this.isSuccess.set(true);
         this.show.set(true);
-
         setTimeout(() => {
           this.context.completeWith?.(true);
         }, 2000);
       },
 
       error: () => {
-        this.messageError = 'Impossible de mettre à jour le rôle. Veuillez réessayer.';
-
+        this.messageError = this.translocoService.translate('userRole.messages.updateError');
         this.messageSuccess = '';
         this.isSuccess.set(false);
         this.show.set(true);

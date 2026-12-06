@@ -1,4 +1,3 @@
-
 <div
   class="user-favor-page"
   [class.dark-mode]="isDarkMode"
@@ -6,15 +5,20 @@
 >
   <div class="page-container">
 
-    <!-- En-tête -->
+    <!-- PAGE HEADER -->
     <header class="page-header">
       <div class="header-content">
         <div>
-          <span class="page-eyebrow">GESTION DE VOS PRESTATIONS</span>
-          <h1>Mes services</h1>
+          <span class="page-eyebrow">
+            {{ 'userFavorUser.pageEyebrow' | transloco }}
+          </span>
+
+          <h1>
+            {{ 'userFavorUser.title' | transloco }}
+          </h1>
+
           <p class="page-description">
-            Retrouvez et gérez facilement l'ensemble des services
-            que vous proposez.
+            {{ 'userFavorUser.pageDescription' | transloco }}
           </p>
         </div>
 
@@ -25,27 +29,28 @@
           size="m"
           [routerLink]="['/user-favor', 'new-favor']"
         >
-          <tui-icon icon="@tui.plus" />
-          Demander un service
+          <tui-icon icon="@tui.plus"></tui-icon>
+          {{ 'userFavorUser.requestService' | transloco }}
         </button>
       </div>
 
       <div class="header-divider"></div>
     </header>
 
-    <!-- Aucun service -->
+    <!-- EMPTY STATE -->
     @if (userFavorList.length === 0) {
       <section class="empty-state">
 
         <div class="empty-icon">
-          <tui-icon icon="@tui.briefcase-business" />
+          <tui-icon icon="@tui.briefcase-business"></tui-icon>
         </div>
 
-        <h2>Aucun service enregistré</h2>
+        <h2>
+          {{ 'userFavorUser.emptyTitle' | transloco }}
+        </h2>
 
         <p>
-          Vous n'avez pas encore enregistré de service.
-          Faites votre première demande pour commencer.
+          {{ 'userFavorUser.emptyDescription' | transloco }}
         </p>
 
         <button
@@ -54,131 +59,148 @@
           type="button"
           [routerLink]="['/user-favor', 'new-favor']"
         >
-          <tui-icon icon="@tui.plus" />
-          Demander mon premier service
+          <tui-icon icon="@tui.plus"></tui-icon>
+          {{ 'userFavorUser.requestFirstService' | transloco }}
         </button>
-
       </section>
+
     } @else {
 
-      <!-- Statistiques -->
+      <!-- STATISTICS -->
       <section class="summary-section">
-
+        <!-- REGISTERED SERVICES -->
         <div class="summary-card">
+
           <div class="summary-icon">
-            <tui-icon icon="@tui.briefcase-business" />
+            <tui-icon icon="@tui.briefcase-business"></tui-icon>
           </div>
 
           <div>
-            <span class="summary-label">Services enregistrés</span>
-            <strong>{{ userFavorList.length }}</strong>
+            <span class="summary-label">
+              {{ 'userFavorUser.registeredServices' | transloco }}
+            </span>
+
+            <strong>
+              {{ userFavorList.length }}
+            </strong>
           </div>
         </div>
 
+        <!-- AVAILABLE SERVICES -->
         <div class="summary-card">
+
           <div class="summary-icon available-icon">
-            <tui-icon icon="@tui.check-circle" />
+            <tui-icon icon="@tui.check-circle"></tui-icon>
           </div>
 
           <div>
-            <span class="summary-label">Disponibles</span>
-            <strong>{{ getAvailableCount() }}</strong>
+            <span class="summary-label">
+              {{ 'userFavorUser.available' | transloco }}
+            </span>
+
+            <strong>
+              {{ getAvailableCount() }}
+            </strong>
           </div>
         </div>
 
+        <!-- UNAVAILABLE SERVICES -->
         <div class="summary-card">
           <div class="summary-icon unavailable-icon">
-            <tui-icon icon="@tui.clock" />
+            <tui-icon icon="@tui.clock"></tui-icon>
           </div>
 
           <div>
-            <span class="summary-label">Indisponibles</span>
+            <span class="summary-label">
+              {{ 'userFavorUser.unavailable' | transloco }}
+            </span>
+
             <strong>
               {{ userFavorList.length - getAvailableCount() }}
             </strong>
           </div>
         </div>
-
       </section>
 
-      <!-- Inventaire des services -->
+      <!-- SERVICES -->
       <section class="favor-section">
 
         <div class="section-header">
           <div>
-            <h2>Mes services</h2>
-            <p>Consultez et gérez vos prestations.</p>
+            <h2>
+              {{ 'userFavorUser.sectionTitle' | transloco }}
+            </h2>
+
+            <p>
+              {{ 'userFavorUser.sectionDescription' | transloco }}
+            </p>
           </div>
 
-          <!-- Recherche -->
+          <!-- SEARCH -->
           <div class="search-container">
-
             <tui-icon
               icon="@tui.search"
-              class="search-icon"
-            />
+              class="search-icon"></tui-icon>
 
             <input
               type="text"
               class="name-search"
-              placeholder="Rechercher un service..."
-              aria-label="Rechercher un service par son nom"
+              [placeholder]="'userFavorUser.searchPlaceholder' | transloco"
+              [attr.aria-label]="'userFavorUser.searchAriaLabel' | transloco"
               [(ngModel)]="nameFavorSearch"
               (ngModelChange)="page = 0"
             />
 
             @if (nameFavorSearch) {
+
               <button
                 type="button"
                 class="clear-search"
-                aria-label="Effacer la recherche"
+                [attr.aria-label]="'userFavorUser.clearSearch' | transloco"
                 (click)="nameFavorSearch = ''; page = 0"
               >
-                <tui-icon icon="@tui.x" />
+                <tui-icon icon="@tui.x"></tui-icon>
               </button>
-            }
 
+            }
           </div>
         </div>
 
-        <!-- Tableau ordinateur et tablette -->
+        <!-- DESKTOP AND TABLET TABLE -->
         <div class="table-wrapper">
 
           <table tuiTable class="favor-table">
-
             <thead>
             <tr>
               <th tuiTh class="picture-column">
-                Image
+                {{ 'userFavorUser.image' | transloco }}
               </th>
 
               <th tuiTh>
-                Nom du service
+                {{ 'userFavorUser.serviceName' | transloco }}
               </th>
 
               <th tuiTh class="price-column">
-                Tarif horaire
+                {{ 'userFavorUser.hourlyRate' | transloco }}
               </th>
 
               <th tuiTh class="availability-column">
-                Disponibilité
+                {{ 'userFavorUser.availability' | transloco }}
               </th>
 
               <th tuiTh class="actions-column">
-                Actions
+                {{ 'userFavorUser.actions' | transloco }}
               </th>
             </tr>
             </thead>
 
             <tbody tuiTbody>
 
-              @for (
-                userFavor of paginatedUserFavorList();
-                track userFavor.id
-                ) {
-                <tr>
+              @for (userFavor of paginatedUserFavorList();
+                track userFavor.id) {
 
-                  <!-- Image -->
+                <tr>
+                  <!-- IMAGE -->
                   <td tuiTd>
                     <img
                       class="favor-image"
@@ -189,40 +211,39 @@
                     />
                   </td>
 
-                  <!-- Nom -->
+                  <!-- SERVICE NAME -->
                   <td tuiTd class="favor-name">
                     {{ userFavor.nameFavor.nameFavor }}
                   </td>
 
-                  <!-- Tarif -->
+                  <!-- PRICE -->
                   <td tuiTd class="favor-price">
                     {{ userFavor.priceHourFavor }} €
-                    <span>/ heure</span>
+                    <span>
+                      {{ 'userFavorUser.perHour' | transloco }}
+                    </span>
                   </td>
 
-                  <!-- Disponibilité -->
+                  <!-- AVAILABILITY -->
                   <td tuiTd>
-
                     @if (userFavor.isAvailable) {
                       <span class="availability-badge available">
                         <span class="status-dot"></span>
-                        Disponible
+                        {{ 'userFavorUser.available' | transloco }}
                       </span>
                     } @else {
                       <span class="availability-badge unavailable">
                         <span class="status-dot"></span>
-                        Indisponible
+                        {{ 'userFavorUser.unavailable' | transloco }}
                       </span>
                     }
-
                   </td>
 
-                  <!-- Actions -->
+                  <!-- ACTIONS -->
                   <td tuiTd>
 
                     <div class="action-buttons">
-
-                      <!-- Consulter -->
+                      <!-- VIEW -->
                       <button
                         tuiIconButton
                         type="button"
@@ -230,8 +251,8 @@
                         size="s"
                         iconStart="@tui.eye"
                         class="action-button action-view"
-                        title="Consulter le service"
-                        aria-label="Consulter le service"
+                        [title]="'userFavorUser.viewService' | transloco"
+                        [attr.aria-label]="'userFavorUser.viewService' | transloco"
                         [routerLink]="[
                           '/user-favor',
                           'user-favor-detail',
@@ -239,7 +260,7 @@
                         ]"
                       ></button>
 
-                      <!-- Modifier -->
+                      <!-- EDIT -->
                       <button
                         tuiIconButton
                         type="button"
@@ -247,8 +268,8 @@
                         size="s"
                         iconStart="@tui.pencil"
                         class="action-button action-edit"
-                        title="Modifier le service"
-                        aria-label="Modifier le service"
+                        [title]="'userFavorUser.editService' | transloco"
+                        [attr.aria-label]="'userFavorUser.editService' | transloco"
                         [routerLink]="[
                           '/user-favor',
                           'edit-my-favor',
@@ -256,7 +277,7 @@
                         ]"
                       ></button>
 
-                      <!-- Supprimer -->
+                      <!-- DELETE -->
                       <button
                         tuiIconButton
                         type="button"
@@ -264,47 +285,40 @@
                         size="s"
                         iconStart="@tui.trash-2"
                         class="action-button action-delete"
-                        title="Supprimer le service"
-                        aria-label="Supprimer le service"
+                        [title]="'userFavorUser.deleteService' | transloco"
+                        [attr.aria-label]="'userFavorUser.deleteService' | transloco"
                         [routerLink]="[
                           '/user-favor',
                           'delete-my-favor',
                           userFavor.id
                         ]"
                       ></button>
-
                     </div>
-
                   </td>
-
                 </tr>
 
               } @empty {
+
                 <tr>
                   <td tuiTd colspan="5" class="no-result">
-                    <tui-icon icon="@tui.search-x" />
-                    Aucun service ne correspond à votre recherche.
+                    <tui-icon icon="@tui.search-x"></tui-icon>
+                    {{ 'userFavorUser.noSearchResult' | transloco }}
                   </td>
                 </tr>
+
               }
-
             </tbody>
-
           </table>
-
         </div>
 
-        <!-- Version mobile : cartes -->
+        <!-- MOBILE CARDS -->
         <div class="mobile-favor-list">
 
-          @for (
-            userFavor of paginatedUserFavorList();
-            track userFavor.id
-            ) {
+          @for (userFavor of paginatedUserFavorList();
+            track userFavor.id) {
+
             <article class="mobile-favor-card">
-
               <div class="mobile-card-header">
-
                 <img
                   class="mobile-favor-image"
                   [ngSrc]="'/userFavour/' + userFavor.picture"
@@ -314,39 +328,42 @@
                 />
 
                 <div class="mobile-favor-info">
-
                   <h3>
                     {{ userFavor.nameFavor.nameFavor }}
                   </h3>
 
                   <span class="favor-price">
                     {{ userFavor.priceHourFavor }} €
-                    <span>/ heure</span>
+                    <span>
+                      {{ 'userFavorUser.perHour' | transloco }}
+                    </span>
                   </span>
-
                 </div>
-
               </div>
 
+              <!-- MOBILE AVAILABILITY -->
               <div class="mobile-card-details">
-
                 @if (userFavor.isAvailable) {
+
                   <span class="availability-badge available">
                     <span class="status-dot"></span>
-                    Disponible
+                    {{ 'userFavorUser.available' | transloco }}
                   </span>
+
                 } @else {
+
                   <span class="availability-badge unavailable">
                     <span class="status-dot"></span>
-                    Indisponible
+                    {{ 'userFavorUser.unavailable' | transloco }}
                   </span>
-                }
 
+                }
               </div>
 
+              <!-- MOBILE ACTIONS -->
               <div class="mobile-card-actions">
 
-                <!-- Consulter -->
+                <!-- VIEW -->
                 <button
                   tuiButton
                   type="button"
@@ -358,11 +375,11 @@
                     userFavor.id
                   ]"
                 >
-                  <tui-icon icon="@tui.eye" />
-                  Voir
+                  <tui-icon icon="@tui.eye"></tui-icon>
+                  {{ 'userFavorUser.view' | transloco }}
                 </button>
 
-                <!-- Modifier -->
+                <!-- EDIT -->
                 <button
                   tuiButton
                   type="button"
@@ -374,11 +391,11 @@
                     userFavor.id
                   ]"
                 >
-                  <tui-icon icon="@tui.pencil" />
-                  Modifier
+                  <tui-icon icon="@tui.pencil"></tui-icon>
+                  {{ 'userFavorUser.edit' | transloco }}
                 </button>
 
-                <!-- Supprimer -->
+                <!-- DELETE -->
                 <button
                   tuiButton
                   type="button"
@@ -391,25 +408,23 @@
                     userFavor.id
                   ]"
                 >
-                  <tui-icon icon="@tui.trash-2" />
-                  Supprimer
+                  <tui-icon icon="@tui.trash-2"></tui-icon>
+                  {{ 'userFavorUser.delete' | transloco }}
                 </button>
-
               </div>
-
             </article>
 
           } @empty {
-            <div class="mobile-no-result">
-              Aucun service ne correspond à votre recherche.
-            </div>
-          }
 
+            <div class="mobile-no-result">
+              {{ 'userFavorUser.noSearchResult' | transloco }}
+            </div>
+
+          }
         </div>
 
-        <!-- Pagination commune -->
+        <!-- PAGINATION -->
         <div class="favor-pagination">
-
           <tui-table-pagination
             id="pagination"
             [items]="sizeOptions"
@@ -417,11 +432,8 @@
             [(page)]="page"
             [(size)]="size"
           />
-
         </div>
-
       </section>
     }
-
   </div>
 </div>

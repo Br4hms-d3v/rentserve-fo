@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
+import { ChangeDetectorRef, Component, DestroyRef, inject, OnInit } from '@angular/core';
 import { AuthService } from '../../../auth/service/auth-service';
 import { UserMaterialService } from '../../../userMaterial/service/user-material-service';
 import { UserMaterialModel } from '../../../userMaterial/model/userMaterial';
@@ -8,6 +8,8 @@ import { NgOptimizedImage } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { ThemeService } from '../../../../core/services/ThemeService';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-user-material-user',
@@ -19,6 +21,7 @@ import { ThemeService } from '../../../../core/services/ThemeService';
     FormsModule,
     TuiIcon,
     RouterLink,
+    TranslocoPipe,
   ],
   templateUrl: './user-material-user.html',
   styleUrl: './user-material-user.less',
@@ -28,6 +31,8 @@ export class UserMaterialUser implements OnInit {
   private readonly _userMaterialService = inject(UserMaterialService); // Get all materials from user ID
   private _themeService = inject(ThemeService); // Call the service to change color theme
   private readonly _cdr = inject(ChangeDetectorRef);
+  private readonly _destroyRef = inject(DestroyRef);
+  private readonly _translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected userId!: number;
@@ -50,7 +55,7 @@ export class UserMaterialUser implements OnInit {
   }
 
   protected getIdUser(): void {
-    this._authService.currentUser$.subscribe({
+    this._authService.currentUser$.pipe(takeUntilDestroyed(this._destroyRef)).subscribe({
       next: (user) => {
         if (user) {
           this.userId = user.id;
@@ -110,8 +115,7 @@ export class UserMaterialUser implements OnInit {
 
   protected changeTheme(): void {
     this.isDarkMode = this._themeService.isDarkMode();
-
-    this._themeService.darkMode$.subscribe({
+    this._themeService.darkMode$.pipe(takeUntilDestroyed(this._destroyRef)).subscribe({
       next: (mode: boolean) => {
         this.isDarkMode = mode;
         this._cdr.markForCheck();

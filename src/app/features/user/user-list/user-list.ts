@@ -23,6 +23,7 @@ import { FormsModule } from '@angular/forms';
 import { PolymorpheusComponent } from '@taiga-ui/polymorpheus';
 import { UserRole } from '../user-role/user-role';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-list',
@@ -40,6 +41,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
     TuiSelect,
     TuiDataListWrapper,
     TuiIcon,
+    TranslocoPipe,
   ],
   templateUrl: './user-list.html',
   styleUrl: './user-list.less',
@@ -49,11 +51,21 @@ export class UserList implements OnInit {
   private _userService = inject(UserService); // Call the service to get a list of users
   private themeService = inject(ThemeService); // Call the service to change color theme
   private _cdr = inject(ChangeDetectorRef);
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected userRoleList: UserRoleModel[] = [];
   role = 'MEMBER';
-  protected readonly roles = ['MEMBER', 'MODERATOR'];
+  protected get roles(): string[] {
+    return [
+      this.translocoService.translate('user-list.roles.member'),
+      this.translocoService.translate('user-list.roles.moderator'),
+    ];
+  }
+
+  protected get roleLabel(): string {
+    return this.translocoService.translate(`user-list.roles.${this.role.toLowerCase()}`);
+  }
 
   // Pagination
   protected index = 0;
@@ -91,18 +103,32 @@ export class UserList implements OnInit {
         this.length = Math.ceil(this.filteredUsersRole.length / this.size);
         this._cdr.detectChanges();
       },
-      error: (err) => {},
+      error: (err) => {
+        // console.error('Erreur lors du chargement des utilisateurs', err);
+      },
     });
   }
 
   // Change the role inside the dropdown
   protected onChangeRole(value: string): void {
-    if (!this.roles.includes(value)) {
+    const selectedRole = [
+      {
+        label: this.translocoService.translate('user-list.roles.member'),
+        value: 'MEMBER',
+      },
+      {
+        label: this.translocoService.translate('user-list.roles.moderator'),
+        value: 'MODERATOR',
+      },
+    ].find((item) => item.label === value);
+
+    if (!selectedRole) {
       return;
     }
 
-    this.role = value;
+    this.role = selectedRole.value;
     this.index = 0;
+
     this.usersRole();
   }
 
@@ -153,28 +179,36 @@ export class UserList implements OnInit {
   // MODAL
   private readonly dialogs = inject(TuiDialogService);
 
-  protected openRoleModal(event: MouseEvent, user: any): void {
+  protected openRoleModal(event: MouseEvent, user: UserRoleModel): void {
     event.preventDefault();
 
     this.dialogs
       .open(new PolymorpheusComponent(UserRole), {
-        label: 'Modifier le rôle de : ' +user.name ,
+        label: this.translocoService.translate('user-list.dialog.editRole', { name: user.name }),
         size: 'm',
         data: user,
       })
-      .subscribe(() =>{
-          this.usersRole();
+      .subscribe(() => {
+        this.usersRole();
       });
   }
 
   protected changeTheme() {
     this.isDarkMode = this.themeService.isDarkMode();
 
-    this.themeService.darkMode$
-      .pipe(takeUntilDestroyed())
-      .subscribe((mode: boolean) => {
-        this.isDarkMode = mode;
-        this._cdr.markForCheck();
-      });
+    this.themeService.darkMode$.pipe(takeUntilDestroyed()).subscribe((mode: boolean) => {
+      this.isDarkMode = mode;
+      this._cdr.markForCheck();
+    });
+  }
+
+  protected getRoleTranslation(role: string): string {
+    const roleKey: Record<string, string> = {
+      ADMIN: 'user-list.roles.admin',
+      MODERATOR: 'user-list.roles.moderator',
+      MEMBER: 'user-list.roles.member',
+    };
+
+    return roleKey[role] ?? role;
   }
 }

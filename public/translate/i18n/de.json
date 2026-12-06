@@ -1,0 +1,1568 @@
+{
+  "header": {
+    "language": "Sprache auswählen",
+    "theme": {
+      "dark": "Dunkles Design",
+      "light": "Helles Design",
+      "enableDark": "Dunkles Design aktivieren",
+      "enableLight": "Helles Design aktivieren"
+    }
+  },
+  "nav": {
+    "home": "RentServe — Startseite",
+    "mainNavigation": "Hauptnavigation",
+    "materials": "Ausrüstung",
+    "services": "Dienstleistungen",
+    "cart": "Warenkorb",
+    "login": "Anmelden",
+    "account": {
+      "title": "Mein Konto",
+      "open": "Menü von {{name}} öffnen",
+      "welcome": "Willkommen, {{name}}",
+      "close": "Menü schließen",
+      "menu": "Benutzermenü",
+      "profile": "Mein Profil",
+      "myTools": "Meine Ausrüstung",
+      "myServices": "Meine Dienstleistungen",
+      "balance": "Mein Guthaben",
+      "logout": "Abmelden"
+    }
+  },
+  "footer": {
+    "home": "Startseite",
+    "brandDescription": "Eine Plattform, die Ihren Alltag durch eine intuitive, leistungsstarke und sichere Benutzererfahrung vereinfacht.",
+    "navigation": "Navigation",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "helpCenter": "Hilfezentrum",
+    "legalInformation": "Rechtliche Informationen",
+    "legalNotice": "Impressum",
+    "privacyPolicy": "Datenschutzerklärung",
+    "cookieManagement": "Cookie-Verwaltung",
+    "terms": "Allgemeine Geschäftsbedingungen",
+    "contactDetails": "Kontaktdaten",
+    "company": "Unternehmen",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "companyNumber": "Unternehmensnummer",
+    "vatNumber": "Umsatzsteuer-ID",
+    "socialNetworks": "Soziale Netzwerke",
+    "followUs": "Folgen Sie uns",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "copyright": "Alle Rechte vorbehalten.",
+    "accessibility": "Barrierefreiheit",
+    "backToTop": "Nach oben",
+    "backToTopAriaLabel": "Zurück zum Seitenanfang",
+    "secondaryNavigation": "Sekundäre Navigation",
+    "legalNavigation": "Rechtliche Informationen",
+    "complementaryNavigation": "Weitere Links",
+    "homeAriaLabel": "Startseite"
+  },
+  "login": {
+    "brandSubtitle": "Schön, Sie wiederzusehen!",
+    "title": "Anmelden",
+    "description": "Melden Sie sich bei Ihrem RentServe-Konto an, um fortzufahren.",
+    "username": "Benutzername",
+    "usernamePlaceholder": "Ihr Benutzername",
+    "usernameRequired": "Bitte geben Sie Ihren Benutzernamen ein.",
+    "usernameMinLength": "Ihr Benutzername muss mindestens 3 Zeichen enthalten.",
+    "usernameMaxLength": "Ihr Benutzername darf maximal 100 Zeichen enthalten.",
+    "password": "Passwort",
+    "passwordPlaceholder": "Ihr Passwort",
+    "passwordRequired": "Bitte geben Sie Ihr Passwort ein.",
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort verbergen",
+    "submit": "Anmelden",
+    "notification": {
+      "errorTitle": "Anmeldung fehlgeschlagen",
+      "errorMessage": "Der Benutzername oder das Passwort ist falsch.",
+      "successTitle": "Anmeldung erfolgreich",
+      "successMessage": "Sie sind jetzt angemeldet.",
+      "close": "Schließen"
+    }
+  },
+  "register": {
+    "title": "Konto erstellen",
+    "description": "Werde Teil von RentServe, um Ausrüstung zu mieten und Dienstleistungen in deiner Nähe zu entdecken.",
+
+    "fields": {
+      "name": {
+        "label": "Nachname",
+        "placeholder": "Dein Nachname",
+        "required": "Bitte gib deinen Nachnamen ein."
+      },
+      "firstName": {
+        "label": "Vorname",
+        "placeholder": "Dein Vorname",
+        "required": "Bitte gib deinen Vornamen ein."
+      },
+      "email": {
+        "label": "E-Mail-Adresse",
+        "placeholder": "beispiel@domain.de",
+        "required": "Bitte gib deine E-Mail-Adresse ein.",
+        "invalid": "Bitte gib eine gültige E-Mail-Adresse ein."
+      },
+      "pseudo": {
+        "label": "Benutzername",
+        "placeholder": "Wähle einen Benutzernamen",
+        "required": "Bitte wähle einen Benutzernamen.",
+        "minlength": "Der Benutzername muss mindestens 3 Zeichen enthalten.",
+        "maxlength": "Der Benutzername darf maximal 100 Zeichen enthalten."
+      },
+      "password": {
+        "label": "Passwort",
+        "placeholder": "Wähle ein Passwort",
+        "required": "Bitte gib ein Passwort ein.",
+        "show": "Passwort anzeigen",
+        "hide": "Passwort verbergen"
+      },
+      "birthdate": {
+        "label": "Geburtsdatum",
+        "required": "Bitte wähle dein Geburtsdatum aus."
+      },
+      "street": {
+        "label": "Straße und Hausnummer",
+        "placeholder": "Z. B.: Bahnhofstraße, 12",
+        "required": "Bitte gib deine Straße und Hausnummer ein."
+      },
+      "city": {
+        "label": "Stadt",
+        "placeholder": "Deine Stadt",
+        "required": "Bitte gib deine Stadt ein."
+      },
+      "zipCode": {
+        "label": "Postleitzahl",
+        "placeholder": "Z. B.: 5000",
+        "required": "Bitte gib deine Postleitzahl ein."
+      }
+    },
+
+    "requiredNote": "Alle Felder sind Pflichtfelder.",
+    "submit": "Mein Konto erstellen",
+
+    "notification": {
+      "success": "Registrierung erfolgreich",
+      "error": "Registrierung fehlgeschlagen",
+      "successMessage": "Bitte überprüfe deinen E-Mail-Posteingang, um dein Konto zu aktivieren.",
+      "errorMessage": "Bei der Registrierung ist ein Fehler aufgetreten. Bitte versuche es erneut.",
+      "close": "Schließen"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Teilen für alle",
+      "title": "Die richtige Ausrüstung,",
+      "highlight": "zum richtigen Zeitpunkt.",
+      "description": "Benötigen Sie ein Werkzeug für ein Projekt oder eine Ausrüstung, die Sie nur selten verwenden? Mit RentServe können Sie Ausrüstung von anderen Privatpersonen mieten oder Ihre eigene zur Vermietung anbieten, um zusätzliche Einnahmen zu erzielen.",
+      "descriptionSecondary": "Sparen Sie Geld, teilen Sie Ihre Ausrüstung und nutzen Sie sie optimal, während Sie den Zusammenhalt in Ihrer Gemeinschaft fördern.",
+      "benefits": {
+        "savings": "Geld sparen",
+        "trust": "Vertrauensvoll teilen",
+        "income": "Zusätzliche Einnahmen erzielen"
+      },
+      "community": {
+        "title": "Eine Gemeinschaft, die auf gegenseitiger Hilfe basiert",
+        "description": "Geben Sie Ihrer Ausrüstung ein zweites Leben und tragen Sie zu einem verantwortungsvolleren Konsum bei."
+      }
+    },
+    "registration": {
+      "eyebrow": "Willkommen bei RentServe",
+      "title": "Werden Sie Teil der Gemeinschaft",
+      "description": "Erstellen Sie Ihr Konto, um Ausrüstung zu mieten oder selbst anzubieten."
+    },
+    "benefits": {
+      "eyebrow": "Wie funktioniert es?",
+      "title": "Teilen, von dem",
+      "highlight": "alle profitieren.",
+      "description": "Ganz gleich, ob Sie Ausrüstung mieten oder Ihre eigene Ausrüstung rentabel nutzen möchten: RentServe erleichtert den Austausch zwischen Privatpersonen.",
+      "items": {
+        "equipment": {
+          "alt": "Illustration von Werkzeugen und Ausrüstung",
+          "title": "Finden Sie die benötigte Ausrüstung",
+          "description": "Mieten Sie die Werkzeuge und Ausrüstung, die Sie für Ihre Projekte benötigen, ohne alles selbst kaufen zu müssen."
+        },
+        "sharing": {
+          "alt": "Illustration von gegenseitiger Hilfe und Teilen",
+          "title": "Teilen Sie mit Ihrer Gemeinschaft",
+          "description": "Stellen Sie Ihre Ausrüstung anderen Privatpersonen zur Verfügung und fördern Sie die gegenseitige Hilfe vor Ort."
+        },
+        "income": {
+          "alt": "Illustration von Mieteinnahmen",
+          "title": "Nutzen Sie Ihre Ausrüstung optimal",
+          "description": "Vermieten Sie Ausrüstung, die Sie selten verwenden, und erzielen Sie zusätzliche Einnahmen, während Sie ihre Nutzungsdauer verlängern."
+        }
+      }
+    },
+    "sharing": {
+      "eyebrow": "Eine andere Art zu konsumieren",
+      "title": "Weniger kaufen,",
+      "highlight": "mehr teilen.",
+      "description": "Eine Ausrüstung kann von mehreren Personen genutzt werden. Lassen Sie uns gemeinsam das Teilen zu einer einfachen und sinnvollen Gewohnheit machen."
+    }
+  },
+  "dashboard": {
+    "title": "Willkommen bei RentServe",
+    "description": "Entdecken Sie Mietgeräte und verfügbare Dienstleistungen in Ihrer Nähe.",
+    "categories": {
+      "ariaLabel": "Verfügbare Kategorien"
+    }
+  },
+  "categoryDelete": {
+    "title": "Löschen bestätigen",
+    "defaultMessage": "Möchten Sie diese Kategorie wirklich löschen?",
+    "irreversible": "Diese Aktion kann nicht rückgängig gemacht werden.",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "close": "Schließen",
+    "notification": {
+      "success": "Erfolgreich gelöscht",
+      "error": "Löschen fehlgeschlagen"
+    },
+    "messages": {
+      "success": "Die Kategorie wurde erfolgreich gelöscht.",
+      "error": "Die Kategorie konnte nicht gelöscht werden. Bitte versuchen Sie es erneut."
+    },
+    "customMessages": {
+      "deleteCategory": "Möchten Sie diese Kategorie wirklich löschen?",
+      "deleteCategoryWarning": "Achtung! Sie sind dabei, diese Kategorie endgültig zu löschen."
+    }
+  },
+  "categoryMaterial": {
+    "search": {
+      "label": "Kategorie suchen",
+      "placeholder": "Z. B.: Bohrmaschine, Gartenarbeit..."
+    },
+    "table": {
+      "number": "Nr.",
+      "category": "Kategorie",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "empty": "Keine Kategorien gefunden.",
+      "ariaLabel": "Liste der Materialkategorien"
+    },
+    "actions": {
+      "view": "Material der Kategorie {{name}} anzeigen",
+      "edit": "Kategorie {{name}} bearbeiten",
+      "delete": "Kategorie {{name}} löschen"
+    },
+    "dialog": {
+      "title": "Löschbestätigung",
+      "message": "Möchten Sie diese Kategorie wirklich löschen?"
+    },
+    "errors": {
+      "emptyList": "Die Liste ist leer",
+      "load": "Fehler beim Laden der Kategorien"
+    }
+  },
+  "categoryMaterialEdit": {
+    "title": "Kategorie bearbeiten",
+    "description": "Bearbeiten Sie unten die Informationen der Kategorie.",
+    "breadcrumbs": {
+      "home": "Startseite",
+      "editCategory": "Kategorie bearbeiten"
+    },
+    "form": {
+      "title": "Allgemeine Informationen",
+      "requiredInfo": "Mit einem Sternchen markierte Felder sind Pflichtfelder.",
+      "categoryName": "Kategoriename *",
+      "placeholder": "Z. B.: Computerausrüstung",
+      "help": "Wählen Sie einen klaren und leicht erkennbaren Namen.",
+      "requiredError": "Der Kategoriename ist erforderlich.",
+      "maxLengthError": "Der Kategoriename darf maximal 100 Zeichen enthalten.",
+      "cancel": "Abbrechen",
+      "submit": "Änderungen speichern"
+    },
+    "notification": {
+      "success": "Änderung erfolgreich",
+      "error": "Ein Fehler ist aufgetreten",
+      "close": "Schließen"
+    },
+    "messages": {
+      "success": "Die Kategorie wurde erfolgreich geändert.",
+      "getError": "Die Kategorieinformationen konnten nicht abgerufen werden.",
+      "requiredError": "Bitte geben Sie den Kategorienamen ein.",
+      "updateError": "Beim Ändern der Kategorie ist ein Fehler aufgetreten."
+    }
+  },
+  "categoryFavor": {
+    "search": {
+      "label": "Kategorie suchen",
+      "placeholder": "Z. B.: Gartenarbeit, Reinigung..."
+    },
+    "table": {
+      "number": "Nr.",
+      "category": "Kategorie",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "empty": "Keine Kategorien gefunden.",
+      "ariaLabel": "Liste der Dienstleistungskategorien"
+    },
+    "actions": {
+      "view": "Dienstleistungen der Kategorie {{name}} anzeigen",
+      "edit": "Kategorie {{name}} bearbeiten",
+      "delete": "Kategorie {{name}} löschen"
+    },
+    "dialog": {
+      "title": "Löschbestätigung",
+      "message": "Möchten Sie diese Kategorie wirklich löschen?"
+    },
+    "errors": {
+      "load": "Fehler beim Laden der Dienstleistungskategorien"
+    }
+  },
+  "categoryFavorEdit": {
+    "title": "Kategorie bearbeiten",
+    "description": "Bearbeiten Sie unten die Informationen der Kategorie.",
+    "breadcrumbs": {
+      "home": "Startseite",
+      "editCategory": "Kategorie bearbeiten"
+    },
+    "form": {
+      "title": "Allgemeine Informationen",
+      "requiredInfo": "Mit einem Sternchen markierte Felder sind Pflichtfelder.",
+      "categoryName": "Kategoriename *",
+      "placeholder": "Z. B.: Zubehör",
+      "help": "Wählen Sie einen klaren und leicht erkennbaren Namen.",
+      "requiredError": "Der Kategoriename ist erforderlich.",
+      "maxLengthError": "Der Kategoriename darf maximal 100 Zeichen enthalten.",
+      "cancel": "Abbrechen",
+      "submit": "Änderungen speichern"
+    },
+    "notification": {
+      "success": "Änderung erfolgreich",
+      "error": "Ein Fehler ist aufgetreten",
+      "close": "Schließen"
+    },
+    "messages": {
+      "success": "Die Kategorie wurde erfolgreich geändert.",
+      "getError": "Die Kategorieinformationen konnten nicht abgerufen werden.",
+      "requiredError": "Bitte geben Sie den Kategorienamen ein.",
+      "updateError": "Beim Ändern der Kategorie ist ein Fehler aufgetreten."
+    }
+  },
+  "materialList": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "materials": "Materialien"
+    },
+    "header": {
+      "title": "Materialliste",
+      "description": "Zeigen und verwalten Sie die verfügbaren Materialkategorien."
+    },
+    "search": {
+      "label": "Material suchen",
+      "placeholder": "Z. B.: Computer, Monitor...",
+      "ariaLabel": "Material suchen"
+    },
+    "sort": {
+      "label": "Nach Namen sortieren",
+      "ascending": "Nach Namen aufsteigend sortieren",
+      "descending": "Nach Namen absteigend sortieren"
+    },
+    "create": "Material erstellen",
+    "error": {
+      "load": "Beim Laden der Materialien ist ein Fehler aufgetreten."
+    },
+    "empty": {
+      "title": "Keine Materialien gefunden",
+      "search": "Es wurden keine Materialien gefunden, die Ihrer Suche entsprechen. Versuchen Sie einen anderen Begriff oder erstellen Sie ein Material.",
+      "noData": "Derzeit sind keine Materialien verfügbar."
+    },
+    "results": {
+      "singular": "Material",
+      "plural": "Materialien"
+    },
+    "actions": {
+      "title": "Materialaktionen",
+      "ariaLabel": "Materialaktionen öffnen",
+      "details": "Details anzeigen",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "view": "Anzeigen",
+      "viewAriaLabel": "Materialien anzeigen: {{name}}"
+    },
+    "pagination": {
+      "ariaLabel": "Seitennavigation der Materialien"
+    }
+  },
+  "materialById": {
+    "catalogue": "KATALOG",
+    "title": "Materialdetails",
+    "category": "KATEGORIE",
+    "material": "MATERIAL",
+    "availability": "VERFÜGBARKEIT",
+    "available": "Verfügbar",
+    "unavailable": "Nicht verfügbar",
+    "loading": "Materialinformationen werden geladen..."
+  },
+  "materialEdit": {
+    "page": {
+      "eyebrow": "LAGERBESTANDSVERWALTUNG",
+      "title": "Material bearbeiten",
+      "description": "Bearbeiten Sie die Materialinformationen und verwalten Sie die Verfügbarkeit."
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "materials": "Materialliste",
+      "edit": "Material bearbeiten"
+    },
+    "card": {
+      "title": "Materialinformationen",
+      "description": "Geben Sie die folgenden Informationen ein."
+    },
+    "category": {
+      "label": "Kategorie",
+      "placeholder": "Wählen Sie eine Kategorie aus",
+      "hint": "Wählen Sie die Kategorie aus, zu der dieses Material gehört.",
+      "empty": "Keine Kategorie gefunden."
+    },
+    "name": {
+      "label": "Materialname",
+      "placeholder": "Z. B.: Laptop",
+      "hint": "Geben Sie einen eindeutigen Namen zur Identifizierung des Materials ein."
+    },
+    "availability": {
+      "title": "Material verfügbar",
+      "description": "Erlauben Sie Benutzern, dieses Material anzusehen."
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "save": "Änderungen speichern"
+    },
+    "notification": {
+      "success": "Erfolg",
+      "error": "Fehler",
+      "close": "Schließen"
+    },
+    "messages": {
+      "required": "Bitte füllen Sie alle Pflichtfelder korrekt aus.",
+      "success": "Die Änderungen wurden erfolgreich gespeichert.",
+      "updateError": "Beim Bearbeiten des Materials ist ein Fehler aufgetreten.",
+      "categoryError": "Beim Laden der Kategorien ist ein Fehler aufgetreten."
+    }
+  },
+  "materialDelete": {
+    "title": "Material löschen",
+    "description": "Verwalten Sie Ihr Inventar ganz einfach.",
+    "confirmationTitle": "Löschen bestätigen",
+    "confirmationDescription": "Sind Sie sicher, dass Sie dieses Material endgültig aus Ihrem Inventar löschen möchten?",
+    "informationLabel": "BETROFFENES MATERIAL",
+    "loading": "Wird geladen...",
+    "warning": "Diese Aktion ist unwiderruflich. Gelöschtes Material kann nicht wiederhergestellt werden.",
+    "actions": {
+      "back": "Zurück",
+      "delete": "Löschen",
+      "close": "Schließen"
+    },
+    "breadcrumbs": {
+      "home": "Startseite",
+      "materials": "Materialliste",
+      "delete": "Material löschen"
+    },
+    "notifications": {
+      "successTitle": "Vorgang erfolgreich",
+      "errorTitle": "Fehler",
+      "invalidId": "Ungültige Material-ID.",
+      "getError": "Die Materialinformationen konnten nicht abgerufen werden.",
+      "deleteSuccess": "Das Material wurde erfolgreich gelöscht.",
+      "deleteError": "Beim Löschen des Materials ist ein Fehler aufgetreten."
+    }
+  },
+  "materialCreate": {
+    "title": "Neues Material",
+    "description": "Fügen Sie Ihrem Inventar neues Material hinzu, indem Sie die folgenden Informationen ausfüllen.",
+
+    "breadcrumbs": {
+      "home": "Startseite",
+      "materials": "Materialliste",
+      "create": "Material erstellen"
+    },
+
+    "form": {
+      "title": "Materialinformationen",
+      "requiredInfo": "Mit einem Sternchen markierte Felder sind Pflichtfelder."
+    },
+
+    "fields": {
+      "category": "Kategorie",
+      "name": "Materialname",
+      "available": "Dieses Material öffentlich machen",
+      "availableDescription": "Benutzern erlauben, dieses Material anzusehen."
+    },
+
+    "placeholders": {
+      "category": "Kategorie auswählen",
+      "name": "Z. B.: Laptop"
+    },
+
+    "emptyCategory": "Keine Kategorie gefunden.",
+
+    "validation": {
+      "category": "Bitte wählen Sie eine Kategorie aus.",
+      "name": "Bitte geben Sie den Materialnamen ein."
+    },
+
+    "actions": {
+      "reset": "Zurücksetzen",
+      "save": "Material speichern",
+      "close": "Schließen"
+    },
+
+    "notifications": {
+      "successTitle": "Vorgang erfolgreich",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "success": "Das Material wurde erfolgreich gespeichert.",
+      "error": "Beim Speichern des Materials ist ein Fehler aufgetreten."
+    },
+
+    "errors": {
+      "categories": "Die Kategorienliste konnte nicht abgerufen werden."
+    }
+  },
+  "userMaterialList": {
+    "title": "Verfügbare Ausrüstung",
+    "description": "Entdecken Sie die zur Vermietung angebotene Ausrüstung.",
+    "materialCount": "Artikel",
+    "imageAlt": "Foto des Materials {{id}}",
+    "rentalPrice": "Mietpreis",
+    "perHour": "€ / Stunde",
+    "detail": "Details",
+    "rent": "Mieten",
+    "emptyTitle": "Keine Ausrüstung verfügbar",
+    "emptyDescription": "In dieser Kategorie ist derzeit keine Ausrüstung verfügbar.",
+    "loadingError": "Die Ausrüstung konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
+    "breadcrumbs": {
+      "home": "Startseite",
+      "materials": "Material",
+      "availableMaterials": "Verfügbare Ausrüstung"
+    }
+  },
+  "userMaterialDetail": {
+    "eyebrow": "MIETGERÄTE",
+    "subtitle": "Entdecken Sie die Eigenschaften und Mietbedingungen dieses Geräts.",
+    "availability": {
+      "available": "Verfügbar",
+      "unavailable": "Nicht verfügbar"
+    },
+    "information": "INFORMATIONEN",
+    "about": "Über das Gerät",
+    "description": "Beschreibung",
+    "noDescription": "Keine Beschreibung verfügbar.",
+    "rentalPrice": "Mietpreis",
+    "priceUnit": "€/Stunde",
+    "state": "Zustand des Geräts",
+    "notSpecified": "Nicht angegeben",
+    "owner": "Eigentümer",
+    "photographs": "FOTOGRAFIEN",
+    "gallery": "Gerätegalerie",
+    "photoCount": {
+      "one": "{{ count }} Foto",
+      "other": "{{ count }} Fotos"
+    },
+    "imageAlt": "Foto von {{ name }}",
+    "emptyGallery": {
+      "title": "Keine Fotos verfügbar",
+      "description": "Für dieses Gerät wurden keine Fotos hinzugefügt."
+    },
+    "notFound": {
+      "title": "Gerät nicht gefunden",
+      "description": "Die Informationen zu diesem Gerät sind nicht verfügbar."
+    }
+  },
+  "userMaterialCreate": {
+    "title": "Mein Gerät hinzufügen",
+    "description": "Fügen Sie ein Gerät zu Ihrem Inventar hinzu und legen Sie seine Eigenschaften fest.",
+    "sections": {
+      "general": {
+        "title": "Allgemeine Informationen",
+        "description": "Identifizieren Sie das Gerät, das Sie hinzufügen möchten."
+      },
+      "characteristics": {
+        "title": "Geräteeigenschaften",
+        "description": "Legen Sie Zustand, Preis und Verfügbarkeit fest."
+      },
+      "pictures": {
+        "title": "Gerätefotos",
+        "description": "Fügen Sie Bilder hinzu, um Ihr Gerät zu präsentieren."
+      }
+    },
+    "fields": {
+      "material": "Gerätename *",
+      "materialPlaceholder": "Gerät suchen oder auswählen",
+      "noMaterial": "Kein Gerät gefunden.",
+      "description": "Beschreibung *",
+      "descriptionPlaceholder": "Beschreiben Sie Ihr Gerät, seine Eigenschaften oder Nutzungsbedingungen...",
+      "descriptionHint": "Fügen Sie eine klare Beschreibung hinzu, damit Benutzer Ihr Gerät besser verstehen.",
+      "state": "Gerätezustand *",
+      "statePlaceholder": "Zustand auswählen",
+      "price": "Preis pro Stunde *",
+      "priceHint": "Stündlicher Mietpreis.",
+      "availability": "Verfügbarkeit",
+      "availabilityDescription": "Vermietung ermöglichen",
+      "available": "Verfügbar",
+      "unavailable": "Nicht verfügbar"
+    },
+    "pictures": {
+      "title": "Fotos hinzufügen",
+      "description": "Wählen Sie bis zu 6 Bilder in einem von Ihrem Browser unterstützten Format aus.",
+      "maxFiles": "Sie können maximal {{ max }} Bilder hinzufügen."
+    },
+    "required": "* Pflichtfelder",
+    "buttons": {
+      "back": "Zurück",
+      "reset": "Zurücksetzen",
+      "submit": "Gerät hinzufügen"
+    },
+    "notifications": {
+      "success": "Erfolg",
+      "error": "Fehler",
+      "materialsLoadError": "Die Geräteliste konnte nicht abgerufen werden.",
+      "requiredFields": "Bitte füllen Sie alle Pflichtfelder aus.",
+      "selectMaterial": "Bitte wählen Sie ein Gerät aus der Liste aus.",
+      "createSuccess": "Ihr Gerät wurde erfolgreich hinzugefügt.",
+      "createError": "Beim Erstellen des Geräts ist ein Fehler aufgetreten."
+    },
+    "validation": {
+      "required": "Dieses Feld ist erforderlich.",
+      "min": "Der zulässige Mindestwert beträgt {{ min }}.",
+      "maxLength": "Sie können maximal {{ max }} Bilder hinzufügen."
+    }
+  },
+  "userMaterialDelete": {
+    "title": "Mein Material löschen",
+    "subtitle": "Sie sind dabei, dieses Material endgültig zu löschen.",
+    "warning": {
+      "title": "Bevor Sie fortfahren",
+      "description": "Vergewissern Sie sich, dass Sie der Eigentümer dieses Materials sind und dass die zugehörigen Informationen korrekt sind."
+    },
+    "information": {
+      "paragraph1": "Sobald die Löschung bestätigt wurde, wird Ihr Material aus Ihrem RentServe-Konto entfernt und steht auf der Plattform nicht mehr zur Vermietung zur Verfügung.",
+      "paragraph2": "Diese Aktion ist endgültig und kann nicht rückgängig gemacht werden."
+    },
+    "thankYou": "Vielen Dank, dass Sie Ihr Material geteilt und zur RentServe-Community beigetragen haben. Durch Ihre Teilnahme können alle ganz einfach Material von anderen Nutzern entdecken und mieten.",
+    "actions": {
+      "back": "Zurück",
+      "delete": "Endgültig löschen",
+      "deleting": "Wird gelöscht...",
+      "close": "Schließen"
+    },
+    "notification": {
+      "successTitle": "Erfolgreich gelöscht",
+      "errorTitle": "Fehler beim Löschen",
+      "successMessage": "Ihr Material wurde erfolgreich gelöscht.",
+      "errorMessage": "Beim Löschen Ihres Materials ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
+  "userMaterialEdit": {
+    "title": "Mein Material bearbeiten",
+    "description": "Bearbeiten Sie die Informationen und Einstellungen Ihres Materials.",
+    "form": {
+      "title": "Materialinformationen",
+      "requiredInfo": "Alle als Pflichtfelder gekennzeichneten Felder müssen ausgefüllt werden."
+    },
+    "fields": {
+      "materialName": {
+        "label": "Materialname",
+        "placeholder": "Z. B.: Elektrische Bohrmaschine",
+        "empty": "Kein Material gefunden.",
+        "required": "Bitte geben Sie den Materialnamen ein."
+      },
+      "state": {
+        "label": "Materialzustand",
+        "placeholder": "Z. B.: Guter Zustand"
+      },
+      "price": {
+        "label": "Mietpreis pro Stunde",
+        "hint": "Geben Sie den Mietpreis für eine Stunde ein."
+      },
+      "availability": {
+        "title": "Verfügbarkeit des Materials",
+        "description": "Erlauben oder verhindern Sie die Vermietung dieses Materials.",
+        "available": "Verfügbar",
+        "unavailable": "Nicht verfügbar"
+      },
+      "description": {
+        "label": "Beschreibung",
+        "placeholder": "Beschreiben Sie Ihr Material, seine Eigenschaften und Nutzungsbedingungen...",
+        "hint": "Fügen Sie eine aussagekräftige Beschreibung hinzu, um zukünftige Mieter zu informieren."
+      }
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "save": "Änderungen speichern"
+    },
+    "footer": "Überprüfen Sie die Informationen, bevor Sie Ihre Änderungen speichern.",
+    "validation": {
+      "invalidId": "Ungültige Material-ID.",
+      "requiredFields": "Bitte überprüfen Sie Ihre eingegebenen Informationen."
+    },
+    "notification": {
+      "successTitle": "Änderung erfolgreich",
+      "errorTitle": "Achtung",
+      "successMessage": "Ihre Änderungen wurden erfolgreich gespeichert.",
+      "errorMessage": "Beim Bearbeiten des Materials ist ein Fehler aufgetreten.",
+      "loadError": "Die Materialinformationen konnten nicht abgerufen werden."
+    }
+  },
+  "userMaterialReturn": {
+    "title": "Materialrückgabe",
+    "description": "Geben Sie die Informationen zur Rückgabe des Ihnen zur Verfügung gestellten Materials ein.",
+    "verification": {
+      "title": "Prüfungen vor der Bestätigung",
+      "description": "Bitte stellen Sie vor der Registrierung der Rückgabe sicher, dass die folgenden Punkte überprüft wurden.",
+      "complete": {
+        "title": "Vollständiges Material",
+        "description": "Überprüfen Sie, ob alle mit dem Material gelieferten Teile und Zubehörteile vorhanden sind."
+      },
+      "condition": {
+        "title": "Zustand des Materials",
+        "description": "Stellen Sie sicher, dass das Material keine Schäden oder Abnutzungserscheinungen aufweist."
+      },
+      "documents": {
+        "title": "Vollständige Dokumente",
+        "description": "Überprüfen Sie, ob alle erforderlichen Dokumente vorhanden und korrekt ausgefüllt sind."
+      },
+      "warning": "Melden Sie eventuelle Auffälligkeiten, bevor Sie die Rückgabe des Materials bestätigen."
+    },
+    "form": {
+      "title": "Rückgabeinformationen",
+      "description": "Füllen Sie die folgenden Informationen aus, um die Rückgabe des Materials abzuschließen.",
+      "required": "Pflichtfelder"
+    },
+    "fields": {
+      "availability": {
+        "label": "Verfügbarkeit des Materials",
+        "available": "Verfügbar",
+        "unavailable": "Nicht verfügbar",
+        "hint": "Geben Sie an, ob das Material erneut verwendet werden kann."
+      },
+      "state": {
+        "label": "Zustand des Materials",
+        "placeholder": "Zustand auswählen",
+        "required": "Bitte wählen Sie den Zustand des Materials aus."
+      }
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "save": "Rückgabe registrieren",
+      "close": "Schließen"
+    },
+    "validation": {
+      "requiredFields": "Bitte füllen Sie alle Pflichtfelder aus.",
+      "invalidId": "Das betreffende Material kann nicht identifiziert werden."
+    },
+    "notification": {
+      "title": "Materialrückgabe",
+      "success": "Die Rückgabe des Materials wurde erfolgreich registriert.",
+      "error": "Beim Aktualisieren des Materials ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
+  "favorList": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "services": "Dienstleistungen"
+    },
+    "header": {
+      "title": "Dienstleistungsliste",
+      "description": "Verwalten und überprüfen Sie die verfügbaren Dienstleistungen."
+    },
+    "search": {
+      "label": "Dienstleistung suchen",
+      "placeholder": "Z. B.: IT, Wartung..."
+    },
+    "sort": {
+      "label": "Nach Namen sortieren",
+      "ascending": "Nach Namen aufsteigend sortieren",
+      "descending": "Nach Namen absteigend sortieren"
+    },
+    "actions": {
+      "create": "Dienstleistung erstellen",
+      "serviceActions": "Dienstleistungsaktionen",
+      "openActions": "Dienstleistungsaktionen öffnen",
+      "details": "Details anzeigen",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "view": "Anzeigen",
+      "viewElements": "Elemente der Dienstleistung anzeigen: {{name}}"
+    },
+    "empty": {
+      "title": "Keine Dienstleistungen gefunden",
+      "search": "Keine Dienstleistungen entsprechen Ihrer Suche. Versuchen Sie einen anderen Suchbegriff oder erstellen Sie eine neue Dienstleistung",
+      "available": "Derzeit sind keine Dienstleistungen verfügbar.",
+      "here": "hier"
+    },
+    "results": {
+      "service": "Dienstleistung",
+      "services": "Dienstleistungen"
+    },
+    "pagination": {
+      "label": "Seitennummerierung der Dienstleistungen"
+    },
+    "errors": {
+      "load": "Beim Laden der Dienstleistungen ist ein Fehler aufgetreten."
+    }
+  },
+  "favorCreate": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "services": "Dienstleistungen",
+      "create": "Dienstleistung erstellen"
+    },
+    "header": {
+      "eyebrow": "DIENSTLEISTUNGSVERWALTUNG",
+      "title": "Neue Dienstleistung",
+      "description": "Fügen Sie eine neue Dienstleistung hinzu, indem Sie die erforderlichen Informationen unten eingeben."
+    },
+    "form": {
+      "title": "Informationen zur Dienstleistung",
+      "description": "Gekennzeichnete Felder sind Pflichtfelder.",
+      "required": "Mit einem Sternchen gekennzeichnete Felder sind Pflichtfelder."
+    },
+    "fields": {
+      "category": "Kategorie",
+      "categoryPlaceholder": "Kategorie auswählen",
+      "categoryEmpty": "Keine Kategorie gefunden.",
+      "name": "Name der Dienstleistung",
+      "namePlaceholder": "Z. B.: IT-Unterstützung",
+      "availability": "Diese Dienstleistung öffentlich machen",
+      "availabilityDescription": "Anderen Benutzern erlauben, diese Dienstleistung anzusehen."
+    },
+    "validation": {
+      "categoryRequired": "Bitte wählen Sie eine Kategorie aus.",
+      "nameRequired": "Bitte geben Sie den Namen der Dienstleistung ein.",
+      "nameMaxLength": "Der Name der Dienstleistung darf höchstens 100 Zeichen enthalten."
+    },
+    "actions": {
+      "save": "Dienstleistung speichern",
+      "saving": "Speichern..."
+    },
+    "notification": {
+      "successTitle": "Vorgang erfolgreich",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "successMessage": "Ihre Dienstleistung wurde erfolgreich gespeichert.",
+      "errorMessage": "Beim Speichern der Dienstleistung ist ein Fehler aufgetreten."
+    },
+    "errors": {
+      "categories": "Die Kategorienliste konnte nicht abgerufen werden.",
+      "invalidForm": "Bitte füllen Sie alle Pflichtfelder korrekt aus."
+    }
+  },
+  "common": {
+    "home": "Startseite",
+    "cancel": "Abbrechen",
+    "success": "Erfolg",
+    "error": "Fehler",
+    "close": "Schließen"
+  },
+  "favorEdit": {
+    "title": "Bearbeiten",
+    "description": "Bearbeiten Sie die Informationen und Sichtbarkeitseinstellungen Ihres Dienstes.",
+    "breadcrumb": {
+      "list": "Diensteliste",
+      "edit": "Dienst bearbeiten"
+    },
+    "information": {
+      "title": "Dienstinformationen",
+      "subtitle": "Geben Sie die Informationen zu Ihrem Dienst ein."
+    },
+    "fields": {
+      "category": "Kategorie",
+      "categoryPlaceholder": "Kategorie auswählen",
+      "noCategory": "Keine Kategorie gefunden.",
+      "serviceName": "Dienstname",
+      "serviceNamePlaceholder": "Z. B.: Webentwicklung"
+    },
+    "visibility": {
+      "title": "Sichtbarkeit des Dienstes",
+      "description": "Aktivieren Sie diese Option, damit Ihr Dienst für andere Benutzer zugänglich ist.",
+      "ariaLabel": "Dienst öffentlich machen"
+    },
+    "actions": {
+      "save": "Änderungen speichern"
+    },
+    "notifications": {
+      "registrationError": "Registrierungsfehler",
+      "validationError": "Bitte überprüfen Sie die Pflichtfelder des Formulars.",
+      "updateSuccess": "Die Änderungen wurden erfolgreich gespeichert.",
+      "updateError": "Beim Bearbeiten des Dienstes ist ein Fehler aufgetreten."
+    }
+  },
+  "favorDelete": {
+    "title": "Dienst löschen",
+    "description": "Verwalten Sie die Löschung Ihrer Dienste.",
+    "confirmTitle": "Löschen bestätigen",
+    "confirmMessage": "Sind Sie sicher, dass Sie diesen Dienst endgültig löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden.",
+    "serviceLabel": "Betroffener Dienst",
+    "cancel": "Abbrechen",
+    "delete": "Endgültig löschen",
+    "notification": "Benachrichtigung",
+    "close": "Schließen",
+    "success": "Der Dienst wurde erfolgreich gelöscht.",
+    "errors": {
+      "invalidId": "Ungültige Dienst-ID.",
+      "deleteError": "Beim Löschen des Dienstes ist ein Fehler aufgetreten."
+    },
+    "breadcrumbs": {
+      "home": "Startseite",
+      "services": "Diensteliste",
+      "delete": "Dienst löschen"
+    }
+  },
+  "userFavorList": {
+    "title": "Diensteliste",
+    "description": "Entdecken Sie die Dienstleistungen unserer Anbieter und finden Sie das passende Angebot für Ihre Bedürfnisse.",
+    "results": {
+      "one": "{{ count }} Dienst verfügbar",
+      "other": "{{ count }} Dienste verfügbar"
+    },
+    "sort": {
+      "ascending": "Preis aufsteigend",
+      "descending": "Preis absteigend"
+    },
+    "errors": {
+      "loadError": "Die Dienste konnten nicht geladen werden. Bitte versuchen Sie es erneut."
+    },
+    "service": "Dienst",
+    "priceLabel": "Dienstleistungspreis",
+    "priceUnit": "€ / Stunde",
+    "details": "Details",
+    "request": "Anfragen",
+    "imageAlt": "Foto des Dienstes {{ id }}",
+    "pagination": "Seitennummerierung der Dienste",
+    "empty": {
+      "title": "Keine Dienste verfügbar",
+      "description": "In dieser Kategorie sind derzeit keine Dienste verfügbar."
+    },
+    "breadcrumbs": {
+      "home": "Startseite",
+      "service": "Dienst",
+      "list": "Diensteliste"
+    }
+  },
+  "userFavorById": {
+    "header": {
+      "eyebrow": "DETAILS DER DIENSTLEISTUNG",
+      "subtitle": "Entdecken Sie die Informationen und die Verfügbarkeit dieser Dienstleistung."
+    },
+    "information": {
+      "eyebrow": "INFORMATIONEN",
+      "title": "Über diese Dienstleistung",
+      "description": "Beschreibung",
+      "noDescription": "Keine Beschreibung verfügbar.",
+      "hourlyRate": "Stundensatz",
+      "perHour": "/ Stunde",
+      "availability": "Verfügbarkeit",
+      "available": "Verfügbar",
+      "unavailable": "Nicht verfügbar",
+      "proposedBy": "Angeboten von"
+    },
+    "gallery": {
+      "eyebrow": "GALERIE",
+      "title": "Fotos der Dienstleistung",
+      "photo": "Foto",
+      "photos": "Fotos",
+      "alt": "Foto von {{name}}",
+      "empty": "Keine Fotos für diese Dienstleistung verfügbar."
+    },
+    "emptyState": {
+      "title": "Keine Dienstleistung gefunden",
+      "description": "Die Informationen zu dieser Dienstleistung sind nicht verfügbar."
+    }
+  },
+  "userFavorCreate": {
+    "header": {
+      "eyebrow": "DIENSTLEISTUNGSVERWALTUNG",
+      "title": "Meine Dienstleistung hinzufügen",
+      "description": "Geben Sie die Informationen zu Ihrer Dienstleistung ein, um sie anderen Nutzern anzubieten."
+    },
+    "general": {
+      "title": "Allgemeine Informationen",
+      "description": "Stellen Sie Ihre Dienstleistung und ihre Eigenschaften vor.",
+      "name": "Name der Dienstleistung",
+      "placeholder": "Dienstleistung auswählen",
+      "empty": "Keine Dienstleistung gefunden.",
+      "serviceDescription": "Beschreibung der Dienstleistung",
+      "descriptionPlaceholder": "Beschreiben Sie Ihre Dienstleistung mit wenigen Worten...",
+      "hint": "Beschreiben Sie die angebotenen Leistungen genau."
+    },
+    "pricing": {
+      "title": "Preisgestaltung und Verfügbarkeit",
+      "description": "Legen Sie den Preis und die Verfügbarkeit Ihrer Dienstleistung fest.",
+      "price": "Preis pro Stunde",
+      "hint": "Stundensatz in Euro.",
+      "availability": "Verfügbarkeit der Dienstleistung",
+      "availabilityDescription": "Erlauben Sie anderen Nutzern, diese Dienstleistung anzusehen."
+    },
+    "gallery": {
+      "title": "Bilder der Dienstleistung",
+      "description": "Fügen Sie Bilder hinzu, um Ihre Dienstleistung zu präsentieren.",
+      "maxFiles": "Fehler: maximal 6 Bilder erlaubt.",
+      "addPhotos": "Sie müssen Fotos hinzufügen."
+    },
+    "actions": {
+      "back": "Zurück",
+      "cancel": "Abbrechen",
+      "create": "Dienstleistung erstellen"
+    },
+    "notification": {
+      "success": "Erfolgreich",
+      "error": "Fehler",
+      "close": "Schließen",
+      "created": "Ihre Dienstleistung wurde erfolgreich erstellt.",
+      "creationError": "Beim Erstellen Ihrer Dienstleistung ist ein Fehler aufgetreten.",
+      "noService": "Keine Dienstleistung gefunden.",
+      "emptyForm": "Leeres Formular."
+    }
+  },
+  "userFavorDelete": {
+    "header": {
+      "title": "Ihre Dienstleistung löschen",
+      "subtitle": "Sie sind dabei, Ihre Dienstleistung endgültig zu löschen."
+    },
+    "warning": {
+      "title": "Bevor Sie fortfahren",
+      "paragraph1": "Bevor Sie Ihre Dienstleistung löschen, vergewissern Sie sich bitte, dass der Dienstleister bezahlt wurde oder die Dienstleistung noch nicht begonnen hat.",
+      "paragraph2": "Nach Bestätigung der Löschung wird Ihre Dienstleistung endgültig aus Ihrem RentServe-Konto entfernt. Sie ist dann auf der Plattform weder sichtbar noch zugänglich."
+    },
+    "confirmation": {
+      "message": "Dieser Vorgang kann nicht rückgängig gemacht werden. Bitte überprüfen Sie Ihre Entscheidung, bevor Sie fortfahren."
+    },
+    "actions": {
+      "back": "Zurück",
+      "delete": "Endgültig löschen",
+      "deleting": "Wird gelöscht..."
+    },
+    "footer": {
+      "message": "Vielen Dank für Ihr Vertrauen in RentServe."
+    },
+    "notification": {
+      "title": "Dienstleistung löschen",
+      "success": "Ihre Dienstleistung wurde erfolgreich gelöscht.",
+      "error": "Beim Löschen Ihrer Dienstleistung ist ein Fehler aufgetreten.",
+      "invalidId": "Ungültige Dienstleistungs-ID.",
+      "httpError": "Löschen fehlgeschlagen (HTTP {{status}})."
+    }
+  },
+  "userFavorEdit": {
+    "title": "Mein Angebot bearbeiten",
+    "headerDescription": "Aktualisieren Sie die Informationen zu Ihrem Material und dessen Verfügbarkeitsbedingungen.",
+    "general": {
+      "title": "Allgemeine Informationen",
+      "description": "Informationen zu Ihrem Material.",
+      "favorName": "Name des Materials",
+      "favorNamePlaceholder": "Z. B.: Elektrische Bohrmaschine",
+      "descriptionFavor": "Beschreibung",
+      "descriptionPlaceholder": "Beschreiben Sie Ihr Material und seine Eigenschaften...",
+      "descriptionHint": "Eine klare Beschreibung hilft anderen Nutzern, Ihr Angebot besser zu verstehen.",
+      "emptyFavor": "Kein Material gefunden."
+    },
+    "availability": {
+      "title": "Preisgestaltung und Verfügbarkeit",
+      "description": "Legen Sie den Preis und die Verfügbarkeit Ihres Materials fest.",
+      "price": "Preis pro Stunde",
+      "priceUnit": "€/Stunde",
+      "priceHint": "Stundensatz für die Bereitstellung des Materials.",
+      "status": "Verfügbarkeit des Materials",
+      "statusHint": "Anderen Nutzern erlauben, dieses Material zu reservieren."
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "save": "Änderungen speichern",
+      "requiredFields": "Pflichtfelder"
+    },
+    "notifications": {
+      "successTitle": "Änderung erfolgreich",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "validationError": "Bitte überprüfen Sie die Pflichtfelder und korrigieren Sie die Formularfehler.",
+      "successMessage": "Ihr Angebot wurde erfolgreich geändert.",
+      "updateError": "Beim Ändern Ihres Angebots ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
+  "rentalCreate": {
+    "title": "Gerätevermietung",
+    "subtitle": "Legen Sie die Mietdaten und Mietzeiten fest.",
+    "period": {
+      "title": "Mietzeitraum",
+      "description": "Wählen Sie die gewünschten Daten aus.",
+      "dateStart": "Mietbeginn",
+      "dateEnd": "Mietende",
+      "dateStartRequired": "Bitte wählen Sie ein Startdatum aus.",
+      "dateEndRequired": "Bitte wählen Sie ein Enddatum aus."
+    },
+    "schedule": {
+      "title": "Mietzeiten",
+      "description": "Geben Sie die Start- und Endzeiten an.",
+      "startTime": "Startzeit",
+      "endTime": "Endzeit",
+      "startTimeRequired": "Bitte wählen Sie eine Startzeit aus.",
+      "endTimeRequired": "Bitte wählen Sie eine Endzeit aus."
+    },
+    "validation": {
+      "invalidPeriod": "Das Enddatum und die Endzeit müssen nach dem Startdatum und der Startzeit liegen."
+    },
+    "actions": {
+      "cancel": "Abbrechen",
+      "confirm": "Miete bestätigen",
+      "submitting": "Wird gespeichert..."
+    },
+    "notification": {
+      "title": "Vermietung",
+      "close": "Schließen",
+      "success": "Ihre Vermietung wurde erfolgreich registriert.",
+      "error": "Beim Speichern Ihrer Vermietung ist ein Fehler aufgetreten.",
+      "identificationError": "Der Benutzer oder das Gerät konnte nicht identifiziert werden."
+    }
+  },
+  "rentalNotPaid": {
+    "header": {
+      "eyebrow": "KUNDENBEREICH",
+      "title": "Mein Warenkorb",
+      "description": "Sehen Sie sich Ihre ausstehenden Mietzahlungen an.",
+      "rentalCount": "Miete(n)"
+    },
+    "table": {
+      "title": "Meine Vermietungen",
+      "status": "Ausstehende Zahlung",
+      "material": "Gerät",
+      "service": "Service",
+      "period": "Zeitraum",
+      "schedule": "Mietzeiten",
+      "duration": "Dauer",
+      "amount": "Betrag",
+      "actions": "Aktionen"
+    },
+    "values": {
+      "notSpecified": "Nicht angegeben",
+      "noService": "Kein Service",
+      "to": "bis",
+      "days": "Tag(e)",
+      "hours": "Stunde(n)"
+    },
+    "mobile": {
+      "material": "GERÄT",
+      "amount": "BETRAG",
+      "service": "Service",
+      "startDate": "Mietbeginn",
+      "endDate": "Mietende",
+      "schedule": "Mietzeiten",
+      "duration": "Dauer"
+    },
+    "status": {
+      "toPay": "Zu bezahlen"
+    },
+    "actions": {
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "editAriaLabel": "Diese Vermietung bearbeiten",
+      "deleteAriaLabel": "Diese Vermietung löschen",
+      "pay": "Weiter zur Zahlung"
+    },
+    "summary": {
+      "title": "Gesamtsumme Ihres Warenkorbs",
+      "rentalsToPay": "Miete(n) zu bezahlen",
+      "totalAmount": "Gesamtbetrag"
+    },
+    "empty": {
+      "title": "Ihr Warenkorb ist leer",
+      "description": "Sie haben derzeit keine ausstehenden Mietzahlungen."
+    },
+    "payment": {
+      "urlNotFound": "Stripe-Zahlungs-URL nicht gefunden.",
+      "error": "Bei der Zahlung ist ein Fehler aufgetreten."
+    }
+  },
+  "reviewCreateUserMaterial": {
+    "title": "Teilen Sie Ihre Erfahrung",
+    "description": "Ihre Bewertung hilft anderen Nutzern, mehr über dieses Material zu erfahren.",
+    "comment": {
+      "label": "Ihr Kommentar",
+      "placeholder": "Beschreiben Sie Ihre Erfahrung mit diesem Material...",
+      "hint": "Beschreiben Sie Ihre Erfahrung klar und konstruktiv.",
+      "required": "Bitte geben Sie einen Kommentar ein."
+    },
+    "rating": {
+      "label": "Ihre Bewertung",
+      "hint": "Bewerten Sie dieses Material auf einer Skala von 1 bis 5 Sternen.",
+      "required": "Bitte vergeben Sie eine Bewertung zwischen 1 und 5 Sternen."
+    },
+    "actions": {
+      "saving": "Speichern...",
+      "submit": "Meine Bewertung speichern"
+    },
+    "notification": {
+      "label": "Kommentar",
+      "validationError": "Bitte füllen Sie das Formular aus und vergeben Sie eine Bewertung.",
+      "success": "Ihre Bewertung wurde erfolgreich gespeichert.",
+      "error": "Beim Speichern Ihrer Bewertung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    }
+  },
+  "reviewDelete": {
+    "title": "Ihre Bewertung löschen",
+    "subtitle": "Diese Aktion erfordert Ihre Bestätigung.",
+    "question": "Möchten Sie Ihren Kommentar wirklich löschen?",
+    "warning": "Diese Aktion kann nicht rückgängig gemacht werden. Ihr Kommentar wird endgültig gelöscht.",
+    "cancel": "Abbrechen",
+    "delete": "Endgültig löschen",
+    "deleting": "Wird gelöscht...",
+    "notification": {
+      "successTitle": "Erfolgreich gelöscht",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "successMessage": "Ihr Kommentar wurde erfolgreich gelöscht.",
+      "errorMessage": "Beim Löschen ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
+      "close": "Schließen"
+    }
+  },
+  "reviewEdit": {
+    "title": "Ihre Bewertung bearbeiten",
+    "subtitle": "Teilen Sie Ihre Erfahrungen und passen Sie Ihre Bewertung an.",
+    "comment": {
+      "label": "Ihr Kommentar",
+      "placeholder": "Beschreiben Sie Ihre Erfahrungen...",
+      "required": "Bitte geben Sie einen Kommentar ein.",
+      "hint": "Ihr Kommentar sollte klar und konstruktiv sein."
+    },
+    "rating": {
+      "label": "Ihre Bewertung",
+      "description": "Wählen Sie eine Bewertung von 1 bis 5 Sternen.",
+      "required": "Bitte wählen Sie eine Bewertung aus."
+    },
+    "requiredHint": "* Pflichtfelder",
+    "save": "Änderungen speichern",
+    "saving": "Wird gespeichert...",
+    "notification": {
+      "successTitle": "Änderung erfolgreich",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "loadError": "Ihre Bewertung konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
+      "successMessage": "Ihre Bewertung wurde erfolgreich aktualisiert.",
+      "errorMessage": "Beim Aktualisieren Ihrer Bewertung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
+      "close": "Schließen"
+    }
+  },
+  "reviewMaterial": {
+    "title": "Kommentare",
+    "subtitle": "Lesen Sie die Bewertungen und Rückmeldungen der Benutzer zu diesem Inhalt.",
+    "create": "Kommentar hinzufügen",
+    "empty": {
+      "title": "Noch keine Kommentare",
+      "description": "Seien Sie der Erste, der seine Meinung zu diesem Inhalt teilt."
+    },
+    "table": {
+      "comment": "Kommentar",
+      "rating": "Bewertung",
+      "user": "Benutzer",
+      "actions": "Aktionen"
+    },
+    "actions": {
+      "edit": "Bearbeiten",
+      "delete": "Löschen"
+    },
+    "pagination": {
+      "countOne": "Kommentar",
+      "countMany": "Kommentare"
+    },
+    "dialogs": {
+      "create": "Neuer Kommentar",
+      "edit": "Ihren Kommentar bearbeiten",
+      "delete": "Löschung bestätigen"
+    },
+    "errors": {
+      "load": "Beim Laden der Kommentare ist ein Fehler aufgetreten."
+    }
+  },
+  "user-delete": {
+    "title": "Konto löschen",
+    "description": "Sie sind dabei, Ihr Konto endgültig zu löschen. Diese Aktion ist unwiderruflich und führt zur Löschung aller mit Ihrem Profil verbundenen Daten.",
+    "warningTitle": "Achtung: endgültige Löschung",
+    "warningDescription": "Nach der Löschung Ihres Kontos können Sie nicht mehr auf Ihre Informationen zugreifen oder Ihre Daten wiederherstellen.",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "passwordToggle": "Passwort anzeigen oder ausblenden",
+    "deleteButton": "Mein Konto löschen",
+    "dialog": {
+      "title": "Löschung bestätigen",
+      "question": "Möchten Sie Ihr Konto wirklich löschen?",
+      "description": "Dieser Vorgang ist endgültig. Alle mit Ihrem Konto verbundenen Daten werden gelöscht.",
+      "cancel": "Abbrechen",
+      "confirm": "Löschung bestätigen"
+    },
+    "notification": {
+      "success": "Erfolg",
+      "error": "Fehler"
+    },
+    "messages": {
+      "identifyError": "Ihr Konto konnte nicht identifiziert werden. Bitte melden Sie sich erneut an.",
+      "validationError": "Bitte geben Sie eine gültige E-Mail-Adresse und Ihr Passwort ein.",
+      "deleteSuccess": "Ihr Konto wurde erfolgreich gelöscht.",
+      "deleteError": "Beim Löschen Ihres Kontos ist ein Fehler aufgetreten. Überprüfen Sie Ihre Angaben und versuchen Sie es erneut."
+    }
+  },
+  "user-edit": {
+    "name": "Nachname",
+    "firstName": "Vorname",
+    "email": "E-Mail-Adresse",
+    "pseudo": "Benutzername",
+    "birthdate": "Geburtsdatum",
+    "street": "Straße",
+    "city": "Stadt",
+    "zipCode": "Postleitzahl",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "notification": {
+      "label": "Profil bearbeiten",
+      "close": "Schließen"
+    },
+    "messages": {
+      "invalidForm": "Das Formular ist ungültig.",
+      "updateSuccess": "Ihr Profil wurde erfolgreich aktualisiert.",
+      "updateError": "Beim Aktualisieren Ihres Profils ist ein Fehler aufgetreten!",
+      "cancelSuccess": "Ihre Änderungen wurden abgebrochen."
+    }
+  },
+  "user-list": {
+    "title": "Benutzerverwaltung",
+    "description": "Benutzerrollen anzeigen und verwalten.",
+    "filters": {
+      "role": "Nach Rolle filtern",
+      "search": "Benutzer suchen",
+      "searchPlaceholder": "Namen eingeben..."
+    },
+    "sort": {
+      "name": "Nach Namen sortieren"
+    },
+    "table": {
+      "name": "Nachname",
+      "firstName": "Vorname",
+      "role": "Rolle",
+      "actions": "Aktionen",
+      "editRole": "Benutzerrolle bearbeiten",
+      "empty": "Keine Benutzer entsprechen Ihrer Suche."
+    },
+    "roles": {
+      "admin": "Administrator",
+      "moderator": "Moderator",
+      "member": "Mitglied"
+    },
+    "footer": {
+      "users": "Benutzer"
+    },
+    "dialog": {
+      "editRole": "Rolle bearbeiten von: {{name}}"
+    }
+  },
+  "user-password": {
+    "title": "Passwort ändern",
+    "description": "Ändern Sie Ihr Passwort, um Ihr Konto zu schützen.",
+    "email": "E-Mail-Adresse",
+    "newPassword": "Neues Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "passwordToggle": "Passwort anzeigen oder ausblenden",
+    "confirmPasswordToggle": "Passwortbestätigung anzeigen oder ausblenden",
+    "security": {
+      "title": "Sicherheitshinweis",
+      "description": "Verwenden Sie ein langes und einzigartiges Passwort, um die Sicherheit Ihres Kontos zu erhöhen."
+    },
+    "actions": {
+      "update": "Passwort ändern",
+      "cancel": "Abbrechen"
+    },
+    "notification": {
+      "success": "Erfolg",
+      "error": "Fehler"
+    },
+    "messages": {
+      "emptyForm": "Das Formular ist leer oder ungültig.",
+      "invalidEmail": "Ihre E-Mail-Adresse ist falsch.",
+      "passwordMismatch": "Die beiden Passwörter müssen übereinstimmen.",
+      "updateSuccess": "Ihr Passwort wurde erfolgreich aktualisiert.",
+      "updateError": "Beim Ändern Ihres Passworts ist ein Fehler aufgetreten.",
+      "cancelSuccess": "Die Passwortänderung wurde abgebrochen."
+    }
+  },
+  "userProfile": {
+    "title": "Kontoeinstellungen",
+    "description": "Verwalten Sie Ihre persönlichen Daten und die Sicherheitseinstellungen Ihres Kontos.",
+    "navigation": {
+      "ariaLabel": "Navigation der Kontoeinstellungen",
+      "editProfile": "Profil bearbeiten",
+      "password": "Passwort",
+      "deleteAccount": "Konto löschen",
+      "userList": "Benutzerliste"
+    }
+  },
+  "userRole": {
+    "title": "Rolle bearbeiten",
+    "description": "Verwalten Sie die Berechtigungen dieses Benutzers.",
+    "user": "Benutzer",
+    "form": {
+      "roleLabel": "Zuzuweisende Rolle",
+      "rolePlaceholder": "Rolle auswählen",
+      "roleRequired": "Bitte wählen Sie eine Rolle aus.",
+      "submit": "Änderungen speichern"
+    },
+    "notification": {
+      "successTitle": "Änderungen erfolgreich gespeichert",
+      "errorTitle": "Ein Fehler ist aufgetreten",
+      "close": "Schließen"
+    },
+    "messages": {
+      "updateSuccess": "Die Rolle von {{name}} wurde erfolgreich aktualisiert.",
+      "updateError": "Die Rolle konnte nicht aktualisiert werden. Bitte versuchen Sie es erneut."
+    },
+    "roles": {
+      "MEMBER": "Mitglied",
+      "MODERATOR": "Moderator"
+    }
+  },
+  "userFavorDetail": {
+    "pageSubtitle": "Details des Dienstes",
+    "headerDescription": "Hier finden Sie alle Informationen zu diesem Dienst.",
+    "generalInformation": "Allgemeine Informationen",
+    "generalDescription": "Merkmale dieses Dienstes.",
+    "description": "Beschreibung",
+    "hourlyRate": "Stundensatz",
+    "perHour": "€/Stunde",
+    "availability": "Verfügbarkeit",
+    "available": "Verfügbar",
+    "unavailable": "Nicht verfügbar",
+    "serviceOwner": "Dienstinhaber",
+    "owner": "Inhaber",
+    "photoGallery": "Fotogalerie",
+    "photo": "Foto",
+    "photos": "Fotos",
+    "associatedWithService": "mit diesem Dienst verknüpft.",
+    "associatedWithServicePlural": "mit diesem Dienst verknüpft.",
+    "servicePhotoAlt": "Foto des Dienstes {{name}}",
+    "noPhotoAvailable": "Für diesen Dienst sind keine Fotos verfügbar.",
+    "noServiceFound": "Kein Dienst gefunden",
+    "serviceNotAvailable": "Die Informationen zu diesem Dienst sind derzeit nicht verfügbar."
+  },
+  "userFavorUser": {
+    "pageEyebrow": "VERWALTUNG IHRER DIENSTLEISTUNGEN",
+    "title": "Meine Dienstleistungen",
+    "pageDescription": "Finden und verwalten Sie ganz einfach alle Dienstleistungen, die Sie anbieten.",
+    "requestService": "Dienstleistung anfragen",
+    "emptyTitle": "Keine Dienstleistungen registriert",
+    "emptyDescription": "Sie haben noch keine Dienstleistungen registriert. Stellen Sie Ihre erste Anfrage, um zu beginnen.",
+    "requestFirstService": "Meine erste Dienstleistung anfragen",
+    "registeredServices": "Registrierte Dienstleistungen",
+    "available": "Verfügbar",
+    "unavailable": "Nicht verfügbar",
+    "sectionTitle": "Meine Dienstleistungen",
+    "sectionDescription": "Sehen und verwalten Sie Ihre Dienstleistungen.",
+    "searchPlaceholder": "Dienstleistung suchen...",
+    "searchAriaLabel": "Dienstleistung nach Namen suchen",
+    "clearSearch": "Suche löschen",
+    "image": "Bild",
+    "serviceName": "Name der Dienstleistung",
+    "hourlyRate": "Stundensatz",
+    "perHour": "/ Stunde",
+    "availability": "Verfügbarkeit",
+    "actions": "Aktionen",
+    "viewService": "Dienstleistung ansehen",
+    "editService": "Dienstleistung bearbeiten",
+    "deleteService": "Dienstleistung löschen",
+    "view": "Ansehen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "noSearchResult": "Keine Dienstleistungen entsprechen Ihrer Suche.",
+    "fetchError": "Ihre Dienstleistungen konnten nicht abgerufen werden."
+  },
+  "USER_MATERIAL_DETAIL": {
+    "SUBTITLE": "Details zu Ihrem Gerät",
+    "HEADER_DESCRIPTION": "Hier finden Sie alle Informationen zu diesem Gerät.",
+    "GENERAL_INFORMATION": "Allgemeine Informationen",
+    "GENERAL_DESCRIPTION": "Die Eigenschaften dieses Geräts.",
+    "DESCRIPTION": "Beschreibung",
+    "HOURLY_RATE": "Stundensatz",
+    "PER_HOUR": "€/Stunde",
+    "AVAILABILITY": "Verfügbarkeit",
+    "AVAILABLE": "Verfügbar",
+    "UNAVAILABLE": "Nicht verfügbar",
+    "MATERIAL_STATE": "Zustand des Geräts",
+    "OWNER": "Gerätebesitzer",
+    "OWNER_ROLE": "Besitzer",
+    "PHOTO_GALLERY": "Fotogalerie",
+    "PHOTO_COUNT": "{{count}} Foto(s) zu diesem Gerät.",
+    "MATERIAL_PHOTO_ALT": "Foto des Geräts {{name}}",
+    "NO_PHOTOS": "Für dieses Gerät sind keine Fotos verfügbar.",
+    "NOT_FOUND_TITLE": "Kein Gerät gefunden",
+    "NOT_FOUND_DESCRIPTION": "Die Informationen zu diesem Gerät sind derzeit nicht verfügbar."
+  },
+  "USER_MATERIAL_USER": {
+    "PAGE_EYEBROW": "VERWALTUNG IHRER AUSRÜSTUNG",
+    "TITLE": "Meine Ausrüstung",
+    "PAGE_DESCRIPTION": "Finden und verwalten Sie ganz einfach Ihre gesamte Ausrüstung.",
+    "ADD_MATERIAL": "Ausrüstung hinzufügen",
+    "EMPTY_TITLE": "Keine Ausrüstung registriert",
+    "EMPTY_DESCRIPTION": "Sie haben noch keine Ausrüstung hinzugefügt. Beginnen Sie jetzt mit dem Aufbau Ihres Inventars.",
+    "ADD_FIRST_MATERIAL": "Meine erste Ausrüstung hinzufügen",
+    "REGISTERED_MATERIALS": "Registrierte Ausrüstung",
+    "AVAILABLE": "Verfügbar",
+    "UNAVAILABLE": "Nicht verfügbar",
+    "INVENTORY_TITLE": "Mein Inventar",
+    "INVENTORY_DESCRIPTION": "Sehen und verwalten Sie Ihre Ausrüstung.",
+    "SEARCH_PLACEHOLDER": "Ausrüstung suchen...",
+    "SEARCH_ARIA_LABEL": "Ausrüstung nach Namen suchen",
+    "CLEAR_SEARCH": "Suche löschen",
+    "IMAGE": "Bild",
+    "MATERIAL_NAME": "Name der Ausrüstung",
+    "HOURLY_RATE": "Stundensatz",
+    "PER_HOUR": "/ Stunde",
+    "AVAILABILITY": "Verfügbarkeit",
+    "ACTIONS": "Aktionen",
+    "VIEW_MATERIAL": "Ausrüstung ansehen",
+    "EDIT_MATERIAL": "Ausrüstung bearbeiten",
+    "DELETE_MATERIAL": "Ausrüstung löschen",
+    "RETURN_MATERIAL": "Ausrüstung zurückgeben",
+    "NO_SEARCH_RESULTS": "Keine Ausrüstung entspricht Ihrer Suche.",
+    "VIEW": "Ansehen",
+    "EDIT": "Bearbeiten",
+    "RETURN": "Zurückgeben",
+    "DELETE": "Löschen",
+    "LOAD_ERROR": "Ihre Ausrüstung konnte nicht abgerufen werden."
+  },
+  "states": {
+    "STATE": "État",
+    "GOOD_STATE": "Guter Zustand",
+    "BAD_STATE": "Schlechter Zustand",
+    "DAMAGED_STATE": "Beschädigt"
+  },
+  "paymentSuccess": {
+    "badge": "ZAHLUNG BESTÄTIGT",
+    "title": "Herzlichen Glückwunsch!",
+    "subtitle": "Ihre Zahlung wurde erfolgreich abgeschlossen.",
+    "description": "Ihre Transaktion wurde erfolgreich verarbeitet. Sie können jetzt Ihre Rechnung herunterladen oder zu Ihrem Dashboard zurückkehren.",
+    "transactionStatus": "Transaktionsstatus",
+    "paymentValidated": "Zahlung bestätigt",
+    "success": "Erfolgreich",
+    "downloading": "Wird heruntergeladen...",
+    "downloadInvoice": "Meine Rechnung herunterladen",
+    "backToDashboard": "Zurück zum Dashboard",
+    "thankYou": "Vielen Dank für Ihr Vertrauen.",
+    "team": "Das RentServe-Team"
+  },
+  "earn": {
+    "title": "Meine monatlichen Einnahmen",
+    "description": "Verfolgen Sie Ihre Einnahmen und Ihr monatliches Ziel.",
+    "card": {
+      "title": "Kontostand dieses Monats",
+      "description": "Fortschritt in Richtung Ihres monatlichen Limits"
+    },
+    "chart": {
+      "earned": "Erhaltene Einnahmen",
+      "outOf": "von"
+    },
+    "progress": {
+      "title": "Monatlicher Fortschritt",
+      "ariaLabel": "Fortschritt der monatlichen Einnahmen"
+    },
+    "statistics": {
+      "earned": "Erhaltene Einnahmen",
+      "remaining": "Noch ausstehende Einnahmen"
+    },
+    "privacy": {
+      "hideAmounts": "Beträge ausblenden"
+    }
+  }
+}

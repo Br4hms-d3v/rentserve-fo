@@ -9,10 +9,11 @@ import { ActivatedRoute } from '@angular/router';
 import { ThemeService } from '../../../../core/services/ThemeService';
 import { UserFavorService } from '../../../userFavor/service/user-favor-service';
 import { UserFavorDetailModel } from '../../../userFavor/model/user-favor-detail';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-favor-detail',
-  imports: [],
+  imports: [TranslocoPipe],
   templateUrl: './user-favor-detail.html',
   styleUrl: './user-favor-detail.less',
   changeDetection: ChangeDetectionStrategy.OnPush,

@@ -1,0 +1,1567 @@
+{
+  "header": {
+    "language": "Taal kiezen",
+    "theme": {
+      "dark": "Donker thema",
+      "light": "Licht thema",
+      "enableDark": "Donker thema inschakelen",
+      "enableLight": "Licht thema inschakelen"
+    }
+  },
+  "nav": {
+    "home": "RentServe — Home",
+    "mainNavigation": "Hoofdnavigatie",
+    "materials": "Materiaal",
+    "services": "Diensten",
+    "cart": "Winkelmand",
+    "login": "Inloggen",
+    "account": {
+      "title": "Mijn account",
+      "open": "Menu van {{name}} openen",
+      "welcome": "Welkom, {{name}}",
+      "close": "Menu sluiten",
+      "menu": "Gebruikersmenu",
+      "profile": "Mijn profiel",
+      "myTools": "Mijn materiaal",
+      "myServices": "Mijn diensten",
+      "balance": "Mijn saldo",
+      "logout": "Uitloggen"
+    }
+  },
+  "footer": {
+    "home": "Home",
+    "brandDescription": "Een platform dat ontworpen is om uw dagelijks leven eenvoudiger te maken dankzij een intuïtieve, efficiënte en veilige ervaring.",
+    "navigation": "Navigatie",
+    "about": "Over ons",
+    "contact": "Contacteer ons",
+    "helpCenter": "Helpcentrum",
+    "legalInformation": "Juridische informatie",
+    "legalNotice": "Wettelijke vermeldingen",
+    "privacyPolicy": "Privacybeleid",
+    "cookieManagement": "Cookiebeheer",
+    "terms": "Algemene voorwaarden",
+    "contactDetails": "Contactgegevens",
+    "company": "Onderneming",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "companyNumber": "Ondernemingsnummer (KBO)",
+    "vatNumber": "Btw-nummer",
+    "socialNetworks": "Sociale netwerken",
+    "followUs": "Volg ons",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "copyright": "Alle rechten voorbehouden.",
+    "accessibility": "Toegankelijkheid",
+    "backToTop": "Terug naar boven",
+    "backToTopAriaLabel": "Terug naar de bovenkant van de pagina",
+    "secondaryNavigation": "Secundaire navigatie",
+    "legalNavigation": "Juridische informatie",
+    "complementaryNavigation": "Aanvullende links",
+    "homeAriaLabel": "Home"
+  },
+  "login": {
+    "brandSubtitle": "Fijn u weer te zien!",
+    "title": "Inloggen",
+    "description": "Log in op uw RentServe-account om verder te gaan.",
+    "username": "Gebruikersnaam",
+    "usernamePlaceholder": "Uw gebruikersnaam",
+    "usernameRequired": "Voer uw gebruikersnaam in.",
+    "usernameMinLength": "Uw gebruikersnaam moet minstens 3 tekens bevatten.",
+    "usernameMaxLength": "Uw gebruikersnaam mag niet langer zijn dan 100 tekens.",
+    "password": "Wachtwoord",
+    "passwordPlaceholder": "Uw wachtwoord",
+    "passwordRequired": "Voer uw wachtwoord in.",
+    "showPassword": "Wachtwoord tonen",
+    "hidePassword": "Wachtwoord verbergen",
+    "submit": "Inloggen",
+    "notification": {
+      "errorTitle": "Inloggen mislukt",
+      "errorMessage": "De gebruikersnaam of het wachtwoord is onjuist.",
+      "successTitle": "Inloggen geslaagd",
+      "successMessage": "U bent nu ingelogd.",
+      "close": "Sluiten"
+    }
+  },
+  "register": {
+    "title": "Account aanmaken",
+    "description": "Word lid van RentServe om materiaal te huren en diensten bij jou in de buurt te ontdekken.",
+
+    "fields": {
+      "name": {
+        "label": "Achternaam",
+        "placeholder": "Je achternaam",
+        "required": "Vul je achternaam in."
+      },
+      "firstName": {
+        "label": "Voornaam",
+        "placeholder": "Je voornaam",
+        "required": "Vul je voornaam in."
+      },
+      "email": {
+        "label": "E-mailadres",
+        "placeholder": "voorbeeld@domein.be",
+        "required": "Vul je e-mailadres in.",
+        "invalid": "Vul een geldig e-mailadres in."
+      },
+      "pseudo": {
+        "label": "Gebruikersnaam",
+        "placeholder": "Kies een gebruikersnaam",
+        "required": "Kies een gebruikersnaam.",
+        "minlength": "De gebruikersnaam moet minstens 3 tekens bevatten.",
+        "maxlength": "De gebruikersnaam mag maximaal 100 tekens bevatten."
+      },
+      "password": {
+        "label": "Wachtwoord",
+        "placeholder": "Kies een wachtwoord",
+        "required": "Vul een wachtwoord in.",
+        "show": "Wachtwoord tonen",
+        "hide": "Wachtwoord verbergen"
+      },
+      "birthdate": {
+        "label": "Geboortedatum",
+        "required": "Selecteer je geboortedatum."
+      },
+      "street": {
+        "label": "Straat en huisnummer",
+        "placeholder": "Bijv.: Stationsstraat, 12",
+        "required": "Vul je straat en huisnummer in."
+      },
+      "city": {
+        "label": "Stad",
+        "placeholder": "Je stad",
+        "required": "Vul je stad in."
+      },
+      "zipCode": {
+        "label": "Postcode",
+        "placeholder": "Bijv.: 5000",
+        "required": "Vul je postcode in."
+      }
+    },
+
+    "requiredNote": "Alle velden zijn verplicht.",
+    "submit": "Mijn account aanmaken",
+
+    "notification": {
+      "success": "Registratie geslaagd",
+      "error": "Registratie mislukt",
+      "successMessage": "Controleer je e-mail om je account te activeren.",
+      "errorMessage": "Er is een fout opgetreden tijdens de registratie. Probeer het opnieuw.",
+      "close": "Sluiten"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Delen voor iedereen",
+      "title": "Het juiste materiaal,",
+      "highlight": "op het juiste moment.",
+      "description": "Heb je gereedschap nodig voor een project of materiaal dat je zelden gebruikt? Met RentServe kun je materiaal huren van andere particulieren of je eigen materiaal te huur aanbieden om extra inkomsten te genereren.",
+      "descriptionSecondary": "Bespaar geld, deel en benut je materiaal optimaal en stimuleer tegelijkertijd de onderlinge hulp binnen je gemeenschap.",
+      "benefits": {
+        "savings": "Bespaar geld",
+        "trust": "Deel met vertrouwen",
+        "income": "Genereer extra inkomsten"
+      },
+      "community": {
+        "title": "Een gemeenschap gebaseerd op wederzijdse hulp",
+        "description": "Geef je materiaal een tweede leven en draag bij aan duurzamer consumeren."
+      }
+    },
+    "registration": {
+      "eyebrow": "Welkom bij RentServe",
+      "title": "Word lid van de gemeenschap",
+      "description": "Maak je account aan om materiaal te huren of zelf aan te bieden."
+    },
+    "benefits": {
+      "eyebrow": "Hoe werkt het?",
+      "title": "Delen waar",
+      "highlight": "iedereen voordeel bij heeft.",
+      "description": "Of je nu materiaal wilt huren of je eigen materiaal rendabel wilt maken, RentServe vereenvoudigt het uitwisselen tussen particulieren.",
+      "items": {
+        "equipment": {
+          "alt": "Illustratie van gereedschap en materiaal",
+          "title": "Vind het materiaal dat je nodig hebt",
+          "description": "Huur het gereedschap en materiaal dat je nodig hebt voor je projecten zonder alles zelf te hoeven kopen."
+        },
+        "sharing": {
+          "alt": "Illustratie van wederzijdse hulp en delen",
+          "title": "Deel met je gemeenschap",
+          "description": "Stel je materiaal beschikbaar aan andere particulieren en draag bij aan een lokale gemeenschap waarin mensen elkaar helpen."
+        },
+        "income": {
+          "alt": "Illustratie van inkomsten uit verhuur",
+          "title": "Haal meer uit je materiaal",
+          "description": "Verhuur materiaal dat je weinig gebruikt en genereer extra inkomsten terwijl je de levensduur ervan verlengt."
+        }
+      }
+    },
+    "sharing": {
+      "eyebrow": "Een andere manier van consumeren",
+      "title": "Minder kopen,",
+      "highlight": "meer delen.",
+      "description": "Eén apparaat kan door meerdere mensen worden gebruikt. Laten we samen van delen een eenvoudige en nuttige gewoonte maken."
+    }
+  },
+  "dashboard": {
+    "title": "Welkom bij RentServe",
+    "description": "Ontdek materiaal dat te huur is en beschikbare diensten bij jou in de buurt.",
+    "categories": {
+      "ariaLabel": "Beschikbare categorieën"
+    }
+  },
+  "categoryDelete": {
+    "title": "Verwijdering bevestigen",
+    "defaultMessage": "Weet u zeker dat u deze categorie wilt verwijderen?",
+    "irreversible": "Deze actie kan niet ongedaan worden gemaakt.",
+    "cancel": "Annuleren",
+    "delete": "Verwijderen",
+    "close": "Sluiten",
+    "notification": {
+      "success": "Succesvol verwijderd",
+      "error": "Verwijderen mislukt"
+    },
+    "messages": {
+      "success": "De categorie is succesvol verwijderd.",
+      "error": "De categorie kan niet worden verwijderd. Probeer het opnieuw."
+    },
+    "customMessages": {
+      "deleteCategory": "Weet u zeker dat u deze categorie wilt verwijderen?",
+      "deleteCategoryWarning": "Let op! U staat op het punt deze categorie definitief te verwijderen."
+    }
+  },
+  "categoryMaterial": {
+    "search": {
+      "label": "Categorie zoeken",
+      "placeholder": "Bijv.: boormachine, tuinieren..."
+    },
+    "table": {
+      "number": "Nr.",
+      "category": "Categorie",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "empty": "Geen categorieën gevonden.",
+      "ariaLabel": "Lijst met materiaalcategorieën"
+    },
+    "actions": {
+      "view": "Materiaal in de categorie {{name}} bekijken",
+      "edit": "Categorie {{name}} bewerken",
+      "delete": "Categorie {{name}} verwijderen"
+    },
+    "dialog": {
+      "title": "Bevestiging van verwijdering",
+      "message": "Weet u zeker dat u deze categorie wilt verwijderen?"
+    },
+    "errors": {
+      "emptyList": "De lijst is leeg",
+      "load": "Fout bij het laden van de categorieën"
+    }
+  },
+  "categoryMaterialEdit": {
+    "title": "Categorie bewerken",
+    "description": "Bewerk hieronder de gegevens van de categorie.",
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "editCategory": "Categorie bewerken"
+    },
+    "form": {
+      "title": "Algemene informatie",
+      "requiredInfo": "Velden met een sterretje zijn verplicht.",
+      "categoryName": "Categorienaam *",
+      "placeholder": "Bijv.: Computerapparatuur",
+      "help": "Kies een duidelijke en gemakkelijk herkenbare naam.",
+      "requiredError": "De categorienaam is verplicht.",
+      "maxLengthError": "De categorienaam mag niet langer zijn dan 100 tekens.",
+      "cancel": "Annuleren",
+      "submit": "Wijzigingen opslaan"
+    },
+    "notification": {
+      "success": "Wijziging geslaagd",
+      "error": "Er is een fout opgetreden",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "success": "De categorie is succesvol gewijzigd.",
+      "getError": "De categoriegegevens kunnen niet worden opgehaald.",
+      "requiredError": "Vul de categorienaam in.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van de categorie."
+    }
+  },
+  "categoryFavor": {
+    "search": {
+      "label": "Categorie zoeken",
+      "placeholder": "Bijv.: tuinieren, schoonmaken..."
+    },
+    "table": {
+      "number": "Nr.",
+      "category": "Categorie",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "empty": "Geen categorieën gevonden.",
+      "ariaLabel": "Lijst met dienstencategorieën"
+    },
+    "actions": {
+      "view": "Diensten in de categorie {{name}} bekijken",
+      "edit": "Categorie {{name}} bewerken",
+      "delete": "Categorie {{name}} verwijderen"
+    },
+    "dialog": {
+      "title": "Bevestiging van verwijdering",
+      "message": "Weet u zeker dat u deze categorie wilt verwijderen?"
+    },
+    "errors": {
+      "load": "Fout bij het laden van de dienstencategorieën"
+    }
+  },
+  "categoryFavorEdit": {
+    "title": "Categorie bewerken",
+    "description": "Bewerk hieronder de gegevens van de categorie.",
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "editCategory": "Categorie bewerken"
+    },
+    "form": {
+      "title": "Algemene informatie",
+      "requiredInfo": "Velden met een sterretje zijn verplicht.",
+      "categoryName": "Categorienaam *",
+      "placeholder": "Bijv.: Accessoires",
+      "help": "Kies een duidelijke en gemakkelijk herkenbare naam.",
+      "requiredError": "De categorienaam is verplicht.",
+      "maxLengthError": "De categorienaam mag niet langer zijn dan 100 tekens.",
+      "cancel": "Annuleren",
+      "submit": "Wijzigingen opslaan"
+    },
+    "notification": {
+      "success": "Wijziging geslaagd",
+      "error": "Er is een fout opgetreden",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "success": "De categorie is succesvol gewijzigd.",
+      "getError": "De categoriegegevens kunnen niet worden opgehaald.",
+      "requiredError": "Vul de categorienaam in.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van de categorie."
+    }
+  },
+  "materialList": {
+    "breadcrumb": {
+      "home": "Home",
+      "materials": "Materialen"
+    },
+    "header": {
+      "title": "Materialenlijst",
+      "description": "Bekijk en beheer de beschikbare materiaalcategorieën."
+    },
+    "search": {
+      "label": "Zoek een materiaal",
+      "placeholder": "Bijv.: Computer, monitor...",
+      "ariaLabel": "Zoek een materiaal"
+    },
+    "sort": {
+      "label": "Sorteren op naam",
+      "ascending": "Sorteren op naam in oplopende volgorde",
+      "descending": "Sorteren op naam in aflopende volgorde"
+    },
+    "create": "Materiaal aanmaken",
+    "error": {
+      "load": "Er is een fout opgetreden bij het laden van de materialen."
+    },
+    "empty": {
+      "title": "Geen materialen gevonden",
+      "search": "Er komen geen materialen overeen met je zoekopdracht. Probeer een andere term of maak een materiaal aan.",
+      "noData": "Er zijn momenteel geen materialen beschikbaar."
+    },
+    "results": {
+      "singular": "materiaal",
+      "plural": "materialen"
+    },
+    "actions": {
+      "title": "Materiaalacties",
+      "ariaLabel": "Materiaalacties openen",
+      "details": "Details bekijken",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "view": "Bekijken",
+      "viewAriaLabel": "Materialen bekijken: {{name}}"
+    },
+    "pagination": {
+      "ariaLabel": "Paginering van materialen"
+    }
+  },
+  "materialById": {
+    "catalogue": "CATALOGUS",
+    "title": "Materiaaldetails",
+    "category": "CATEGORIE",
+    "material": "MATERIAAL",
+    "availability": "BESCHIKBAARHEID",
+    "available": "Beschikbaar",
+    "unavailable": "Niet beschikbaar",
+    "loading": "Materiaalinformatie wordt geladen..."
+  },
+  "materialEdit": {
+    "page": {
+      "eyebrow": "VOORRAADBEHEER",
+      "title": "Materiaal wijzigen",
+      "description": "Wijzig de gegevens van uw materiaal en beheer de beschikbaarheid."
+    },
+    "breadcrumb": {
+      "home": "Startpagina",
+      "materials": "Materialenlijst",
+      "edit": "Materiaal wijzigen"
+    },
+    "card": {
+      "title": "Materiaalgegevens",
+      "description": "Vul de onderstaande gegevens in."
+    },
+    "category": {
+      "label": "Categorie",
+      "placeholder": "Selecteer een categorie",
+      "hint": "Selecteer de categorie waartoe dit materiaal behoort.",
+      "empty": "Geen categorie gevonden."
+    },
+    "name": {
+      "label": "Materiaalnaam",
+      "placeholder": "Bijv.: Laptop",
+      "hint": "Geef een duidelijke naam om het materiaal te identificeren."
+    },
+    "availability": {
+      "title": "Materiaal beschikbaar",
+      "description": "Sta gebruikers toe dit materiaal te bekijken."
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "save": "Wijzigingen opslaan"
+    },
+    "notification": {
+      "success": "Succes",
+      "error": "Fout",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "required": "Vul alle verplichte velden correct in.",
+      "success": "De wijzigingen zijn succesvol opgeslagen.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van het materiaal.",
+      "categoryError": "Er is een fout opgetreden bij het laden van de categorieën."
+    }
+  },
+  "materialDelete": {
+    "title": "Materiaal verwijderen",
+    "description": "Beheer uw inventaris eenvoudig.",
+    "confirmationTitle": "Verwijdering bevestigen",
+    "confirmationDescription": "Weet u zeker dat u dit materiaal definitief uit uw inventaris wilt verwijderen?",
+    "informationLabel": "TE VERWIJDEREN MATERIAAL",
+    "loading": "Laden...",
+    "warning": "Deze actie is onomkeerbaar. Verwijderd materiaal kan niet worden hersteld.",
+    "actions": {
+      "back": "Terug",
+      "delete": "Verwijderen",
+      "close": "Sluiten"
+    },
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "materials": "Materialenlijst",
+      "delete": "Materiaal verwijderen"
+    },
+    "notifications": {
+      "successTitle": "Bewerking geslaagd",
+      "errorTitle": "Fout",
+      "invalidId": "Ongeldig materiaal-ID.",
+      "getError": "Kan de materiaalgegevens niet ophalen.",
+      "deleteSuccess": "Het materiaal is succesvol verwijderd.",
+      "deleteError": "Er is een fout opgetreden bij het verwijderen van het materiaal."
+    }
+  },
+  "materialCreate": {
+    "title": "Nieuw materiaal",
+    "description": "Voeg nieuw materiaal toe aan uw inventaris door de onderstaande gegevens in te vullen.",
+
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "materials": "Materialenlijst",
+      "create": "Materiaal aanmaken"
+    },
+
+    "form": {
+      "title": "Materiaalgegevens",
+      "requiredInfo": "Velden met een sterretje zijn verplicht."
+    },
+
+    "fields": {
+      "category": "Categorie",
+      "name": "Naam van het materiaal",
+      "available": "Dit materiaal openbaar maken",
+      "availableDescription": "Gebruikers toestaan dit materiaal te bekijken."
+    },
+
+    "placeholders": {
+      "category": "Selecteer een categorie",
+      "name": "Bijv.: Laptop"
+    },
+
+    "emptyCategory": "Geen categorie gevonden.",
+
+    "validation": {
+      "category": "Selecteer een categorie.",
+      "name": "Voer de naam van het materiaal in."
+    },
+
+    "actions": {
+      "reset": "Opnieuw instellen",
+      "save": "Materiaal opslaan",
+      "close": "Sluiten"
+    },
+
+    "notifications": {
+      "successTitle": "Bewerking geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "success": "Het materiaal is succesvol opgeslagen.",
+      "error": "Er is een fout opgetreden bij het opslaan van het materiaal."
+    },
+
+    "errors": {
+      "categories": "De categorielijst kan niet worden opgehaald."
+    }
+  },
+  "userMaterialList": {
+    "title": "Beschikbaar materiaal",
+    "description": "Ontdek het materiaal dat te huur wordt aangeboden.",
+    "materialCount": "item(s)",
+    "imageAlt": "Foto van materiaal {{id}}",
+    "rentalPrice": "Huurprijs",
+    "perHour": "€ / uur",
+    "detail": "Details",
+    "rent": "Huren",
+    "emptyTitle": "Geen materiaal beschikbaar",
+    "emptyDescription": "Er is momenteel geen materiaal beschikbaar in deze categorie.",
+    "loadingError": "Het materiaal kan niet worden geladen. Probeer het opnieuw.",
+    "breadcrumbs": {
+      "home": "Home",
+      "materials": "Materiaal",
+      "availableMaterials": "Beschikbaar materiaal"
+    }
+  },
+  "userMaterialDetail": {
+    "eyebrow": "MATERIAAL TE HUUR",
+    "subtitle": "Ontdek de kenmerken en huurvoorwaarden van dit materiaal.",
+    "availability": {
+      "available": "Beschikbaar",
+      "unavailable": "Niet beschikbaar"
+    },
+    "information": "INFORMATIE",
+    "about": "Over het materiaal",
+    "description": "Beschrijving",
+    "noDescription": "Geen beschrijving beschikbaar.",
+    "rentalPrice": "Huurprijs",
+    "priceUnit": "€/uur",
+    "state": "Staat van het materiaal",
+    "notSpecified": "Niet opgegeven",
+    "owner": "Eigenaar",
+    "photographs": "FOTO'S",
+    "gallery": "Materiaalgalerij",
+    "photoCount": {
+      "one": "{{ count }} foto",
+      "other": "{{ count }} foto's"
+    },
+    "imageAlt": "Foto van {{ name }}",
+    "emptyGallery": {
+      "title": "Geen foto's beschikbaar",
+      "description": "Er zijn geen foto's toegevoegd voor dit materiaal."
+    },
+    "notFound": {
+      "title": "Materiaal niet gevonden",
+      "description": "De informatie over dit materiaal is niet beschikbaar."
+    }
+  },
+  "userMaterialCreate": {
+    "title": "Mijn materiaal toevoegen",
+    "description": "Voeg materiaal toe aan uw inventaris en stel de kenmerken ervan in.",
+    "sections": {
+      "general": {
+        "title": "Algemene informatie",
+        "description": "Identificeer het materiaal dat u wilt toevoegen."
+      },
+      "characteristics": {
+        "title": "Materiaalkenmerken",
+        "description": "Stel de staat, prijs en beschikbaarheid in."
+      },
+      "pictures": {
+        "title": "Foto's van het materiaal",
+        "description": "Voeg afbeeldingen toe om uw materiaal te presenteren."
+      }
+    },
+    "fields": {
+      "material": "Naam van het materiaal *",
+      "materialPlaceholder": "Zoek of selecteer materiaal",
+      "noMaterial": "Geen materiaal gevonden.",
+      "description": "Beschrijving *",
+      "descriptionPlaceholder": "Beschrijf uw materiaal, de kenmerken of de gebruiksvoorwaarden...",
+      "descriptionHint": "Voeg een duidelijke beschrijving toe zodat gebruikers uw materiaal beter begrijpen.",
+      "state": "Staat van het materiaal *",
+      "statePlaceholder": "Selecteer een staat",
+      "price": "Prijs per uur *",
+      "priceHint": "Uurtarief voor verhuur.",
+      "availability": "Beschikbaarheid",
+      "availabilityDescription": "Verhuur toestaan",
+      "available": "Beschikbaar",
+      "unavailable": "Niet beschikbaar"
+    },
+    "pictures": {
+      "title": "Foto's toevoegen",
+      "description": "Selecteer maximaal 6 afbeeldingen in een formaat dat door uw browser wordt ondersteund.",
+      "maxFiles": "U kunt maximaal {{ max }} afbeeldingen toevoegen."
+    },
+    "required": "* Verplichte velden",
+    "buttons": {
+      "back": "Terug",
+      "reset": "Opnieuw instellen",
+      "submit": "Materiaal toevoegen"
+    },
+    "notifications": {
+      "success": "Succes",
+      "error": "Fout",
+      "materialsLoadError": "De materiaallijst kan niet worden opgehaald.",
+      "requiredFields": "Vul alle verplichte velden in.",
+      "selectMaterial": "Selecteer materiaal uit de lijst.",
+      "createSuccess": "Uw materiaal is succesvol toegevoegd.",
+      "createError": "Er is een fout opgetreden bij het aanmaken van het materiaal."
+    },
+    "validation": {
+      "required": "Dit veld is verplicht.",
+      "min": "De minimaal toegestane waarde is {{ min }}.",
+      "maxLength": "U kunt maximaal {{ max }} afbeeldingen toevoegen."
+    }
+  },
+  "userMaterialDelete": {
+    "title": "Mijn materiaal verwijderen",
+    "subtitle": "U staat op het punt dit materiaal definitief te verwijderen.",
+    "warning": {
+      "title": "Voordat u verdergaat",
+      "description": "Controleer of u de eigenaar bent van dit materiaal en of de bijbehorende informatie correct is."
+    },
+    "information": {
+      "paragraph1": "Zodra de verwijdering is bevestigd, wordt uw materiaal uit uw RentServe-account verwijderd en is het niet langer beschikbaar voor verhuur op het platform.",
+      "paragraph2": "Deze actie is definitief en kan niet ongedaan worden gemaakt."
+    },
+    "thankYou": "Bedankt dat u uw materiaal hebt gedeeld en hebt bijgedragen aan de RentServe-community. Dankzij uw deelname kan iedereen gemakkelijk materiaal van andere gebruikers ontdekken en huren.",
+    "actions": {
+      "back": "Terug",
+      "delete": "Definitief verwijderen",
+      "deleting": "Bezig met verwijderen...",
+      "close": "Sluiten"
+    },
+    "notification": {
+      "successTitle": "Verwijderen geslaagd",
+      "errorTitle": "Fout bij het verwijderen",
+      "successMessage": "Uw materiaal is succesvol verwijderd.",
+      "errorMessage": "Er is een fout opgetreden bij het verwijderen van uw materiaal. Probeer het opnieuw."
+    }
+  },
+  "userMaterialEdit": {
+    "title": "Mijn materiaal bewerken",
+    "description": "Wijzig de informatie en instellingen van uw materiaal.",
+    "form": {
+      "title": "Materiaalinformatie",
+      "requiredInfo": "Alle velden die als verplicht zijn aangeduid, moeten worden ingevuld."
+    },
+    "fields": {
+      "materialName": {
+        "label": "Naam van het materiaal",
+        "placeholder": "Bijv.: Elektrische boormachine",
+        "empty": "Geen materiaal gevonden.",
+        "required": "Vul de naam van het materiaal in."
+      },
+      "state": {
+        "label": "Staat van het materiaal",
+        "placeholder": "Bijv.: Goede staat"
+      },
+      "price": {
+        "label": "Huurprijs per uur",
+        "hint": "Geef de huurprijs voor één uur op."
+      },
+      "availability": {
+        "title": "Beschikbaarheid van het materiaal",
+        "description": "Sta verhuur van dit materiaal toe of blokkeer deze.",
+        "available": "Beschikbaar",
+        "unavailable": "Niet beschikbaar"
+      },
+      "description": {
+        "label": "Beschrijving",
+        "placeholder": "Beschrijf uw materiaal, de kenmerken en de gebruiksvoorwaarden...",
+        "hint": "Voeg een duidelijke beschrijving toe om toekomstige huurders te informeren."
+      }
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "save": "Wijzigingen opslaan"
+    },
+    "footer": "Controleer de informatie voordat u uw wijzigingen opslaat.",
+    "validation": {
+      "invalidId": "Ongeldige materiaal-ID.",
+      "requiredFields": "Controleer de ingevulde gegevens."
+    },
+    "notification": {
+      "successTitle": "Wijziging geslaagd",
+      "errorTitle": "Waarschuwing",
+      "successMessage": "Uw wijzigingen zijn succesvol opgeslagen.",
+      "errorMessage": "Er is een fout opgetreden bij het wijzigen van het materiaal.",
+      "loadError": "De materiaalgegevens kunnen niet worden opgehaald."
+    }
+  },
+  "userMaterialReturn": {
+    "title": "Materiaal retourneren",
+    "description": "Vul de informatie in over het retourneren van het materiaal dat aan u ter beschikking is gesteld.",
+    "verification": {
+      "title": "Controles vóór bevestiging",
+      "description": "Controleer voordat u de retour registreert of de volgende punten zijn nagekeken.",
+      "complete": {
+        "title": "Compleet materiaal",
+        "description": "Controleer of alle onderdelen en accessoires die bij het materiaal zijn geleverd aanwezig zijn."
+      },
+      "condition": {
+        "title": "Staat van het materiaal",
+        "description": "Controleer of het materiaal geen schade of tekenen van slijtage vertoont."
+      },
+      "documents": {
+        "title": "Complete documenten",
+        "description": "Controleer of alle benodigde documenten aanwezig en correct ingevuld zijn."
+      },
+      "warning": "Meld eventuele afwijkingen voordat u de retour van het materiaal bevestigt."
+    },
+    "form": {
+      "title": "Retourinformatie",
+      "description": "Vul onderstaande informatie in om de retour van het materiaal af te ronden.",
+      "required": "Verplichte velden"
+    },
+    "fields": {
+      "availability": {
+        "label": "Beschikbaarheid van het materiaal",
+        "available": "Beschikbaar",
+        "unavailable": "Niet beschikbaar",
+        "hint": "Geef aan of het materiaal opnieuw gebruikt kan worden."
+      },
+      "state": {
+        "label": "Staat van het materiaal",
+        "placeholder": "Selecteer een staat",
+        "required": "Selecteer de staat van het materiaal."
+      }
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "save": "Retour registreren",
+      "close": "Sluiten"
+    },
+    "validation": {
+      "requiredFields": "Vul alle verplichte velden in.",
+      "invalidId": "Het betreffende materiaal kan niet worden geïdentificeerd."
+    },
+    "notification": {
+      "title": "Materiaal retourneren",
+      "success": "De retour van het materiaal is succesvol geregistreerd.",
+      "error": "Er is een fout opgetreden bij het bijwerken van het materiaal. Probeer het opnieuw."
+    }
+  },
+  "favorList": {
+    "breadcrumb": {
+      "home": "Home",
+      "services": "Diensten"
+    },
+    "header": {
+      "title": "Dienstenlijst",
+      "description": "Bekijk en beheer de beschikbare diensten."
+    },
+    "search": {
+      "label": "Een dienst zoeken",
+      "placeholder": "Bijv.: IT, onderhoud..."
+    },
+    "sort": {
+      "label": "Sorteren op naam",
+      "ascending": "Sorteren op naam in oplopende volgorde",
+      "descending": "Sorteren op naam in aflopende volgorde"
+    },
+    "actions": {
+      "create": "Een dienst aanmaken",
+      "serviceActions": "Dienstacties",
+      "openActions": "Dienstacties openen",
+      "details": "Details bekijken",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "view": "Bekijken",
+      "viewElements": "Onderdelen van de dienst bekijken: {{name}}"
+    },
+    "empty": {
+      "title": "Geen diensten gevonden",
+      "search": "Er komen geen diensten overeen met uw zoekopdracht. Probeer een andere zoekterm of maak er een aan",
+      "available": "Er zijn momenteel geen diensten beschikbaar.",
+      "here": "hier"
+    },
+    "results": {
+      "service": "dienst",
+      "services": "diensten"
+    },
+    "pagination": {
+      "label": "Paginering van diensten"
+    },
+    "errors": {
+      "load": "Er is een fout opgetreden bij het laden van de diensten."
+    }
+  },
+  "favorCreate": {
+    "breadcrumb": {
+      "home": "Startpagina",
+      "services": "Dienstenlijst",
+      "create": "Dienst aanmaken"
+    },
+    "header": {
+      "eyebrow": "DIENSTENBEHEER",
+      "title": "Nieuwe dienst",
+      "description": "Voeg een nieuwe dienst toe door hieronder de nodige informatie in te vullen."
+    },
+    "form": {
+      "title": "Dienstinformatie",
+      "description": "Gemarkeerde velden zijn verplicht.",
+      "required": "Velden met een sterretje zijn verplicht."
+    },
+    "fields": {
+      "category": "Categorie",
+      "categoryPlaceholder": "Selecteer een categorie",
+      "categoryEmpty": "Geen categorie gevonden.",
+      "name": "Naam van de dienst",
+      "namePlaceholder": "Bijv.: IT-ondersteuning",
+      "availability": "Maak deze dienst openbaar",
+      "availabilityDescription": "Sta andere gebruikers toe deze dienst te bekijken."
+    },
+    "validation": {
+      "categoryRequired": "Selecteer een categorie.",
+      "nameRequired": "Vul de naam van de dienst in.",
+      "nameMaxLength": "De naam van de dienst mag maximaal 100 tekens bevatten."
+    },
+    "actions": {
+      "save": "Dienst opslaan",
+      "saving": "Opslaan..."
+    },
+    "notification": {
+      "successTitle": "Bewerking geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "successMessage": "Uw dienst is succesvol opgeslagen.",
+      "errorMessage": "Er is een fout opgetreden bij het opslaan van de dienst."
+    },
+    "errors": {
+      "categories": "De categorielijst kan niet worden opgehaald.",
+      "invalidForm": "Vul alle verplichte velden correct in."
+    }
+  },
+  "common": {
+    "home": "Startpagina",
+    "cancel": "Annuleren",
+    "success": "Succes",
+    "error": "Fout",
+    "close": "Sluiten"
+  },
+  "favorEdit": {
+    "title": "Wijzigen",
+    "description": "Wijzig de informatie en zichtbaarheidsinstellingen van uw dienst.",
+    "breadcrumb": {
+      "list": "Lijst met diensten",
+      "edit": "Dienst wijzigen"
+    },
+    "information": {
+      "title": "Dienstinformatie",
+      "subtitle": "Vul de informatie van uw dienst in."
+    },
+    "fields": {
+      "category": "Categorie",
+      "categoryPlaceholder": "Selecteer een categorie",
+      "noCategory": "Geen categorie gevonden.",
+      "serviceName": "Naam van de dienst",
+      "serviceNamePlaceholder": "Bijv.: Webontwikkeling"
+    },
+    "visibility": {
+      "title": "Zichtbaarheid van de dienst",
+      "description": "Schakel deze optie in om uw dienst toegankelijk te maken voor andere gebruikers.",
+      "ariaLabel": "De dienst openbaar maken"
+    },
+    "actions": {
+      "save": "Wijzigingen opslaan"
+    },
+    "notifications": {
+      "registrationError": "Registratiefout",
+      "validationError": "Controleer de verplichte velden van het formulier.",
+      "updateSuccess": "De wijzigingen zijn succesvol opgeslagen.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van de dienst."
+    }
+  },
+  "favorDelete": {
+    "title": "Dienst verwijderen",
+    "description": "Beheer het verwijderen van uw diensten.",
+    "confirmTitle": "Verwijdering bevestigen",
+    "confirmMessage": "Weet u zeker dat u deze dienst definitief wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
+    "serviceLabel": "Betreffende dienst",
+    "cancel": "Annuleren",
+    "delete": "Definitief verwijderen",
+    "notification": "Melding",
+    "close": "Sluiten",
+    "success": "De dienst is succesvol verwijderd.",
+    "errors": {
+      "invalidId": "Ongeldig dienst-ID.",
+      "deleteError": "Er is een fout opgetreden bij het verwijderen van de dienst."
+    },
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "services": "Dienstenlijst",
+      "delete": "Dienst verwijderen"
+    }
+  },
+  "userFavorList": {
+    "title": "Dienstenlijst",
+    "description": "Ontdek de diensten van onze dienstverleners en vind de dienst die aan uw behoeften voldoet.",
+    "results": {
+      "one": "{{ count }} beschikbare dienst",
+      "other": "{{ count }} beschikbare diensten"
+    },
+    "sort": {
+      "ascending": "Prijs oplopend",
+      "descending": "Prijs aflopend"
+    },
+    "errors": {
+      "loadError": "Kan de diensten niet laden. Probeer het opnieuw."
+    },
+    "service": "Dienst",
+    "priceLabel": "Diensttarief",
+    "priceUnit": "€ / uur",
+    "details": "Details",
+    "request": "Aanvragen",
+    "imageAlt": "Foto van dienst {{ id }}",
+    "pagination": "Paginering van diensten",
+    "empty": {
+      "title": "Geen diensten beschikbaar",
+      "description": "Er zijn momenteel geen diensten beschikbaar in deze categorie."
+    },
+    "breadcrumbs": {
+      "home": "Startpagina",
+      "service": "Dienst",
+      "list": "Dienstenlijst"
+    }
+  },
+  "userFavorById": {
+    "header": {
+      "eyebrow": "DETAILS VAN DE DIENST",
+      "subtitle": "Ontdek de informatie en beschikbaarheid van deze dienst."
+    },
+    "information": {
+      "eyebrow": "INFORMATIE",
+      "title": "Over deze dienst",
+      "description": "Beschrijving",
+      "noDescription": "Geen beschrijving beschikbaar.",
+      "hourlyRate": "Uurtarief",
+      "perHour": "/ uur",
+      "availability": "Beschikbaarheid",
+      "available": "Beschikbaar",
+      "unavailable": "Niet beschikbaar",
+      "proposedBy": "Aangeboden door"
+    },
+    "gallery": {
+      "eyebrow": "GALERIJ",
+      "title": "Foto's van de dienst",
+      "photo": "foto",
+      "photos": "foto's",
+      "alt": "Foto van {{name}}",
+      "empty": "Geen foto's beschikbaar voor deze dienst."
+    },
+    "emptyState": {
+      "title": "Geen dienst gevonden",
+      "description": "De informatie over deze dienst is niet beschikbaar."
+    }
+  },
+  "userFavorCreate": {
+    "header": {
+      "eyebrow": "BEHEER VAN DIENSTEN",
+      "title": "Mijn dienst toevoegen",
+      "description": "Vul de gegevens van je dienst in om deze aan andere gebruikers aan te bieden."
+    },
+    "general": {
+      "title": "Algemene informatie",
+      "description": "Stel je dienst en de kenmerken ervan voor.",
+      "name": "Naam van de dienst",
+      "placeholder": "Selecteer een dienst",
+      "empty": "Geen dienst gevonden.",
+      "serviceDescription": "Beschrijving van de dienst",
+      "descriptionPlaceholder": "Beschrijf je dienst in enkele woorden...",
+      "hint": "Beschrijf duidelijk welke diensten je aanbiedt."
+    },
+    "pricing": {
+      "title": "Prijs en beschikbaarheid",
+      "description": "Bepaal de prijs en beschikbaarheid van je dienst.",
+      "price": "Prijs per uur",
+      "hint": "Uurtarief in euro's.",
+      "availability": "Beschikbaarheid van de dienst",
+      "availabilityDescription": "Sta gebruikers toe deze dienst te bekijken."
+    },
+    "gallery": {
+      "title": "Afbeeldingen van de dienst",
+      "description": "Voeg afbeeldingen toe om je dienst te illustreren.",
+      "maxFiles": "Fout: maximaal 6 afbeeldingen toegestaan.",
+      "addPhotos": "Je moet foto's toevoegen."
+    },
+    "actions": {
+      "back": "Terug",
+      "cancel": "Annuleren",
+      "create": "Dienst aanmaken"
+    },
+    "notification": {
+      "success": "Succes",
+      "error": "Fout",
+      "close": "Sluiten",
+      "created": "Je dienst is succesvol aangemaakt.",
+      "creationError": "Er is een fout opgetreden bij het aanmaken van je dienst.",
+      "noService": "Geen dienst gevonden.",
+      "emptyForm": "Leeg formulier."
+    }
+  },
+  "userFavorDelete": {
+    "header": {
+      "title": "Je dienst verwijderen",
+      "subtitle": "Je staat op het punt je dienst definitief te verwijderen."
+    },
+    "warning": {
+      "title": "Voordat je verdergaat",
+      "paragraph1": "Controleer voordat je je dienst verwijdert of de dienstverlener betaald is of dat de dienst nog niet is begonnen.",
+      "paragraph2": "Zodra de verwijdering is bevestigd, wordt je dienst definitief uit je RentServe-account verwijderd. De dienst is daarna niet meer zichtbaar of toegankelijk op het platform."
+    },
+    "confirmation": {
+      "message": "Deze handeling is onomkeerbaar. Controleer je beslissing voordat je verdergaat."
+    },
+    "actions": {
+      "back": "Terug",
+      "delete": "Definitief verwijderen",
+      "deleting": "Bezig met verwijderen..."
+    },
+    "footer": {
+      "message": "Bedankt voor je vertrouwen in RentServe."
+    },
+    "notification": {
+      "title": "Dienst verwijderen",
+      "success": "Je dienst is succesvol verwijderd.",
+      "error": "Er is een fout opgetreden bij het verwijderen van je dienst.",
+      "invalidId": "Ongeldige dienst-ID.",
+      "httpError": "Verwijderen mislukt (HTTP {{status}})."
+    }
+  },
+  "userFavorEdit": {
+    "title": "Mijn dienst bewerken",
+    "headerDescription": "Werk de informatie over uw materiaal en de beschikbaarheidsvoorwaarden bij.",
+    "general": {
+      "title": "Algemene informatie",
+      "description": "Informatie over uw materiaal.",
+      "favorName": "Naam van het materiaal",
+      "favorNamePlaceholder": "Bijv.: Elektrische boormachine",
+      "descriptionFavor": "Beschrijving",
+      "descriptionPlaceholder": "Beschrijf uw materiaal en de kenmerken ervan...",
+      "descriptionHint": "Een duidelijke beschrijving helpt gebruikers uw aanbod beter te begrijpen.",
+      "emptyFavor": "Geen materiaal gevonden."
+    },
+    "availability": {
+      "title": "Prijs en beschikbaarheid",
+      "description": "Bepaal de prijs en de beschikbaarheidsstatus van uw materiaal.",
+      "price": "Prijs per uur",
+      "priceUnit": "€/uur",
+      "priceHint": "Uurtarief voor het gebruik van het materiaal.",
+      "status": "Beschikbaarheid van het materiaal",
+      "statusHint": "Gebruikers toestaan dit materiaal te reserveren."
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "save": "Wijzigingen opslaan",
+      "requiredFields": "Verplichte velden"
+    },
+    "notifications": {
+      "successTitle": "Wijziging geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "validationError": "Controleer de verplichte velden en corrigeer de fouten in het formulier.",
+      "successMessage": "Uw dienst is succesvol gewijzigd.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van uw dienst. Probeer het opnieuw."
+    }
+  },
+  "rentalCreate": {
+    "title": "Materiaalverhuur",
+    "subtitle": "Stel de begin- en einddatum en de tijdstippen van uw verhuur in.",
+    "period": {
+      "title": "Verhuurperiode",
+      "description": "Selecteer de gewenste datums.",
+      "dateStart": "Begindatum",
+      "dateEnd": "Einddatum",
+      "dateStartRequired": "Selecteer een begindatum.",
+      "dateEndRequired": "Selecteer een einddatum."
+    },
+    "schedule": {
+      "title": "Verhuururen",
+      "description": "Geef de begin- en eindtijd op.",
+      "startTime": "Begintijd",
+      "endTime": "Eindtijd",
+      "startTimeRequired": "Selecteer een begintijd.",
+      "endTimeRequired": "Selecteer een eindtijd."
+    },
+    "validation": {
+      "invalidPeriod": "De einddatum en eindtijd moeten later zijn dan de begindatum en begintijd."
+    },
+    "actions": {
+      "cancel": "Annuleren",
+      "confirm": "Verhuur bevestigen",
+      "submitting": "Opslaan..."
+    },
+    "notification": {
+      "title": "Verhuur",
+      "close": "Sluiten",
+      "success": "Uw verhuur is succesvol geregistreerd.",
+      "error": "Er is een fout opgetreden bij het registreren van uw verhuur.",
+      "identificationError": "Kan de gebruiker of het materiaal niet identificeren."
+    }
+  },
+  "rentalNotPaid": {
+    "header": {
+      "eyebrow": "KLANTENZONE",
+      "title": "Mijn winkelwagen",
+      "description": "Bekijk uw verhuurtransacties die nog op betaling wachten.",
+      "rentalCount": "verhuur(en)"
+    },
+    "table": {
+      "title": "Mijn verhuurtransacties",
+      "status": "In afwachting van betaling",
+      "material": "Materiaal",
+      "service": "Dienst",
+      "period": "Periode",
+      "schedule": "Tijdstippen",
+      "duration": "Duur",
+      "amount": "Bedrag",
+      "actions": "Acties"
+    },
+    "values": {
+      "notSpecified": "Niet opgegeven",
+      "noService": "Geen dienst",
+      "to": "tot",
+      "days": "dag(en)",
+      "hours": "uur"
+    },
+    "mobile": {
+      "material": "MATERIAAL",
+      "amount": "BEDRAG",
+      "service": "Dienst",
+      "startDate": "Begindatum",
+      "endDate": "Einddatum",
+      "schedule": "Tijdstippen",
+      "duration": "Duur"
+    },
+    "status": {
+      "toPay": "Te betalen"
+    },
+    "actions": {
+      "edit": "Wijzigen",
+      "delete": "Verwijderen",
+      "editAriaLabel": "Deze verhuur wijzigen",
+      "deleteAriaLabel": "Deze verhuur verwijderen",
+      "pay": "Doorgaan naar betaling"
+    },
+    "summary": {
+      "title": "Totaal van uw winkelwagen",
+      "rentalsToPay": "verhuur(en) te betalen",
+      "totalAmount": "Totaalbedrag"
+    },
+    "empty": {
+      "title": "Uw winkelwagen is leeg",
+      "description": "U heeft momenteel geen verhuurtransacties die op betaling wachten."
+    },
+    "payment": {
+      "urlNotFound": "Stripe-betalings-URL niet gevonden.",
+      "error": "Er is een fout opgetreden tijdens de betaling."
+    }
+  },
+  "reviewCreateUserMaterial": {
+    "title": "Deel uw ervaring",
+    "description": "Uw beoordeling helpt andere gebruikers om meer over dit materiaal te weten te komen.",
+    "comment": {
+      "label": "Uw opmerking",
+      "placeholder": "Beschrijf uw ervaring met dit materiaal...",
+      "hint": "Beschrijf uw ervaring op een duidelijke en constructieve manier.",
+      "required": "Vul een opmerking in."
+    },
+    "rating": {
+      "label": "Uw beoordeling",
+      "hint": "Beoordeel dit materiaal op een schaal van 1 tot 5 sterren.",
+      "required": "Geef een beoordeling tussen 1 en 5 sterren."
+    },
+    "actions": {
+      "saving": "Bezig met opslaan...",
+      "submit": "Mijn beoordeling opslaan"
+    },
+    "notification": {
+      "label": "Opmerking",
+      "validationError": "Vul het formulier in en geef een beoordeling.",
+      "success": "Uw beoordeling is succesvol opgeslagen.",
+      "error": "Er is een fout opgetreden bij het opslaan van uw beoordeling. Probeer het opnieuw."
+    }
+  },
+  "reviewDelete": {
+    "title": "Verwijder uw beoordeling",
+    "subtitle": "Deze actie vereist uw bevestiging.",
+    "question": "Wilt u uw reactie echt verwijderen?",
+    "warning": "Deze actie is onomkeerbaar. Uw reactie wordt definitief verwijderd.",
+    "cancel": "Annuleren",
+    "delete": "Definitief verwijderen",
+    "deleting": "Verwijderen...",
+    "notification": {
+      "successTitle": "Verwijderen geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "successMessage": "Uw reactie is succesvol verwijderd.",
+      "errorMessage": "Er is een fout opgetreden bij het verwijderen. Probeer het opnieuw.",
+      "close": "Sluiten"
+    }
+  },
+  "reviewEdit": {
+    "title": "Uw beoordeling bewerken",
+    "subtitle": "Deel uw ervaring en pas uw beoordeling aan.",
+    "comment": {
+      "label": "Uw reactie",
+      "placeholder": "Beschrijf uw ervaring...",
+      "required": "Voer een reactie in.",
+      "hint": "Uw reactie moet duidelijk en constructief zijn."
+    },
+    "rating": {
+      "label": "Uw beoordeling",
+      "description": "Selecteer een beoordeling van 1 tot 5 sterren.",
+      "required": "Selecteer een beoordeling."
+    },
+    "requiredHint": "* Verplichte velden",
+    "save": "Wijzigingen opslaan",
+    "saving": "Opslaan...",
+    "notification": {
+      "successTitle": "Wijziging geslaagd",
+      "errorTitle": "Er is een fout opgetreden",
+      "loadError": "Uw beoordeling kan niet worden geladen. Probeer het opnieuw.",
+      "successMessage": "Uw beoordeling is succesvol bijgewerkt.",
+      "errorMessage": "Er is een fout opgetreden bij het bijwerken van uw beoordeling. Probeer het opnieuw.",
+      "close": "Sluiten"
+    }
+  },
+  "reviewMaterial": {
+    "title": "Reacties",
+    "subtitle": "Bekijk de beoordelingen en feedback van gebruikers over deze inhoud.",
+    "create": "Reactie toevoegen",
+    "empty": {
+      "title": "Nog geen reacties",
+      "description": "Wees de eerste om uw mening over deze inhoud te delen."
+    },
+    "table": {
+      "comment": "Reactie",
+      "rating": "Beoordeling",
+      "user": "Gebruiker",
+      "actions": "Acties"
+    },
+    "actions": {
+      "edit": "Bewerken",
+      "delete": "Verwijderen"
+    },
+    "pagination": {
+      "countOne": "reactie",
+      "countMany": "reacties"
+    },
+    "dialogs": {
+      "create": "Nieuwe reactie",
+      "edit": "Uw reactie bewerken",
+      "delete": "Verwijdering bevestigen"
+    },
+    "errors": {
+      "load": "Er is een fout opgetreden bij het laden van de reacties."
+    }
+  },
+  "user-delete": {
+    "title": "Account verwijderen",
+    "description": "U staat op het punt uw account definitief te verwijderen. Deze actie is onomkeerbaar en leidt tot de verwijdering van alle gegevens die aan uw profiel zijn gekoppeld.",
+    "warningTitle": "Waarschuwing: definitieve verwijdering",
+    "warningDescription": "Zodra uw account is verwijderd, hebt u geen toegang meer tot uw gegevens en kunt u deze niet herstellen.",
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "passwordToggle": "Wachtwoord tonen of verbergen",
+    "deleteButton": "Mijn account verwijderen",
+    "dialog": {
+      "title": "Verwijdering bevestigen",
+      "question": "Weet u zeker dat u uw account wilt verwijderen?",
+      "description": "Deze bewerking is definitief. Alle gegevens die aan uw account zijn gekoppeld, worden verwijderd.",
+      "cancel": "Annuleren",
+      "confirm": "Verwijdering bevestigen"
+    },
+    "notification": {
+      "success": "Succes",
+      "error": "Fout"
+    },
+    "messages": {
+      "identifyError": "Uw account kan niet worden geïdentificeerd. Meld u opnieuw aan.",
+      "validationError": "Voer een geldig e-mailadres en uw wachtwoord in.",
+      "deleteSuccess": "Uw account is succesvol verwijderd.",
+      "deleteError": "Er is een fout opgetreden bij het verwijderen van uw account. Controleer uw gegevens en probeer het opnieuw."
+    }
+  },
+  "user-edit": {
+    "name": "Achternaam",
+    "firstName": "Voornaam",
+    "email": "E-mailadres",
+    "pseudo": "Gebruikersnaam",
+    "birthdate": "Geboortedatum",
+    "street": "Straat",
+    "city": "Stad",
+    "zipCode": "Postcode",
+    "cancel": "Annuleren",
+    "save": "Opslaan",
+    "notification": {
+      "label": "Profiel wijzigen",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "invalidForm": "Het formulier is ongeldig.",
+      "updateSuccess": "Uw profiel is succesvol bijgewerkt.",
+      "updateError": "Er is een fout opgetreden bij het bijwerken van uw profiel!",
+      "cancelSuccess": "Uw wijzigingen zijn geannuleerd."
+    }
+  },
+  "user-list": {
+    "title": "Gebruikersbeheer",
+    "description": "Bekijk en beheer de rollen van gebruikers.",
+    "filters": {
+      "role": "Filteren op rol",
+      "search": "Gebruiker zoeken",
+      "searchPlaceholder": "Voer een naam in..."
+    },
+    "sort": {
+      "name": "Sorteren op naam"
+    },
+    "table": {
+      "name": "Achternaam",
+      "firstName": "Voornaam",
+      "role": "Rol",
+      "actions": "Acties",
+      "editRole": "Rol van de gebruiker wijzigen",
+      "empty": "Er zijn geen gebruikers gevonden die overeenkomen met uw zoekopdracht."
+    },
+    "roles": {
+      "admin": "Beheerder",
+      "moderator": "bemiddelaar",
+      "member": "Lid"
+    },
+    "footer": {
+      "users": "gebruiker(s)"
+    },
+    "dialog": {
+      "editRole": "Rol wijzigen van: {{name}}"
+    }
+  },
+  "user-password": {
+    "title": "Wachtwoord wijzigen",
+    "description": "Wijzig uw wachtwoord om uw account te beveiligen.",
+    "email": "E-mailadres",
+    "newPassword": "Nieuw wachtwoord",
+    "confirmPassword": "Bevestig wachtwoord",
+    "passwordToggle": "Wachtwoord tonen of verbergen",
+    "confirmPasswordToggle": "Wachtwoordbevestiging tonen of verbergen",
+    "security": {
+      "title": "Beveiligingstip",
+      "description": "Gebruik een lang en uniek wachtwoord om de beveiliging van uw account te versterken."
+    },
+    "actions": {
+      "update": "Wachtwoord wijzigen",
+      "cancel": "Annuleren"
+    },
+    "notification": {
+      "success": "Succes",
+      "error": "Fout"
+    },
+    "messages": {
+      "emptyForm": "Het formulier is leeg of ongeldig.",
+      "invalidEmail": "Uw e-mailadres is onjuist.",
+      "passwordMismatch": "De twee wachtwoorden moeten overeenkomen.",
+      "updateSuccess": "Uw wachtwoord is succesvol bijgewerkt.",
+      "updateError": "Er is een fout opgetreden bij het wijzigen van uw wachtwoord.",
+      "cancelSuccess": "Het wijzigen van het wachtwoord is geannuleerd."
+    }
+  },
+  "userProfile": {
+    "title": "Accountinstellingen",
+    "description": "Beheer uw persoonlijke gegevens en de beveiligingsinstellingen van uw account.",
+    "navigation": {
+      "ariaLabel": "Navigatie accountinstellingen",
+      "editProfile": "Profiel bewerken",
+      "password": "Wachtwoord",
+      "deleteAccount": "Account verwijderen",
+      "userList": "Gebruikerslijst"
+    }
+  },
+  "userRole": {
+    "title": "Rol wijzigen",
+    "description": "Beheer de machtigingen die aan deze gebruiker zijn gekoppeld.",
+    "user": "Gebruiker",
+    "form": {
+      "roleLabel": "Toe te wijzen rol",
+      "rolePlaceholder": "Selecteer een rol",
+      "roleRequired": "Selecteer een rol.",
+      "submit": "Wijzigingen opslaan"
+    },
+    "notification": {
+      "successTitle": "Wijzigingen succesvol opgeslagen",
+      "errorTitle": "Er is een fout opgetreden",
+      "close": "Sluiten"
+    },
+    "messages": {
+      "updateSuccess": "De rol van {{name}} is succesvol bijgewerkt.",
+      "updateError": "De rol kan niet worden bijgewerkt. Probeer het opnieuw."
+    },
+    "roles": {
+      "MEMBER": "Lid",
+      "MODERATOR": "Moderator"
+    }
+  },
+  "userFavorDetail": {
+    "pageSubtitle": "Details van uw dienst",
+    "headerDescription": "Bekijk alle informatie over deze dienst.",
+    "generalInformation": "Algemene informatie",
+    "generalDescription": "Kenmerken van deze dienst.",
+    "description": "Beschrijving",
+    "hourlyRate": "Uurtarief",
+    "perHour": "€/uur",
+    "availability": "Beschikbaarheid",
+    "available": "Beschikbaar",
+    "unavailable": "Niet beschikbaar",
+    "serviceOwner": "Eigenaar van de dienst",
+    "owner": "Eigenaar",
+    "photoGallery": "Fotogalerij",
+    "photo": "foto",
+    "photos": "foto's",
+    "associatedWithService": "gekoppeld aan deze dienst.",
+    "associatedWithServicePlural": "gekoppeld aan deze dienst.",
+    "servicePhotoAlt": "Foto van de dienst {{name}}",
+    "noPhotoAvailable": "Er zijn geen foto's beschikbaar voor deze dienst.",
+    "noServiceFound": "Geen dienst gevonden",
+    "serviceNotAvailable": "De informatie over deze dienst is momenteel niet beschikbaar."
+  },
+  "userFavorUser": {
+    "pageEyebrow": "BEHEER VAN UW DIENSTEN",
+    "title": "Mijn diensten",
+    "pageDescription": "Bekijk en beheer eenvoudig alle diensten die u aanbiedt.",
+    "requestService": "Een dienst aanvragen",
+    "emptyTitle": "Geen diensten geregistreerd",
+    "emptyDescription": "U heeft nog geen diensten geregistreerd. Dien uw eerste aanvraag in om te beginnen.",
+    "requestFirstService": "Mijn eerste dienst aanvragen",
+    "registeredServices": "Geregistreerde diensten",
+    "available": "Beschikbaar",
+    "unavailable": "Niet beschikbaar",
+    "sectionTitle": "Mijn diensten",
+    "sectionDescription": "Bekijk en beheer uw diensten.",
+    "searchPlaceholder": "Een dienst zoeken...",
+    "searchAriaLabel": "Een dienst zoeken op naam",
+    "clearSearch": "Zoekopdracht wissen",
+    "image": "Afbeelding",
+    "serviceName": "Naam van de dienst",
+    "hourlyRate": "Uurtarief",
+    "perHour": "/ uur",
+    "availability": "Beschikbaarheid",
+    "actions": "Acties",
+    "viewService": "Dienst bekijken",
+    "editService": "Dienst bewerken",
+    "deleteService": "Dienst verwijderen",
+    "view": "Bekijken",
+    "edit": "Bewerken",
+    "delete": "Verwijderen",
+    "noSearchResult": "Geen diensten gevonden die overeenkomen met uw zoekopdracht.",
+    "fetchError": "Uw diensten kunnen niet worden opgehaald."
+  },
+  "USER_MATERIAL_DETAIL": {
+    "SUBTITLE": "Details van uw materiaal",
+    "HEADER_DESCRIPTION": "Bekijk alle informatie over dit materiaal.",
+    "GENERAL_INFORMATION": "Algemene informatie",
+    "GENERAL_DESCRIPTION": "De kenmerken van dit materiaal.",
+    "DESCRIPTION": "Beschrijving",
+    "HOURLY_RATE": "Uurtarief",
+    "PER_HOUR": "€/uur",
+    "AVAILABILITY": "Beschikbaarheid",
+    "AVAILABLE": "Beschikbaar",
+    "UNAVAILABLE": "Niet beschikbaar",
+    "MATERIAL_STATE": "Staat van het materiaal",
+    "OWNER": "Eigenaar van het materiaal",
+    "OWNER_ROLE": "Eigenaar",
+    "PHOTO_GALLERY": "Fotogalerij",
+    "PHOTO_COUNT": "{{count}} foto('s) gekoppeld aan dit materiaal.",
+    "MATERIAL_PHOTO_ALT": "Foto van het materiaal {{name}}",
+    "NO_PHOTOS": "Er zijn geen foto's beschikbaar voor dit materiaal.",
+    "NOT_FOUND_TITLE": "Geen materiaal gevonden",
+    "NOT_FOUND_DESCRIPTION": "De informatie over dit materiaal is momenteel niet beschikbaar."
+  },
+  "USER_MATERIAL_USER": {
+    "PAGE_EYEBROW": "BEHEER VAN UW MATERIAAL",
+    "TITLE": "Mijn materiaal",
+    "PAGE_DESCRIPTION": "Bekijk en beheer eenvoudig al uw materiaal.",
+    "ADD_MATERIAL": "Materiaal toevoegen",
+    "EMPTY_TITLE": "Geen materiaal geregistreerd",
+    "EMPTY_DESCRIPTION": "U hebt nog geen materiaal toegevoegd. Begin nu met het samenstellen van uw inventaris.",
+    "ADD_FIRST_MATERIAL": "Mijn eerste materiaal toevoegen",
+    "REGISTERED_MATERIALS": "Geregistreerd materiaal",
+    "AVAILABLE": "Beschikbaar",
+    "UNAVAILABLE": "Niet beschikbaar",
+    "INVENTORY_TITLE": "Mijn inventaris",
+    "INVENTORY_DESCRIPTION": "Bekijk en beheer uw materiaal.",
+    "SEARCH_PLACEHOLDER": "Materiaal zoeken...",
+    "SEARCH_ARIA_LABEL": "Materiaal zoeken op naam",
+    "CLEAR_SEARCH": "Zoekopdracht wissen",
+    "IMAGE": "Afbeelding",
+    "MATERIAL_NAME": "Naam van het materiaal",
+    "HOURLY_RATE": "Uurtarief",
+    "PER_HOUR": "/ uur",
+    "AVAILABILITY": "Beschikbaarheid",
+    "ACTIONS": "Acties",
+    "VIEW_MATERIAL": "Materiaal bekijken",
+    "EDIT_MATERIAL": "Materiaal bewerken",
+    "DELETE_MATERIAL": "Materiaal verwijderen",
+    "RETURN_MATERIAL": "Materiaal terugbrengen",
+    "NO_SEARCH_RESULTS": "Er komt geen materiaal overeen met uw zoekopdracht.",
+    "VIEW": "Bekijken",
+    "EDIT": "Bewerken",
+    "RETURN": "Terugbrengen",
+    "DELETE": "Verwijderen",
+    "LOAD_ERROR": "Uw materiaal kan niet worden opgehaald."
+  },
+  "states": {
+    "GOOD_STATE": "Goede staat",
+    "BAD_STATE": "Slechte staat",
+    "DAMAGED_STATE": "Beschadigd"
+  },
+  "paymentSuccess": {
+    "badge": "BETALING BEVESTIGD",
+    "title": "Gefeliciteerd!",
+    "subtitle": "Uw betaling is succesvol uitgevoerd.",
+    "description": "Uw transactie is succesvol verwerkt. U kunt nu uw factuur downloaden of terugkeren naar uw dashboard.",
+    "transactionStatus": "Transactiestatus",
+    "paymentValidated": "Betaling gevalideerd",
+    "success": "Geslaagd",
+    "downloading": "Downloaden...",
+    "downloadInvoice": "Mijn factuur downloaden",
+    "backToDashboard": "Terug naar dashboard",
+    "thankYou": "Bedankt voor uw vertrouwen.",
+    "team": "Het RentServe-team"
+  },
+  "earn": {
+    "title": "Mijn maandelijkse inkomsten",
+    "description": "Volg uw inkomsten en uw maandelijkse doelstelling.",
+    "card": {
+      "title": "Saldo van deze maand",
+      "description": "Voortgang naar uw maandelijkse limiet"
+    },
+    "chart": {
+      "earned": "Ontvangen inkomsten",
+      "outOf": "van"
+    },
+    "progress": {
+      "title": "Maandelijkse voortgang",
+      "ariaLabel": "Voortgang van de maandelijkse inkomsten"
+    },
+    "statistics": {
+      "earned": "Ontvangen inkomsten",
+      "remaining": "Nog te ontvangen"
+    },
+    "privacy": {
+      "hideAmounts": "Bedragen verbergen"
+    }
+  }
+}

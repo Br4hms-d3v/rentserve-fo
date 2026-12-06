@@ -14,6 +14,7 @@ import { AuthService } from '../../auth/service/auth-service';
 import { UserService } from '../service/user-service';
 import { UserModel } from '../model/user';
 import { UserForm } from '../model/userForm';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-edit',
@@ -27,6 +28,7 @@ import { UserForm } from '../model/userForm';
     TuiTextfieldComponent,
     TuiDropdown,
     TuiNotificationTemplate,
+    TranslocoPipe,
   ],
   templateUrl: './user-edit.html',
   styleUrl: './user-edit.less',
@@ -34,6 +36,7 @@ import { UserForm } from '../model/userForm';
 export class UserEdit implements OnInit {
   private readonly _authService = inject(AuthService); // Get the id from user connected
   private readonly userService = inject(UserService); // Get the data and edit the user
+  private readonly translocoService = inject(TranslocoService);
 
   protected readonly show = signal(false); // Show notification
   protected readonly isSuccess = signal(false); // Change color Green for success or Red error
@@ -91,7 +94,7 @@ export class UserEdit implements OnInit {
     this.editUserForm.markAllAsTouched();
 
     if (this.editUserForm.invalid) {
-      this.messageError = 'Le formulaire est invalide';
+      this.messageError = this.translocoService.translate('user-edit.messages.invalidForm');
       this.isSuccess.set(false);
       this.show.set(true);
     }
@@ -100,12 +103,12 @@ export class UserEdit implements OnInit {
       next: (userData) => {
         this.editUserForm.patchValue(userData);
         this._authService.updatePseudo(this.editUserForm.value.firstName);
-        this.messageSuccess = 'La mise à jour a été effectué avec succès ';
+        this.messageSuccess = this.translocoService.translate('user-edit.messages.updateSuccess');
         this.isSuccess.set(true);
         this.show.set(true);
       },
       error: (error) => {
-        this.messageError = 'Erreur lors de la mise à jour !';
+        this.messageError = this.translocoService.translate('user-edit.messages.updateError');
         this.isSuccess.set(false);
         this.show.set(true);
       },
@@ -127,7 +130,7 @@ export class UserEdit implements OnInit {
     this.editUserForm.markAsPristine();
     this.editUserForm.markAsUntouched();
 
-    this.messageSuccess = 'Les modifications ont été annulées.';
+    this.messageSuccess = this.translocoService.translate('user-edit.messages.cancelSuccess');
     this.isSuccess.set(false);
     this.show.set(true);
   }

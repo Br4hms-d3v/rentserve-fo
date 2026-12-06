@@ -24,6 +24,8 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { FavorDetailModel } from '../model/favorlDetail';
 import { FavorForm } from '../model/FavorForm';
 import { TuiItem } from '@taiga-ui/cdk';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-favor-edit',
@@ -45,6 +47,7 @@ import { TuiItem } from '@taiga-ui/cdk';
     TuiTextfieldOptionsDirective,
     TuiLink,
     TuiIcon,
+    TranslocoPipe,
   ],
   templateUrl: './favor-edit.html',
   styleUrl: './favor-edit.less',
@@ -55,6 +58,7 @@ export class FavorEdit implements OnInit {
   private readonly _categoryService = inject(CategoryService); // Service to call list of category
   private readonly _router = inject(Router); // Tool to navigate
   private readonly _route = inject(ActivatedRoute); // Get the id of the material (by url)s
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
@@ -65,24 +69,34 @@ export class FavorEdit implements OnInit {
   categoriesList: string[] = [];
   protected messageError = '';
   protected messageSuccess = '';
-  title = 'Modification';
+  title = '';
 
   // Breadcrumbs
-  protected links = [
-    {
-      caption: "Page d\'accueil",
-      routerLink: '/dashboard',
-    },
-    {
-      caption: 'Liste des services',
-      routerLink: '/favor/all-favour',
-    },
-    {
-      caption: 'Modification du service',
-    },
-  ];
+  protected links: {
+    caption: string;
+    routerLink?: string;
+  }[] = [];
+
+  private initializeTranslations(): void {
+    this.title = this.translocoService.translate('favorEdit.title');
+
+    this.links = [
+      {
+        caption: this.translocoService.translate('common.home'),
+        routerLink: '/dashboard',
+      },
+      {
+        caption: this.translocoService.translate('favorEdit.breadcrumb.list'),
+        routerLink: '/favor/all-favour',
+      },
+      {
+        caption: this.translocoService.translate('favorEdit.breadcrumb.edit'),
+      },
+    ];
+  }
 
   ngOnInit() {
+    this.initializeTranslations();
     this.getRoute();
     this.getFavor();
     this.getCategories();
@@ -121,35 +135,42 @@ export class FavorEdit implements OnInit {
       },
 
       error: (err) => {
-        console.error(err);
+        // console.error(err);
       },
     });
   }
 
-  getCategories() {
-    this._categoryService.getCategories().subscribe({
-      next: (listCat) => {
-        this.categoriesList = listCat
-          .map((category) => category.nameCategory)
-          .sort((a, b) => a.localeCompare(b, 'fr'));
-      },
-      error: (err) => {
-        if (!typeof err.error) {
-          this.messageError = err.error.message;
-        } else if (err.error?.message) {
-          this.messageError = err.error.message;
-        } else {
-          this.messageError = "Erreur d'inscription";
-        }
-      },
-    });
+  protected getCategories(): void {
+    this._categoryService
+      .getCategories()
+      .pipe(takeUntilDestroyed())
+      .subscribe({
+        next: (listCat) => {
+          this.categoriesList = listCat
+            .map((category) => category.nameCategory)
+            .sort((a, b) => a.localeCompare(b, this.translocoService.getActiveLang()));
+        },
+
+        error: (err) => {
+          // console.error('Error loading categories:', err);
+          this.messageError =
+            err.error?.message ??
+            this.translocoService.translate('favorEdit.notifications.registrationError');
+
+          this.isSuccess.set(false);
+          this.show.set(true);
+        },
+      });
   }
 
   protected onSubmitEditFavor(): void {
     this.editFavorForm.markAllAsTouched();
 
+    // Check form validity
     if (this.editFavorForm.invalid) {
-      this.messageError = 'Veuillez vérifier les champs obligatoires du formulaire.';
+      this.messageError = this.translocoService.translate(
+        'favorEdit.notifications.validationError',
+      );
 
       this.isSuccess.set(false);
       this.show.set(true);
@@ -157,11 +178,15 @@ export class FavorEdit implements OnInit {
       return;
     }
 
+    // Update favor
     this.favorService
       .editFavor(this.favorId, this.editFavorForm.getRawValue() as FavorForm)
+      .pipe(takeUntilDestroyed())
       .subscribe({
-        next: (data) => {
-          this.messageSuccess = 'Les modifications ont été enregistrées avec succès.';
+        next: () => {
+          this.messageSuccess = this.translocoService.translate(
+            'favorEdit.notifications.updateSuccess',
+          );
 
           this.isSuccess.set(true);
           this.show.set(true);
@@ -172,8 +197,11 @@ export class FavorEdit implements OnInit {
         },
 
         error: (err) => {
+          console.error('Error updating favor:', err);
+
           this.messageError =
-            err.error?.message ?? 'Une erreur est survenue lors de la modification du service.';
+            err.error?.message ??
+            this.translocoService.translate('favorEdit.notifications.updateError');
 
           this.isSuccess.set(false);
           this.show.set(true);

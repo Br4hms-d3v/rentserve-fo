@@ -23,6 +23,7 @@ import {
 } from '@taiga-ui/kit';
 import { FavorService } from '../../favor/service/favor-service';
 import { UserFavorEditForm } from '../model/user-favor-edit-form';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-favor-edit',
@@ -41,6 +42,7 @@ import { UserFavorEditForm } from '../model/user-favor-edit-form';
     RouterLink,
     TuiDropdown,
     TuiIcon,
+    TranslocoPipe,
   ],
   templateUrl: './user-favor-edit.html',
   styleUrl: './user-favor-edit.less',
@@ -50,6 +52,7 @@ export class UserFavorEdit implements OnInit {
   private readonly _favorService = inject(FavorService); // Service to call list favour
   private readonly _route = inject(ActivatedRoute); // Get the id of the favor (by url)s
   private _themeService = inject(ThemeService); // Call the service to change color theme
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
@@ -177,10 +180,11 @@ export class UserFavorEdit implements OnInit {
   protected updateUserFavor(): void {
     this.editUserFavorForm.markAllAsTouched();
 
-    // console.log(this.editUserFavorForm.getRawValue());
     if (this.editUserFavorForm.invalid) {
-      this.messageError =
-        'Veuillez vérifier les champs obligatoires et corriger les erreurs du formulaire.';
+      this.messageError = this.translocoService.translate(
+        'userFavorEdit.notifications.validationError'
+      );
+
       this.isSuccess.set(false);
       this.show.set(true);
       return;
@@ -202,14 +206,21 @@ export class UserFavorEdit implements OnInit {
 
         this.isSuccess.set(true);
         this.show.set(true);
-        this.messageSuccess = 'Votre service a été modifié avec succès.';
+
+        this.messageSuccess = this.translocoService.translate(
+          'userFavorEdit.notifications.successMessage'
+        );
       },
+
       error: (err) => {
         this.isSuccess.set(false);
         this.show.set(true);
+
         this.messageError =
           err.error?.message ??
-          'Une erreur est survenue lors de la modification de votre service. Veuillez réessayer.';
+          this.translocoService.translate(
+            'userFavorEdit.notifications.updateError'
+          );
       },
     });
   }

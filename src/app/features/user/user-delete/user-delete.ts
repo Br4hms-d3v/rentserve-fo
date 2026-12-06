@@ -15,6 +15,7 @@ import { UserDeleteForm } from '../model/userDeleteForm';
 import { Router } from '@angular/router';
 import { NgClass } from '@angular/common';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-delete',
@@ -26,6 +27,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
     ReactiveFormsModule,
     TuiIcon,
     TuiNotificationTemplate,
+    TranslocoPipe,
   ],
   templateUrl: './user-delete.html',
   styleUrl: './user-delete.less',
@@ -38,19 +40,22 @@ export class UserDelete implements OnInit {
   private readonly _router = inject(Router);
   private readonly destroyRef = inject(DestroyRef);
   protected readonly isLoading = signal(false);
+  private readonly translocoService = inject(TranslocoService);
 
   isDarkMode = false; // Change theme from light to dark
   protected readonly show = signal(false); // Show notification
   protected readonly isSuccess = signal(false); // Change color Green for success or Red error
+  showPassword = false;
   dialogClass = 'red-dialog';
 
-  title = 'Suppression du compte';
+  title = '';
   protected userId!: number;
   protected openDialog = false;
   protected messageError = '';
   protected messageSuccess = '';
 
   ngOnInit(): void {
+    this.title = this.translocoService.translate('user-delete.title');
     this.getIdUser();
     this.changeTheme();
   }
@@ -74,7 +79,7 @@ export class UserDelete implements OnInit {
     }
 
     if (!this.userId) {
-      this.messageError = 'Impossible d’identifier votre compte. Veuillez vous reconnecter.';
+      this.messageError = this.translocoService.translate('user-delete.messages.identifyError');
 
       this.isSuccess.set(false);
       this.show.set(true);
@@ -84,7 +89,7 @@ export class UserDelete implements OnInit {
     if (this.deleteUserForm.invalid) {
       this.deleteUserForm.markAllAsTouched();
 
-      this.messageError = 'Veuillez saisir une adresse e-mail valide et votre mot de passe.';
+      this.messageError = this.translocoService.translate('user-delete.messages.validationError');
 
       this.isSuccess.set(false);
       this.show.set(true);
@@ -98,7 +103,9 @@ export class UserDelete implements OnInit {
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe({
         next: () => {
-          this.messageSuccess = 'Votre compte a été supprimé avec succès.';
+          this.messageSuccess = this.translocoService.translate(
+            'user-delete.messages.deleteSuccess',
+          );
 
           this.isSuccess.set(true);
           this.show.set(true);
@@ -111,8 +118,7 @@ export class UserDelete implements OnInit {
         },
 
         error: () => {
-          this.messageError =
-            'Une erreur est survenue lors de la suppression de votre compte. Vérifiez vos informations et réessayez.';
+          this.messageError = this.translocoService.translate('user-delete.messages.deleteError');
 
           this.isSuccess.set(false);
           this.show.set(true);

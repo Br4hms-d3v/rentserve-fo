@@ -1,320 +1,523 @@
+<ng-container *transloco="let t">
 
-<div
-  class="createUserMaterial-container"
-  [class.dark-mode]="isDarkMode"
-  [class.light-mode]="!isDarkMode"
->
-  <div class="page-content">
+  <div
+    class="createUserMaterial-container"
+    [class.dark-mode]="isDarkMode"
+    [class.light-mode]="!isDarkMode"
+  >
 
-    <!-- En-tête -->
-    <header class="page-header">
-      <div class="header-content">
-        <div class="header-icon">
-          <tui-icon icon="@tui.package-plus"></tui-icon>
-        </div>
+    <div class="page-content">
 
-        <div>
-          <h1 class="page-title">{{ title }}</h1>
-          <p class="page-description">
-            Ajoutez un équipement à votre inventaire et définissez
-            ses caractéristiques.
-          </p>
-        </div>
-      </div>
-    </header>
+      <!-- HEADER -->
+      <header class="page-header">
 
-    <!-- Formulaire -->
-    <form
-      [formGroup]="createUserMaterialForm"
-      (ngSubmit)="createUserMaterial()"
-      class="userMaterial-form"
-    >
+        <div class="header-content">
 
-      <!-- SECTION 1 : Informations générales -->
-      <section class="form-section">
-
-        <div class="section-header">
-          <div class="section-number">01</div>
+          <div class="header-icon">
+            <tui-icon icon="@tui.package-plus"></tui-icon>
+          </div>
 
           <div>
-            <h2>Informations générales</h2>
-            <p>Identifiez le matériel que vous souhaitez ajouter.</p>
-          </div>
-        </div>
 
-        <div class="section-content">
+            <h1 class="page-title">
+              {{ t('userMaterialCreate.title') }}
+            </h1>
 
-          <!-- Nom du matériel -->
-          <div class="form-field">
-            <tui-textfield tuiChevron [stringify]="stringify">
-              <label tuiLabel>Nom du matériel *</label>
-
-              <input
-                tuiComboBox
-                formControlName="material"
-                placeholder="Rechercher ou sélectionner un matériel"
-              />
-
-              <tui-data-list-wrapper
-                *tuiDropdown
-                new
-                [items]="materialsList | tuiFilterByInput"
-                [emptyContent]="emptyMaterial"
-              />
-
-              <ng-template #emptyMaterial>
-                <div class="empty-list">
-                  <p>Aucun matériel trouvé.</p>
-                </div>
-              </ng-template>
-            </tui-textfield>
-
-            <tui-error
-              formControlName="material"
-              [order]="['required']"></tui-error>
-          </div>
-
-          <!-- Description -->
-          <div class="form-field">
-            <tui-textfield>
-              <label tuiLabel>Description *</label>
-
-              <textarea
-                tuiTextarea
-                formControlName="descriptionMaterial"
-                placeholder="Décrivez votre matériel, ses caractéristiques ou ses conditions d'utilisation..."
-                [limit]="150"
-                [max]="6"
-                [min]="3"
-              ></textarea>
-            </tui-textfield>
-
-            <p class="field-hint">
-              Ajoutez une description claire pour aider les utilisateurs
-              à mieux comprendre votre matériel.
+            <p class="page-description">
+              {{ t('userMaterialCreate.description') }}
             </p>
 
-            <tui-error
-              formControlName="descriptionMaterial"
-              [order]="['required']"></tui-error>
           </div>
 
         </div>
-      </section>
 
-      <!-- SECTION 2 : Caractéristiques -->
-      <section class="form-section">
+      </header>
 
-        <div class="section-header">
-          <div class="section-number">02</div>
 
-          <div>
-            <h2>Caractéristiques du matériel</h2>
-            <p>Définissez son état, son tarif et sa disponibilité.</p>
+      <!-- FORM -->
+      <form
+        [formGroup]="createUserMaterialForm"
+        (ngSubmit)="createUserMaterial()"
+        class="userMaterial-form"
+      >
+
+        <!-- SECTION 1 : GENERAL INFORMATION -->
+        <section class="form-section">
+
+          <div class="section-header">
+
+            <div class="section-number">01</div>
+
+            <div>
+
+              <h2>
+                {{ t('userMaterialCreate.sections.general.title') }}
+              </h2>
+
+              <p>
+                {{ t('userMaterialCreate.sections.general.description') }}
+              </p>
+
+            </div>
+
           </div>
-        </div>
 
-        <div class="section-content">
 
-          <div class="material-options">
+          <div class="section-content">
 
-            <!-- État -->
+            <!-- MATERIAL NAME -->
             <div class="form-field">
-              <tui-textfield tuiChevron>
-                <label tuiLabel>État du matériel *</label>
+
+              <tui-textfield tuiChevron [stringify]="stringify">
+
+                <label tuiLabel>
+                  {{ t('userMaterialCreate.fields.material') }}
+                </label>
 
                 <input
-                  tuiSelect
-                  formControlName="state"
-                  placeholder="Sélectionner un état"
+                  tuiComboBox
+                  formControlName="material"
+                  [placeholder]="t('userMaterialCreate.fields.materialPlaceholder')"
                 />
 
                 <tui-data-list-wrapper
                   *tuiDropdown
                   new
-                  [items]="states"
+                  [items]="materialsList | tuiFilterByInput"
+                  [emptyContent]="emptyMaterial"
                 />
+
+                <ng-template #emptyMaterial>
+
+                  <div class="empty-list">
+                    <p>
+                      {{ t('userMaterialCreate.fields.noMaterial') }}
+                    </p>
+                  </div>
+
+                </ng-template>
+
               </tui-textfield>
 
-              <tui-error
-                formControlName="state"
-                [order]="['required']"></tui-error>
+              @if (
+                createUserMaterialForm.controls.material.hasError('required')
+                && createUserMaterialForm.controls.material.touched
+                ) {
+
+                <p class="field-error">
+                  {{ t('userMaterialCreate.validation.required') }}
+                </p>
+
+              }
+
             </div>
 
-            <!-- Prix -->
-            <div class="form-field">
-              <tui-textfield>
-                <label tuiLabel>Prix par heure *</label>
 
-                <input
-                  tuiInputNumber
-                  formControlName="priceHourMaterial"
-                  postfix=" €"
-                  [min]="1"
-                />
+            <!-- DESCRIPTION -->
+            <div class="form-field">
+
+              <tui-textfield>
+
+                <label tuiLabel>
+                  {{ t('userMaterialCreate.fields.description') }}
+                </label>
+
+                <textarea
+                  tuiTextarea
+                  formControlName="descriptionMaterial"
+                  [placeholder]="t('userMaterialCreate.fields.descriptionPlaceholder')"
+                  [limit]="150"
+                  [max]="6"
+                  [min]="3"
+                ></textarea>
+
               </tui-textfield>
 
               <p class="field-hint">
-                Tarif horaire de location.
+                {{ t('userMaterialCreate.fields.descriptionHint') }}
               </p>
-            </div>
 
-            <!-- Disponibilité -->
-            <div class="availability-card">
-              <div class="availability-info">
-                <span class="availability-title">
-                  Disponibilité
-                </span>
+              @if (
+                createUserMaterialForm.controls.descriptionMaterial.hasError('required')
+                && createUserMaterialForm.controls.descriptionMaterial.touched
+                ) {
 
-                <span class="availability-description">
-                  Autoriser la location
-                </span>
-              </div>
-
-              <label class="availability-switch">
-                <input
-                  tuiSwitch
-                  type="checkbox"
-                  formControlName="isAvailable"
-                />
-                <span>
-                  {{ createUserMaterialForm.controls.isAvailable.value
-                  ? 'Disponible'
-                  : 'Indisponible' }}
-                </span>
-              </label>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 3 : Photos -->
-      <section class="form-section">
-
-        <div class="section-header">
-          <div class="section-number">03</div>
-
-          <div>
-            <h2>Photos du matériel</h2>
-            <p>Ajoutez des images pour présenter votre équipement.</p>
-          </div>
-        </div>
-
-        <div class="section-content">
-
-          <div class="upload-container">
-            <div class="upload-description">
-              <div class="upload-icon">
-                <tui-icon icon="@tui.image-plus"></tui-icon>
-              </div>
-
-              <div>
-                <h3>Ajouter des photos</h3>
-                <p>
-                  Sélectionnez jusqu'à 6 images au format accepté
-                  par votre navigateur.
+                <p class="field-error">
+                  {{ t('userMaterialCreate.validation.required') }}
                 </p>
-              </div>
+
+              }
+
             </div>
 
-            <label tuiInputFiles>
-              <input
-                #validator="tuiInputFilesValidator"
-                accept="image/*"
-                tuiInputFiles
-                formControlName="pictures"
-                [multiple]="true"
-                (reject)="onReject($event)"
-              />
-            </label>
-
-            <tui-files class="tui-space_top-2">
-
-              @for (file of accepted$ | async; track file) {
-                <tui-file
-                  [file]="file"
-                  (remove)="onRemove(file)"
-                />
-              }
-
-              @for (file of rejected; track file) {
-                <tui-file
-                  state="error"
-                  [file]="(file | tuiFileRejected: validator | async) || file"
-                  (remove)="onRemove(file)"
-                />
-              }
-
-            </tui-files>
-
-            <tui-error
-              formControlName="pictures"
-              [order]="['maxLength']"></tui-error>
           </div>
 
-        </div>
-      </section>
+        </section>
 
-      <!-- Actions -->
-      <footer class="form-footer">
 
-        <div class="footer-information">
-          <span>* Champs obligatoires</span>
-        </div>
+        <!-- SECTION 2 : CHARACTERISTICS -->
+        <section class="form-section">
 
-        <div class="material-buttons">
+          <div class="section-header">
 
-          <button
-            [routerLink]="['/user-material', 'my-user-material']"
-            type="button"
-            tuiButton
-            appearance="outline"
-            size="l"
-          >
-            <tui-icon icon="@tui.arrow-left"></tui-icon>
-            Retour
-          </button>
+            <div class="section-number">02</div>
 
-          <button
-            (click)="onBack()"
-            type="button"
-            tuiButton
-            appearance="secondary"
-            size="l"
-          >
-            <tui-icon icon="@tui.rotate-ccw"></tui-icon>
-            Réinitialiser
-          </button>
+            <div>
 
-          <button
-            type="submit"
-            tuiButton
-            appearance="primary"
-            size="l"
-          >
-            <tui-icon icon="@tui.plus"></tui-icon>
-            Ajouter le matériel
-          </button>
+              <h2>
+                {{ t('userMaterialCreate.sections.characteristics.title') }}
+              </h2>
 
-        </div>
-      </footer>
+              <p>
+                {{ t('userMaterialCreate.sections.characteristics.description') }}
+              </p>
 
-    </form>
+            </div>
+
+          </div>
+
+
+          <div class="section-content">
+
+            <div class="material-options">
+
+
+              <!-- MATERIAL STATE -->
+              <div class="form-field">
+
+                <tui-textfield
+                  tuiChevron
+                  [stringify]="stringifyState"
+                >
+
+                  <label tuiLabel>
+                    {{ t('userMaterialCreate.fields.state') }}
+                  </label>
+
+                  <input
+                    tuiSelect
+                    formControlName="state"
+                    [placeholder]="t('userMaterialCreate.fields.statePlaceholder')"
+                  />
+
+                  <tui-data-list-wrapper
+                    *tuiDropdown
+                    new
+                    [items]="states"
+                    [itemContent]="stateContent"
+                  />
+
+                  <ng-template #stateContent let-item>
+                    {{ t('states.' + item) }}
+                  </ng-template>
+
+                </tui-textfield>
+
+                @if (
+                  createUserMaterialForm.controls.state.hasError('required')
+                  && createUserMaterialForm.controls.state.touched
+                  ) {
+
+                  <p class="field-error">
+                    {{ t('userMaterialCreate.validation.required') }}
+                  </p>
+
+                }
+
+              </div>
+
+
+              <!-- PRICE -->
+              <div class="form-field">
+
+                <tui-textfield>
+
+                  <label tuiLabel>
+                    {{ t('userMaterialCreate.fields.price') }}
+                  </label>
+
+                  <input
+                    tuiInputNumber
+                    formControlName="priceHourMaterial"
+                    postfix=" €"
+                    [min]="1"
+                  />
+
+                </tui-textfield>
+
+                <p class="field-hint">
+                  {{ t('userMaterialCreate.fields.priceHint') }}
+                </p>
+
+                @if (
+                  createUserMaterialForm.controls.priceHourMaterial.invalid
+                  && createUserMaterialForm.controls.priceHourMaterial.touched
+                  ) {
+
+                  <p class="field-error">
+
+                    @if (
+                      createUserMaterialForm.controls.priceHourMaterial.hasError('required')
+                      ) {
+
+                      {{ t('userMaterialCreate.validation.required') }}
+
+                    } @else if (
+                      createUserMaterialForm.controls.priceHourMaterial.hasError('min')
+                      ) {
+
+                      {{ t('userMaterialCreate.validation.min', { min: 1 }) }}
+
+                    }
+
+                  </p>
+
+                }
+
+              </div>
+
+
+              <!-- AVAILABILITY -->
+              <div class="availability-card">
+
+                <div class="availability-info">
+
+                  <span class="availability-title">
+                    {{ t('userMaterialCreate.fields.availability') }}
+                  </span>
+
+                  <span class="availability-description">
+                    {{ t('userMaterialCreate.fields.availabilityDescription') }}
+                  </span>
+
+                </div>
+
+                <label class="availability-switch">
+
+                  <input
+                    tuiSwitch
+                    type="checkbox"
+                    formControlName="isAvailable"
+                  />
+
+                  <span>
+                    {{
+                      createUserMaterialForm.controls.isAvailable.value
+                        ? t('userMaterialCreate.fields.available')
+                        : t('userMaterialCreate.fields.unavailable')
+                    }}
+                  </span>
+
+                </label>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- SECTION 3 : PICTURES -->
+        <section class="form-section">
+
+          <div class="section-header">
+
+            <div class="section-number">03</div>
+
+            <div>
+
+              <h2>
+                {{ t('userMaterialCreate.sections.pictures.title') }}
+              </h2>
+
+              <p>
+                {{ t('userMaterialCreate.sections.pictures.description') }}
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="section-content">
+
+            <div class="upload-container">
+
+              <!-- UPLOAD DESCRIPTION -->
+              <div class="upload-description">
+
+                <div class="upload-icon">
+                  <tui-icon icon="@tui.image-plus"></tui-icon>
+                </div>
+
+                <div>
+
+                  <h3>
+                    {{ t('userMaterialCreate.pictures.title') }}
+                  </h3>
+
+                  <p>
+                    {{ t('userMaterialCreate.pictures.description') }}
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <!-- FILE INPUT -->
+              <label tuiInputFiles>
+
+                <input
+                  #validator="tuiInputFilesValidator"
+                  accept="image/*"
+                  tuiInputFiles
+                  formControlName="pictures"
+                  [multiple]="true"
+                  (reject)="onReject($event)"
+                />
+
+              </label>
+
+
+              <!-- ACCEPTED AND REJECTED FILES -->
+              <tui-files class="tui-space_top-2">
+
+                @for (file of accepted$ | async; track file) {
+
+                  <tui-file
+                    [file]="file"
+                    (remove)="onRemove(file)"
+                  />
+
+                }
+
+                @for (file of rejected; track file) {
+
+                  <tui-file
+                    state="error"
+                    [file]="(file | tuiFileRejected: validator | async) || file"
+                    (remove)="onRemove(file)"
+                  />
+
+                }
+
+              </tui-files>
+
+
+              <!-- PICTURES VALIDATION -->
+              @if (
+                createUserMaterialForm.controls.pictures.hasError('maxLength')
+                && createUserMaterialForm.controls.pictures.touched
+                ) {
+
+                <p class="field-error">
+                  {{
+                    t('userMaterialCreate.validation.maxLength', {
+                      max: 6
+                    })
+                  }}
+                </p>
+
+              }
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- FOOTER ACTIONS -->
+        <footer class="form-footer">
+
+          <div class="footer-information">
+
+            <span>
+              {{ t('userMaterialCreate.required') }}
+            </span>
+
+          </div>
+
+
+          <div class="material-buttons">
+
+            <!-- BACK BUTTON -->
+            <button
+              [routerLink]="['/user-material', 'my-user-material']"
+              type="button"
+              tuiButton
+              appearance="outline"
+              size="l"
+            >
+
+              <tui-icon icon="@tui.arrow-left"></tui-icon>
+
+              {{ t('userMaterialCreate.buttons.back') }}
+
+            </button>
+
+
+            <!-- RESET BUTTON -->
+            <button
+              (click)="onBack()"
+              type="button"
+              tuiButton
+              appearance="secondary"
+              size="l"
+            >
+
+              <tui-icon icon="@tui.rotate-ccw"></tui-icon>
+
+              {{ t('userMaterialCreate.buttons.reset') }}
+
+            </button>
+
+
+            <!-- SUBMIT BUTTON -->
+            <button
+              type="submit"
+              tuiButton
+              appearance="primary"
+              size="l"
+            >
+
+              <tui-icon icon="@tui.plus"></tui-icon>
+
+              {{ t('userMaterialCreate.buttons.submit') }}
+
+            </button>
+
+          </div>
+
+        </footer>
+
+      </form>
+
+    </div>
+
   </div>
-</div>
 
-<!-- Notification -->
-<ng-template
-  [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Succès' : 'Erreur',
-    autoClose: 5000,
-    closable: true,
-    appearance: isSuccess() ? 'positive' : 'negative'
-  }"
-  [(tuiNotification)]="show"
->
-  <span tuiSubtitle>
-    {{ messageSuccess || messageError }}
-  </span>
-</ng-template>
+
+  <!-- NOTIFICATION -->
+  <ng-template
+    [tuiNotificationOptions]="{
+      label: isSuccess()
+        ? t('userMaterialCreate.notifications.success')
+        : t('userMaterialCreate.notifications.error'),
+      autoClose: 5000,
+      closable: true,
+      appearance: isSuccess() ? 'positive' : 'negative'
+    }"
+    [(tuiNotification)]="show"
+  >
+
+    <span tuiSubtitle>
+      {{ t(messageSuccess || messageError) }}
+    </span>
+
+  </ng-template>
+
+</ng-container>

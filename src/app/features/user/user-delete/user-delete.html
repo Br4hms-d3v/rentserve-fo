@@ -2,37 +2,31 @@
   class="delete-user-container"
   [ngClass]="isDarkMode ? 'dark-mode' : 'light-mode'"
 >
-
   <header class="delete-header">
-
     <div class="header-icon">
       <tui-icon icon="@tui.shield-alert"></tui-icon>
     </div>
 
-    <h1>{{ title }}</h1>
+    <h1>{{ 'user-delete.title' | transloco }}</h1>
 
     <p class="delete-description">
-      Vous êtes sur le point de supprimer définitivement votre compte.
-      Cette action est irréversible et entraînera la suppression
-      de toutes les données associées à votre profil.
+      {{ 'user-delete.description' | transloco }}
     </p>
-
   </header>
 
   <!-- Avertissement -->
   <div class="warning-info">
-
     <tui-icon icon="@tui.alert-triangle"></tui-icon>
 
     <div>
-      <strong>Attention : suppression définitive</strong>
+      <strong>
+        {{ 'user-delete.warningTitle' | transloco }}
+      </strong>
 
       <p>
-        Une fois votre compte supprimé, vous ne pourrez plus accéder
-        à vos informations ni récupérer vos données.
+        {{ 'user-delete.warningDescription' | transloco }}
       </p>
     </div>
-
   </div>
 
   <div class="delete-divider"></div>
@@ -41,13 +35,14 @@
     [formGroup]="deleteUserForm"
     class="userDelete-form"
   >
-
     <!-- Email -->
     <tui-textfield
       class="form-field"
       iconStart="@tui.at-sign"
     >
-      <label tuiLabel>Adresse e-mail</label>
+      <label tuiLabel>
+        {{ 'user-delete.email' | transloco }}
+      </label>
 
       <input
         tuiInput
@@ -62,12 +57,13 @@
       class="form-field"
       iconStart="@tui.lock"
     >
-      <label tuiLabel>Mot de passe</label>
+      <label tuiLabel>
+        {{ 'user-delete.password' | transloco }}
+      </label>
 
       <input
         tuiInput
-        #passwordInput
-        [type]="passwordInput.type"
+        [type]="showPassword ? 'text' : 'password'"
         autocomplete="current-password"
         formControlName="password"
       />
@@ -78,17 +74,15 @@
         appearance="flat"
         size="m"
         class="password-toggle"
-        aria-label="Afficher ou masquer le mot de passe"
-        (click)="passwordInput.type =
-          passwordInput.type === 'password' ? 'text' : 'password'"
+        [attr.aria-label]="showPassword
+      ? 'Masquer le mot de passe'
+      : 'Afficher le mot de passe'"
+        (click)="showPassword = !showPassword"
       >
         <tui-icon
-          [icon]="passwordInput.type === 'password'
-            ? '@tui.eye'
-            : '@tui.eye-off'"
+          [icon]="showPassword ? '@tui.eye-off' : '@tui.eye'"
         ></tui-icon>
       </button>
-
     </tui-textfield>
 
     <!-- Suppression -->
@@ -97,47 +91,41 @@
       type="button"
       appearance="primary"
       class="btn-delete"
-      [disabled]="deleteUserForm.invalid"
+      [disabled]="deleteUserForm.invalid || isLoading()"
       (click)="openDialog = true"
     >
       <tui-icon icon="@tui.trash-2"></tui-icon>
-      Supprimer mon compte
+      {{ 'user-delete.deleteButton' | transloco }}
     </button>
-
   </form>
-
 </div>
 
-
 <!-- DIALOG DE CONFIRMATION -->
-
 <ng-template
   let-observer
   [tuiDialogOptions]="{
-    label: 'Confirmer la suppression',
+    label: 'user-delete.dialog.title' | transloco,
     size: 'm'
   }"
   [(tuiDialog)]="openDialog"
 >
-
   <div
     class="dialog-suppression"
     [ngClass]="isDarkMode ? 'dark-mode' : 'light-mode'"
   >
-
     <div class="dialog-icon">
       <tui-icon icon="@tui.alert-triangle"></tui-icon>
     </div>
 
-    <h2>Êtes-vous sûr de vouloir supprimer votre compte ?</h2>
+    <h2>
+      {{ 'user-delete.dialog.question' | transloco }}
+    </h2>
 
     <p>
-      Cette opération est définitive. Toutes les données associées
-      à votre compte seront supprimées.
+      {{ 'user-delete.dialog.description' | transloco }}
     </p>
 
     <footer class="dialog-footer">
-
       <button
         appearance="secondary"
         tuiButton
@@ -145,39 +133,35 @@
         type="button"
         (click)="observer.complete()"
       >
-        Annuler
+        {{ 'user-delete.dialog.cancel' | transloco }}
       </button>
 
       <button
         tuiButton
         class="btn-delete"
         type="button"
+        [disabled]="isLoading()"
         (click)="onDeleteAccount(); observer.complete()"
       >
-        Confirmer la suppression
+        {{ 'user-delete.dialog.confirm' | transloco }}
       </button>
-
     </footer>
-
   </div>
-
 </ng-template>
 
-
 <!-- NOTIFICATIONS -->
-
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Succès' : 'Erreur',
+    label: (isSuccess()
+      ? 'user-delete.notification.success'
+      : 'user-delete.notification.error') | transloco,
     autoClose: 5000,
     closable: true,
     appearance: isSuccess() ? 'positive' : 'negative'
   }"
   [(tuiNotification)]="show"
 >
-
   <span tuiSubtitle>
     {{ messageSuccess || messageError }}
   </span>
-
 </ng-template>

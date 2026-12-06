@@ -1,136 +1,197 @@
-
 <div
   class="material-page"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
 >
-  <!-- En-tête et navigation -->
+
+  <!-- Header and breadcrumbs -->
   <header class="page-header">
+
     <tui-breadcrumbs>
+
       @for (link of links; track link.routerLink) {
-        <a *tuiItem tuiLink [routerLink]="link.routerLink">
-          {{ link.caption }}
+
+        <a
+          *tuiItem
+          tuiLink
+          [routerLink]="link.routerLink"
+        >
+          {{ link.key | transloco }}
         </a>
+
       }
+
     </tui-breadcrumbs>
 
     <div class="page-heading">
+
       <div class="heading-content">
-        <h1 class="page-title">{{ title }}</h1>
+
+        <h1 class="page-title">
+          {{ 'materialCreate.title' | transloco }}
+        </h1>
+
         <p class="page-description">
-          Ajoutez un nouveau matériel à votre inventaire
-          en renseignant les informations ci-dessous.
+          {{ 'materialCreate.description' | transloco }}
         </p>
+
       </div>
+
     </div>
+
   </header>
 
-  <!-- Formulaire -->
+  <!-- Main form -->
   <main class="page-content">
+
     <form
       [formGroup]="newMaterialForm"
       (ngSubmit)="onSubmitNewMaterial()"
       class="material-form"
     >
+
       <section class="form-card">
 
+        <!-- Card header -->
         <div class="card-header">
+
           <div class="card-icon">
-            <tui-icon icon="@tui.package" />
+            <tui-icon icon="@tui.package"></tui-icon>
           </div>
 
           <div>
-            <h2>Informations du matériel</h2>
-            <p>Les champs marqués d'un astérisque sont obligatoires.</p>
+
+            <h2>
+              {{ 'materialCreate.form.title' | transloco }}
+            </h2>
+
+            <p>
+              {{ 'materialCreate.form.requiredInfo' | transloco }}
+            </p>
+
           </div>
+
         </div>
 
+        <!-- Card body -->
         <div class="card-body">
 
-          <!-- Catégorie -->
+          <!-- Category -->
           <div class="form-field">
+
             <label tuiLabel for="category">
-              Catégorie <span class="required">*</span>
+
+              {{ 'materialCreate.fields.category' | transloco }}
+
+              <span class="required">*</span>
+
             </label>
 
             <tui-textfield tuiTextfieldSize="l">
+
               <input
                 #input
                 id="category"
                 tuiInput
                 formControlName="category"
-                placeholder="Sélectionner une catégorie"
+                [placeholder]="'materialCreate.placeholders.category' | transloco"
                 autocomplete="off"
               />
 
               @if (categoriesList | tuiFilterByInput; as filtered) {
+
                 @if (input.value) {
+
                   <tui-data-list-wrapper
                     *tuiDropdown
                     [items]="filtered"
                     [emptyContent]="emptyCategory"
                   />
+
                 }
+
               }
 
               <ng-template #emptyCategory>
+
                 <div class="empty-list">
-                  Aucune catégorie trouvée.
+                  {{ 'materialCreate.emptyCategory' | transloco }}
                 </div>
+
               </ng-template>
+
             </tui-textfield>
 
             @if (
               newMaterialForm.controls.category.touched &&
               newMaterialForm.controls.category.invalid
               ) {
+
               <span class="field-error">
-                Veuillez sélectionner une catégorie.
+                {{ 'materialCreate.validation.category' | transloco }}
               </span>
+
             }
+
           </div>
 
-          <!-- Nom du matériel -->
+          <!-- Material name -->
           <div class="form-field">
+
             <label tuiLabel for="nameMaterial">
-              Nom du matériel <span class="required">*</span>
+
+              {{ 'materialCreate.fields.name' | transloco }}
+
+              <span class="required">*</span>
+
             </label>
 
             <tui-textfield tuiTextfieldSize="l">
+
               <input
                 id="nameMaterial"
                 tuiInput
                 type="text"
                 formControlName="nameMaterial"
-                placeholder="Ex. : Ordinateur portable"
+                [placeholder]="'materialCreate.placeholders.name' | transloco"
               />
+
             </tui-textfield>
 
             @if (
               newMaterialForm.controls.nameMaterial.touched &&
               newMaterialForm.controls.nameMaterial.invalid
               ) {
+
               <span class="field-error">
-                Veuillez renseigner le nom du matériel.
+                {{ 'materialCreate.validation.name' | transloco }}
               </span>
+
             }
+
           </div>
 
-          <!-- Disponibilité -->
+          <!-- Availability -->
           <div class="visibility-section">
+
             <div class="visibility-content">
+
               <div class="visibility-icon">
-                <tui-icon icon="@tui.globe" />
+                <tui-icon icon="@tui.globe"></tui-icon>
               </div>
 
               <div class="visibility-text">
+
                 <label for="isAvailable">
-                  Rendre ce matériel public
+                  {{ 'materialCreate.fields.available' | transloco }}
                 </label>
+
                 <p>
-                  Autoriser les utilisateurs à consulter ce matériel.
+                  {{ 'materialCreate.fields.availableDescription' | transloco }}
                 </p>
+
               </div>
+
             </div>
 
             <input
@@ -139,24 +200,22 @@
               type="checkbox"
               formControlName="isAvailable"
             />
+
           </div>
 
         </div>
 
-        <!-- Actions -->
+        <!-- Card footer -->
         <div class="card-footer">
+
           <button
             tuiButton
             type="button"
             appearance="secondary"
             size="l"
-            (click)="newMaterialForm.reset({
-              category: '',
-              nameMaterial: '',
-              isAvailable: false
-            })"
+            (click)="resetForm()"
           >
-            Réinitialiser
+            {{ 'materialCreate.actions.reset' | transloco }}
           </button>
 
           <button
@@ -166,27 +225,36 @@
             size="l"
             [disabled]="newMaterialForm.invalid"
           >
-            <tui-icon icon="@tui.save" />
-            Enregistrer le matériel
+            <tui-icon icon="@tui.save"></tui-icon>
+
+            {{ 'materialCreate.actions.save' | transloco }}
           </button>
+
         </div>
 
       </section>
+
     </form>
+
   </main>
+
 </div>
 
 <!-- Notification -->
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Opération réussie' : 'Une erreur est survenue',
+    label: isSuccess()
+      ? ('materialCreate.notifications.successTitle' | transloco)
+      : ('materialCreate.notifications.errorTitle' | transloco),
     autoClose: 5000,
     closable: true,
     appearance: isSuccess() ? 'positive' : 'negative'
   }"
   [(tuiNotification)]="show"
 >
+
   <div class="notification-content">
+
     <span tuiSubtitle>
       {{ messageSuccess || messageError }}
     </span>
@@ -198,7 +266,9 @@
       size="s"
       (click)="show.set(false)"
     >
-      Fermer
+      {{ 'materialCreate.actions.close' | transloco }}
     </button>
+
   </div>
+
 </ng-template>

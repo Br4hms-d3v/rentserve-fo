@@ -1,4 +1,3 @@
-
 <div
   class="userMaterialReview"
   [class.dark-mode]="isDarkMode()"
@@ -6,14 +5,13 @@
 >
   <div class="review-header">
     <div class="review-header__icon">
-      <tui-icon icon="@tui.message-square-text" />
+      <tui-icon icon="@tui.message-square-text"></tui-icon>
     </div>
 
     <div class="review-header__content">
-      <h2>Modifier votre avis</h2>
-      <p>
-        Partagez votre expérience et ajustez votre note.
-      </p>
+      <h2>{{ 'reviewEdit.title' | transloco }}</h2>
+
+      <p>{{ 'reviewEdit.subtitle' | transloco }}</p>
     </div>
   </div>
 
@@ -26,7 +24,7 @@
 
       <div class="form-field">
         <label tuiLabel class="field-label" for="review-comment">
-          Votre commentaire
+          {{ 'reviewEdit.comment.label' | transloco }}
           <span class="required-indicator">*</span>
         </label>
 
@@ -35,7 +33,7 @@
             id="review-comment"
             tuiTextarea
             formControlName="comment"
-            placeholder="Décrivez votre expérience..."
+            [placeholder]="'reviewEdit.comment.placeholder' | transloco"
             [limit]="100"
             [max]="6"
             [min]="3"
@@ -47,24 +45,24 @@
           editReviewUserMaterialForm.controls.comment.invalid
           ) {
           <p class="field-error">
-            Veuillez saisir un commentaire.
+            {{ 'reviewEdit.comment.required' | transloco }}
           </p>
         }
 
         <span class="field-hint">
-          Votre commentaire doit être clair et constructif.
+          {{ 'reviewEdit.comment.hint' | transloco }}
         </span>
       </div>
 
       <div class="rating-section">
         <div class="rating-section__content">
           <label class="field-label">
-            Votre évaluation
+            {{ 'reviewEdit.rating.label' | transloco }}
             <span class="required-indicator">*</span>
           </label>
 
           <p class="rating-description">
-            Sélectionnez une note de 1 à 5 étoiles.
+            {{ 'reviewEdit.rating.description' | transloco }}
           </p>
         </div>
 
@@ -80,7 +78,7 @@
           editReviewUserMaterialForm.controls.rating.invalid
           ) {
           <p class="field-error">
-            Veuillez sélectionner une note.
+            {{ 'reviewEdit.rating.required' | transloco }}
           </p>
         }
       </div>
@@ -89,7 +87,7 @@
 
     <div class="review-footer">
       <span class="required-hint">
-        * Champs obligatoires
+        {{ 'reviewEdit.requiredHint' | transloco }}
       </span>
 
       <button
@@ -101,7 +99,11 @@
         iconStart="@tui.save"
         [disabled]="isSaving() || editReviewUserMaterialForm.invalid"
       >
-        {{ isSaving() ? 'Enregistrement...' : 'Enregistrer les modifications' }}
+        {{
+          isSaving()
+            ? ('reviewEdit.saving' | transloco)
+            : ('reviewEdit.save' | transloco)
+        }}
       </button>
     </div>
   </form>
@@ -109,7 +111,11 @@
 
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Modification réussie' : 'Une erreur est survenue',
+    label: (
+      isSuccess()
+        ? 'reviewEdit.notification.successTitle'
+        : 'reviewEdit.notification.errorTitle'
+    ) | transloco,
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -128,7 +134,7 @@
       size="s"
       (click)="show.set(false)"
     >
-      Fermer
+      {{ 'reviewEdit.notification.close' | transloco }}
     </button>
   </div>
 </ng-template>

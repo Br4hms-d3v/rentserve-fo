@@ -14,6 +14,7 @@ import { AuthService } from '../../../auth/service/auth-service';
 import { UserFavorService } from '../../../userFavor/service/user-favor-service';
 import { ThemeService } from '../../../../core/services/ThemeService';
 import { UserFavorModel } from '../../../userFavor/model/userFavor';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-user-favor-user',
@@ -28,6 +29,7 @@ import { UserFavorModel } from '../../../userFavor/model/userFavor';
     TuiTableTh,
     FormsModule,
     RouterLink,
+    TranslocoPipe,
   ],
   templateUrl: './user-favor-user.html',
   styleUrl: './user-favor-user.less',
@@ -37,6 +39,7 @@ export class UserFavorUser implements OnInit {
   private readonly _userFavorService = inject(UserFavorService);
   private readonly _themeService = inject(ThemeService);
   private readonly _cdr = inject(ChangeDetectorRef);
+  private readonly _translocoService = inject(TranslocoService);
 
   isDarkMode = false;
   protected userID!: number;
@@ -70,20 +73,18 @@ export class UserFavorUser implements OnInit {
     this._userFavorService.getUserFavorByUser(this.userID).subscribe({
       next: (userFavour) => {
         this.userFavorList = userFavour;
-
         this.total = userFavour.length;
         this.page = 0;
-
         this._cdr.detectChanges();
       },
 
       error: (err) => {
-        console.error(
-          'Erreur lors de la récupération des services :',
-          err.error?.message ?? err.message,
-        );
-
-        this.messageError = 'Impossible de récupérer vos services.';
+        // console.error(
+        //   'Error retrieving services:',
+        //   err.error?.message ?? err.message,
+        // );
+        this.messageError = 'userFavorUser.fetchError';
+        this._cdr.markForCheck();
       },
     });
   }

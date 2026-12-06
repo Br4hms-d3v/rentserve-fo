@@ -17,8 +17,7 @@
     <div>
       <h1 class="titleEditFavor">{{ title }}</h1>
       <p class="page-description">
-        Modifiez les informations et les paramètres
-        de visibilité de votre service.
+        {{ 'favorEdit.description' | transloco }}
       </p>
     </div>
   </header>
@@ -38,8 +37,8 @@
           </div>
 
           <div>
-            <h2>Informations du service</h2>
-            <p>Renseignez les informations de votre service.</p>
+            <h2>{{ 'favorEdit.information.title' | transloco }}</h2>
+            <p>{{ 'favorEdit.information.subtitle' | transloco }}</p>
           </div>
         </div>
 
@@ -47,16 +46,15 @@
 
           <!-- Category -->
           <div class="form-field">
-            <tui-textfield
-              tuiTextfieldSize="l"
-              class="inputMatField"
-            >
-              <label tuiLabel>Catégorie</label>
+            <tui-textfield tuiTextfieldSize="l" class="inputMatField">
+              <label tuiLabel>
+                {{ 'favorEdit.fields.category' | transloco }}
+              </label>
 
               <input
                 #input
                 tuiInput
-                placeholder="Sélectionner une catégorie"
+                [placeholder]="'favorEdit.fields.categoryPlaceholder' | transloco"
                 formControlName="category"
                 autocomplete="off"
               />
@@ -73,7 +71,7 @@
 
               <ng-template #emptyCategory>
                 <div class="empty-list">
-                  <p>Aucune catégorie trouvée.</p>
+                  <p>{{ 'favorEdit.fields.noCategory' | transloco }}</p>
                 </div>
               </ng-template>
             </tui-textfield>
@@ -82,12 +80,14 @@
           <!-- Service name -->
           <div class="form-field">
             <tui-textfield tuiTextfieldSize="l">
-              <label tuiLabel>Nom du service</label>
+              <label tuiLabel>
+                {{ 'favorEdit.fields.serviceName' | transloco }}
+              </label>
 
               <input
                 tuiInput
                 type="text"
-                placeholder="Ex. : Développement web"
+                [placeholder]="'favorEdit.fields.serviceNamePlaceholder' | transloco"
                 formControlName="nameFavor"
               />
             </tui-textfield>
@@ -98,10 +98,9 @@
         <!-- Visibility -->
         <div class="visibility-section">
           <div class="visibility-info">
-            <h3>Visibilité du service</h3>
+            <h3>{{ 'favorEdit.visibility.title' | transloco }}</h3>
             <p>
-              Activez cette option pour rendre votre service
-              accessible aux autres utilisateurs.
+              {{ 'favorEdit.visibility.description' | transloco }}
             </p>
           </div>
 
@@ -109,7 +108,7 @@
             tuiSwitch
             type="checkbox"
             formControlName="isAvailable"
-            aria-label="Rendre le service public"
+            [attr.aria-label]="'favorEdit.visibility.ariaLabel' | transloco"
           />
         </div>
 
@@ -122,7 +121,7 @@
             size="l"
             [routerLink]="['/favor/all-favour']"
           >
-            Annuler
+            {{ 'common.cancel' | transloco }}
           </button>
 
           <button
@@ -133,7 +132,7 @@
             [disabled]="editFavorForm.invalid"
           >
             <tui-icon icon="@tui.save"></tui-icon>
-            Enregistrer les modifications
+            {{ 'favorEdit.actions.save' | transloco }}
           </button>
         </div>
 
@@ -145,7 +144,7 @@
 <!-- Notifications -->
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Succès' : 'Erreur',
+    label: (isSuccess() ? 'common.success' : 'common.error') | transloco,
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
@@ -162,6 +161,6 @@
     appearance="secondary"
     (click)="show.set(false)"
   >
-    Fermer
+    {{ 'common.close' | transloco }}
   </button>
 </ng-template>

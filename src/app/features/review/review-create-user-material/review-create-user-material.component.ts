@@ -20,6 +20,7 @@ import { TuiRating, TuiTextarea } from '@taiga-ui/kit';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { POLYMORPHEUS_CONTEXT } from '@taiga-ui/polymorpheus';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { TranslocoDirective, TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-review-create-user-marterial',
@@ -32,6 +33,8 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
     TuiLabel,
     TuiNotificationTemplate,
     TuiIcon,
+    TranslocoPipe,
+    TranslocoDirective,
   ],
   templateUrl: './review-create-user-material.component.html',
   styleUrl: './review-create-user-material.component.less',
@@ -43,6 +46,7 @@ export class ReviewCreateUserMaterial implements OnInit {
   private readonly reviewService = inject(ReviewService); // Call the service to display comments
   private _themeService = inject(ThemeService); // Call the service to change color theme
   private readonly destroyRef = inject(DestroyRef);
+  private readonly translocoService = inject(TranslocoService);
 
   protected userMaterialId: number = this.context.data.userMaterialId;
   isDarkMode = false; // Change theme from light to dark
@@ -86,7 +90,9 @@ export class ReviewCreateUserMaterial implements OnInit {
 
       this.isSuccess.set(false);
       this.show.set(false);
-      this.messageError = 'Veuillez compléter le formulaire et attribuer une note.';
+      this.messageError = this.translocoService.translate(
+        'reviewCreateUserMaterial.notification.validationError',
+      );
       this.messageSuccess = '';
       this.show.set(true);
       return;
@@ -100,7 +106,9 @@ export class ReviewCreateUserMaterial implements OnInit {
       .subscribe({
         next: () => {
           this.isSubmitting = false;
-          this.messageSuccess = 'Votre avis a été enregistré avec succès.';
+          this.messageSuccess = this.translocoService.translate(
+            'reviewCreateUserMaterial.notification.success',
+          );
           this.messageError = '';
           this.isSuccess.set(true);
           // Closes the window and triggers the parent refresh.
@@ -110,8 +118,9 @@ export class ReviewCreateUserMaterial implements OnInit {
         error: () => {
           this.isSubmitting = false;
           this.messageSuccess = '';
-          this.messageError =
-            'Une erreur est survenue lors de l’enregistrement de votre avis. Veuillez réessayer.';
+          this.messageError = this.translocoService.translate(
+            'reviewCreateUserMaterial.notification.error',
+          );
           this.isSuccess.set(false);
           this.show.set(true);
         },

@@ -1,8 +1,8 @@
-
 <div
   class="dashboard"
   [class.dark-mode]="isDarkMode()"
   [class.light-mode]="!isDarkMode()"
+  *transloco="let t"
 >
   <!-- Fil d'Ariane -->
   <tui-breadcrumbs>
@@ -12,17 +12,17 @@
         tuiLink
         [routerLink]="link.routerLink"
       >
-        {{ link.caption }}
+        {{ t(link.caption) }}
       </a>
     }
   </tui-breadcrumbs>
 
   <!-- En-tête -->
   <header class="page-header">
-    <h1>Liste des services</h1>
+    <h1>{{ t('favorList.header.title') }}</h1>
 
     <p class="page-description">
-      Consultez et gérez les services disponibles.
+      {{ t('favorList.header.description') }}
     </p>
   </header>
 
@@ -32,15 +32,17 @@
       class="inputSearch"
       iconStart="@tui.search"
     >
-      <label tuiLabel>Rechercher un service</label>
+      <label tuiLabel>
+        {{ t('favorList.search.label') }}
+      </label>
 
       <input
         tuiInput
         type="search"
-        placeholder="Ex. : Informatique, maintenance..."
+        [placeholder]="t('favorList.search.placeholder')"
         [value]="searchFavor"
         (input)="onSearch($event)"
-        aria-label="Rechercher un service"
+        [attr.aria-label]="t('favorList.search.label')"
       />
     </tui-textfield>
 
@@ -57,11 +59,11 @@
       (click)="onSort()"
       [attr.aria-label]="
         sortDescending
-          ? 'Trier par nom croissant'
-          : 'Trier par nom décroissant'
+          ? t('favorList.sort.ascending')
+          : t('favorList.sort.descending')
       "
     >
-      Trier par nom
+      {{ t('favorList.sort.label') }}
     </button>
 
     <button
@@ -72,7 +74,7 @@
       type="button"
       [routerLink]="['/favor', 'create', 'new-favor']"
     >
-      Créer un service
+      {{ t('favorList.actions.create') }}
     </button>
   </div>
 
@@ -86,14 +88,16 @@
   <!-- Aucun résultat -->
   @if (!messageError && searchedFavor.length === 0) {
     <div class="empty-state" role="status">
-      <h2>Aucun service trouvé</h2>
+      <h2>{{ t('favorList.empty.title') }}</h2>
 
       <p>
         @if (searchFavor) {
-          Aucun service ne correspond à votre recherche.
-            Essayez avec un autre terme ou créer un <a [routerLink]="['/favor', 'create', 'new-favor']">ici</a>.
+          {{ t('favorList.empty.search') }}
+          <a [routerLink]="['/favor', 'create', 'new-favor']">
+            {{ t('favorList.empty.here') }}
+          </a>.
         } @else {
-          Aucun service n'est disponible pour le moment.
+          {{ t('favorList.empty.available') }}
         }
       </p>
     </div>
@@ -105,7 +109,11 @@
       <div class="results-header">
         <span class="results-count">
           {{ searchedFavor.length }}
-          {{ searchedFavor.length > 1 ? 'services' : 'service' }}
+          {{
+            searchedFavor.length > 1
+              ? t('favorList.results.services')
+              : t('favorList.results.service')
+          }}
         </span>
       </div>
 
@@ -129,8 +137,8 @@
                   appearance="flat"
                   type="button"
                   iconStart="@tui.ellipsis"
-                  title="Actions du service"
-                  aria-label="Ouvrir les actions du service"
+                  [title]="t('favorList.actions.serviceActions')"
+                  [attr.aria-label]="t('favorList.actions.openActions')"
                   [tuiDropdown]="sousMenuFavor"
                   [tuiDropdownOpen]="openDropdownFavorId === favor.id"
                   (click)="toggleDropdown(favor.id)"
@@ -145,7 +153,7 @@
                       type="button"
                       (click)="close(); openDetailPopout(favor.id)"
                     >
-                      Consulter les détails
+                      {{ t('favorList.actions.details') }}
                     </button>
 
                     <button
@@ -154,7 +162,7 @@
                       [routerLink]="['/favor', favor.id, 'edit']"
                       (click)="close()"
                     >
-                      Modifier
+                      {{ t('favorList.actions.edit') }}
                     </button>
 
                     <button
@@ -167,7 +175,7 @@
                       ]"
                       (click)="close()"
                     >
-                      Supprimer
+                      {{ t('favorList.actions.delete') }}
                     </button>
                   </tui-data-list>
                 </ng-template>
@@ -185,9 +193,13 @@
                   'list',
                   favor.nameFavor
                 ]"
-                [attr.aria-label]="'Voir les éléments du service : ' + favor.nameFavor"
+                [attr.aria-label]="
+                  t('favorList.actions.viewElements', {
+                    name: favor.nameFavor
+                  })
+                "
               >
-                Voir
+                {{ t('favorList.actions.view') }}
               </button>
             </div>
           </article>
@@ -202,7 +214,7 @@
       <tui-pagination
         [length]="length"
         [(index)]="index"
-        aria-label="Pagination des services"
+        [attr.aria-label]="t('favorList.pagination.label')"
       ></tui-pagination>
     </div>
   }

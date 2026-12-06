@@ -2,6 +2,7 @@
   class="category-delete"
   [class.dark-mode]="isDarkMode"
   [class.light-mode]="!isDarkMode"
+  *transloco="let t; prefix: 'categoryDelete'"
 >
   <div class="category-delete__header">
     <div class="category-delete__icon" aria-hidden="true">
@@ -10,12 +11,12 @@
 
     <div>
       <h2 class="category-delete__title">
-        Confirmer la suppression
+        {{ t('title') }}
       </h2>
 
       <p class="category-delete__message">
-        {{ message }}
-        Cette action est irréversible.
+        {{ translatedMessage }}
+        {{ t('irreversible') }}
       </p>
     </div>
   </div>
@@ -28,7 +29,7 @@
       class="category-delete__cancel"
       (click)="cancelled.emit()"
     >
-      Annuler
+      {{ t('cancel') }}
     </button>
 
     <button
@@ -38,21 +39,26 @@
       class="category-delete__confirm"
       (click)="onConfirm()"
     >
-      Supprimer
+      {{ t('delete') }}
     </button>
   </div>
 </div>
 
 <ng-template
   [tuiNotificationOptions]="{
-    label: isSuccess() ? 'Suppression réussie' : 'Échec de la suppression',
+    label: isSuccess()
+      ? ('categoryDelete.notification.success' | transloco)
+      : ('categoryDelete.notification.error' | transloco),
     autoClose: 0,
     closable: false,
     appearance: isSuccess() ? 'positive' : 'negative'
   }"
   [(tuiNotification)]="show"
 >
-  <div class="category-delete__notification">
+  <div
+    class="category-delete__notification"
+    *transloco="let t; prefix: 'categoryDelete'"
+  >
     <span tuiSubtitle>
       {{ messageSuccess || messageError }}
     </span>
@@ -64,7 +70,7 @@
       size="s"
       (click)="show.set(false)"
     >
-      Fermer
+      {{ t('close') }}
     </button>
   </div>
 </ng-template>

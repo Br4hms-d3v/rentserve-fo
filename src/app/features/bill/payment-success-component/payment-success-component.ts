@@ -4,10 +4,11 @@ import { BillService } from '../service/bill-service';
 import { TuiButton, TuiIcon } from '@taiga-ui/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { ThemeService } from '../../../core/services/ThemeService';
+import { TranslocoDirective } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-payment-success-component',
-  imports: [TuiButton, TuiIcon],
+  imports: [TuiButton, TuiIcon, TranslocoDirective],
   templateUrl: './payment-success-component.html',
   styleUrl: './payment-success-component.less',
 })
