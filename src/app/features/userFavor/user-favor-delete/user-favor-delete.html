@@ -1,112 +1,114 @@
-
 <div
   class="delete-user-favor"
   [class.dark-mode]="isDarkMode()"
   [class.light-mode]="!isDarkMode()"
 >
-  <div class="delete-card">
+  <ng-container *transloco="let t">
 
-    <!-- Header -->
-    <div class="delete-header">
+    <div class="delete-card">
 
-      <div class="delete-icon">
-        <tui-icon icon="@tui.trash-2"></tui-icon>
+      <!-- HEADER -->
+      <div class="delete-header">
+        <div class="delete-icon">
+          <tui-icon icon="@tui.trash-2"></tui-icon>
+        </div>
+
+        <h1>
+          {{ t('userFavorDelete.header.title') }}
+        </h1>
+
+        <p class="subtitle">
+          {{ t('userFavorDelete.header.subtitle') }}
+        </p>
       </div>
 
-      <h1>Supprimer votre service</h1>
+      <!-- INFORMATION -->
+      <div class="warning-section">
 
-      <p class="subtitle">
-        Vous êtes sur le point de supprimer définitivement votre service.
+        <div class="warning-title">
+          <tui-icon icon="@tui.info"></tui-icon>
+
+          <h2>
+            {{ t('userFavorDelete.warning.title') }}
+          </h2>
+        </div>
+
+        <p>
+          {{ t('userFavorDelete.warning.paragraph1') }}
+        </p>
+
+        <p>
+          {{ t('userFavorDelete.warning.paragraph2') }}
+        </p>
+      </div>
+
+      <!-- CONFIRMATION -->
+      <div class="confirmation-message">
+
+        <tui-icon icon="@tui.shield-check"></tui-icon>
+        <span>
+          {{ t('userFavorDelete.confirmation.message') }}
+        </span>
+
+      </div>
+
+      <!-- ACTIONS -->
+      <div class="buttons">
+
+        <button
+          tuiButton
+          appearance="outline"
+          type="button"
+          class="btn-back"
+          (click)="goBack()"
+        >
+
+          <tui-icon icon="@tui.arrow-left"></tui-icon>
+
+          {{ t('userFavorDelete.actions.back') }}
+
+        </button>
+
+        <button
+          tuiButton
+          appearance="primary"
+          type="button"
+          class="btn-delete"
+          [disabled]="isDeleting()"
+          (click)="onDelete()"
+        >
+
+          <tui-icon icon="@tui.trash-2"></tui-icon>
+          {{
+            isDeleting()
+              ? t('userFavorDelete.actions.deleting')
+              : t('userFavorDelete.actions.delete')
+          }}
+        </button>
+      </div>
+
+      <!-- FOOTER -->
+      <p class="footer-message">
+        {{ t('userFavorDelete.footer.message') }}
       </p>
 
     </div>
 
-    <!-- Information -->
-    <div class="warning-section">
+    <!-- NOTIFICATION -->
+    <ng-template
+      [tuiNotificationOptions]="{
+        label: t('userFavorDelete.notification.title'),
+        autoClose: 5000,
+        closable: true,
+        appearance: isSuccess() ? 'positive' : 'negative'
+      }"
+      [(tuiNotification)]="show"
+    >
 
-      <div class="warning-title">
-        <tui-icon icon="@tui.info"></tui-icon>
-        <h2>Avant de continuer</h2>
-      </div>
-
-      <p>
-        Avant de supprimer votre service, veuillez vous assurer
-        que le prestataire a bien été rémunéré ou que la prestation
-        n'a pas encore commencé.
-      </p>
-
-      <p>
-        Une fois la suppression confirmée, votre service sera
-        définitivement retiré de votre espace RentServe.
-        Il ne sera alors plus visible ni accessible sur la plateforme.
-      </p>
-
-    </div>
-
-    <!-- Confirmation -->
-    <div class="confirmation-message">
-
-      <tui-icon icon="@tui.shield-check"></tui-icon>
-
-      <span>
-        Cette opération est irréversible. Veuillez vérifier
-        votre décision avant de continuer.
+      <span tuiSubtitle>
+        {{ messageSuccess || messageError }}
       </span>
+    </ng-template>
 
-    </div>
-
-    <!-- Actions -->
-    <div class="buttons">
-
-      <button
-        tuiButton
-        appearance="outline"
-        type="button"
-        class="btn-back"
-        (click)="goBack()"
-      >
-        <tui-icon icon="@tui.arrow-left"></tui-icon>
-        Retour
-      </button>
-
-      <button
-        tuiButton
-        appearance="primary"
-        type="button"
-        class="btn-delete"
-        [disabled]="isDeleting()"
-        (click)="onDelete()"
-      >
-        <tui-icon icon="@tui.trash-2"></tui-icon>
-
-        {{
-          isDeleting()
-            ? 'Suppression en cours...'
-            : 'Supprimer définitivement'
-        }}
-      </button>
-
-    </div>
-
-    <!-- Footer -->
-    <p class="footer-message">
-      Merci de faire confiance à RentServe.
-    </p>
-
-  </div>
+  </ng-container>
 </div>
-
-<!-- Notification -->
-<ng-template
-  [tuiNotificationOptions]="{
-    label: 'Suppression du service',
-    autoClose: 5000,
-    closable: true,
-    appearance: isSuccess() ? 'positive' : 'negative'
-  }"
-  [(tuiNotification)]="show"
->
-  <span tuiSubtitle>
-    {{ messageSuccess || messageError }}
-  </span>
-</ng-template>

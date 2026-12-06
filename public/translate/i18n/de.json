@@ -1015,6 +1015,35 @@
       "emptyForm": "Leeres Formular."
     }
   },
+  "userFavorDelete": {
+    "header": {
+      "title": "Ihre Dienstleistung löschen",
+      "subtitle": "Sie sind dabei, Ihre Dienstleistung endgültig zu löschen."
+    },
+    "warning": {
+      "title": "Bevor Sie fortfahren",
+      "paragraph1": "Bevor Sie Ihre Dienstleistung löschen, vergewissern Sie sich bitte, dass der Dienstleister bezahlt wurde oder die Dienstleistung noch nicht begonnen hat.",
+      "paragraph2": "Nach Bestätigung der Löschung wird Ihre Dienstleistung endgültig aus Ihrem RentServe-Konto entfernt. Sie ist dann auf der Plattform weder sichtbar noch zugänglich."
+    },
+    "confirmation": {
+      "message": "Dieser Vorgang kann nicht rückgängig gemacht werden. Bitte überprüfen Sie Ihre Entscheidung, bevor Sie fortfahren."
+    },
+    "actions": {
+      "back": "Zurück",
+      "delete": "Endgültig löschen",
+      "deleting": "Wird gelöscht..."
+    },
+    "footer": {
+      "message": "Vielen Dank für Ihr Vertrauen in RentServe."
+    },
+    "notification": {
+      "title": "Dienstleistung löschen",
+      "success": "Ihre Dienstleistung wurde erfolgreich gelöscht.",
+      "error": "Beim Löschen Ihrer Dienstleistung ist ein Fehler aufgetreten.",
+      "invalidId": "Ungültige Dienstleistungs-ID.",
+      "httpError": "Löschen fehlgeschlagen (HTTP {{status}})."
+    }
+  },
   "rentalCreate": {
     "title": "Gerätevermietung",
     "subtitle": "Legen Sie die Mietdaten und Mietzeiten fest.",

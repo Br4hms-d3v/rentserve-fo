@@ -1015,6 +1015,35 @@
       "emptyForm": "Leeg formulier."
     }
   },
+  "userFavorDelete": {
+    "header": {
+      "title": "Je dienst verwijderen",
+      "subtitle": "Je staat op het punt je dienst definitief te verwijderen."
+    },
+    "warning": {
+      "title": "Voordat je verdergaat",
+      "paragraph1": "Controleer voordat je je dienst verwijdert of de dienstverlener betaald is of dat de dienst nog niet is begonnen.",
+      "paragraph2": "Zodra de verwijdering is bevestigd, wordt je dienst definitief uit je RentServe-account verwijderd. De dienst is daarna niet meer zichtbaar of toegankelijk op het platform."
+    },
+    "confirmation": {
+      "message": "Deze handeling is onomkeerbaar. Controleer je beslissing voordat je verdergaat."
+    },
+    "actions": {
+      "back": "Terug",
+      "delete": "Definitief verwijderen",
+      "deleting": "Bezig met verwijderen..."
+    },
+    "footer": {
+      "message": "Bedankt voor je vertrouwen in RentServe."
+    },
+    "notification": {
+      "title": "Dienst verwijderen",
+      "success": "Je dienst is succesvol verwijderd.",
+      "error": "Er is een fout opgetreden bij het verwijderen van je dienst.",
+      "invalidId": "Ongeldige dienst-ID.",
+      "httpError": "Verwijderen mislukt (HTTP {{status}})."
+    }
+  },
   "rentalCreate": {
     "title": "Materiaalverhuur",
     "subtitle": "Stel de begin- en einddatum en de tijdstippen van uw verhuur in.",

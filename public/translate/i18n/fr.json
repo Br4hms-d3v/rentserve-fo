@@ -1015,6 +1015,35 @@
       "emptyForm": "Formulaire vide."
     }
   },
+  "userFavorDelete": {
+    "header": {
+      "title": "Supprimer votre service",
+      "subtitle": "Vous êtes sur le point de supprimer définitivement votre service."
+    },
+    "warning": {
+      "title": "Avant de continuer",
+      "paragraph1": "Avant de supprimer votre service, veuillez vous assurer que le prestataire a bien été rémunéré ou que la prestation n'a pas encore commencé.",
+      "paragraph2": "Une fois la suppression confirmée, votre service sera définitivement retiré de votre espace RentServe. Il ne sera alors plus visible ni accessible sur la plateforme."
+    },
+    "confirmation": {
+      "message": "Cette opération est irréversible. Veuillez vérifier votre décision avant de continuer."
+    },
+    "actions": {
+      "back": "Retour",
+      "delete": "Supprimer définitivement",
+      "deleting": "Suppression en cours..."
+    },
+    "footer": {
+      "message": "Merci de faire confiance à RentServe."
+    },
+    "notification": {
+      "title": "Suppression du service",
+      "success": "Votre service a été supprimé avec succès.",
+      "error": "Une erreur est survenue lors de la suppression de votre service.",
+      "invalidId": "Identifiant du service invalide.",
+      "httpError": "Échec de la suppression (HTTP {{status}})."
+    }
+  },
   "rentalCreate": {
     "title": "Location du matériel",
     "subtitle": "Définissez les dates et les horaires de votre location.",

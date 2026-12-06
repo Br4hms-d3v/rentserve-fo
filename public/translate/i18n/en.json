@@ -1015,6 +1015,35 @@
       "emptyForm": "Empty form."
     }
   },
+  "userFavorDelete": {
+    "header": {
+      "title": "Delete your service",
+      "subtitle": "You are about to permanently delete your service."
+    },
+    "warning": {
+      "title": "Before proceeding",
+      "paragraph1": "Before deleting your service, please make sure that the provider has been paid or that the service has not yet started.",
+      "paragraph2": "Once the deletion is confirmed, your service will be permanently removed from your RentServe account. It will no longer be visible or accessible on the platform."
+    },
+    "confirmation": {
+      "message": "This action is irreversible. Please review your decision before proceeding."
+    },
+    "actions": {
+      "back": "Back",
+      "delete": "Delete permanently",
+      "deleting": "Deleting..."
+    },
+    "footer": {
+      "message": "Thank you for trusting RentServe."
+    },
+    "notification": {
+      "title": "Service deletion",
+      "success": "Your service has been successfully deleted.",
+      "error": "An error occurred while deleting your service.",
+      "invalidId": "Invalid service identifier.",
+      "httpError": "Deletion failed (HTTP {{status}})."
+    }
+  },
   "rentalCreate": {
     "title": "Equipment rental",
     "subtitle": "Set the dates and times of your rental.",
