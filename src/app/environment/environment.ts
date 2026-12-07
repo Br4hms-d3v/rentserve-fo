@@ -1,6 +1,9 @@
 export const environment = {
-  production: false, // Not production mode (only for dev environment)
-  apiBaseUrl: 'http://localhost:8080/', // Base URL of the backend API
+  // production: false, // Not production mode (only for dev environment)
+  // apiBaseUrl: 'http://localhost:8080/', // Base URL of the backend API
+
+  production: true, // It's on production mode
+  apiUrl: 'https://nom-de-ton-app.onrender.com',
   authEndPoint: 'api/auth/', // Path for authentication routes
   categoryEndPoint: 'api/category/', // Path for category routes
   materialEndPoint: 'api/material/', // Path for material routes
