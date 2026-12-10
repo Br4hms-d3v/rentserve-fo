@@ -1,3 +1,5 @@
+import { Role } from '../enum/role';
+
 export interface UserRoleForm {
-  role: string
+  role: Role
 }

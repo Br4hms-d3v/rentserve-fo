@@ -49,14 +49,13 @@ export class UserRole {
   protected messageError = '';
   protected messageSuccess = '';
 
-  protected readonly roles = [Role.MEMBER, Role.MODERATOR].map((role) => ({
-    value: role,
-    label: this.translocoService.translate(`userRole.roles.${role}`),
-  }));
+  protected readonly stringifyRole = (role: Role | null): string =>
+    role ? this.translocoService.translate(`userRole.roles.${role}`) : '';
+
+  protected readonly roles = [Role.MEMBER, Role.MODERATOR];
 
   protected editUserRoleForm = new FormGroup({
-    role: new FormControl('', {
-      nonNullable: true,
+    role: new FormControl<Role | null>(null, {
       validators: [Validators.required],
     }),
   });
@@ -71,16 +70,22 @@ export class UserRole {
     this.messageError = '';
     this.messageSuccess = '';
 
-    const formValue = this.editUserRoleForm.getRawValue();
+    const formValue: UserRoleForm = {
+      role: this.editUserRoleForm.getRawValue().role!,
+    };
 
-    this._userService.updateUserRole(this.user.id, formValue as UserRoleForm).subscribe({
+    // console.log('JSON envoyé :', formValue);
+
+    this._userService.updateUserRole(this.user.id, formValue).subscribe({
       next: () => {
         this.messageSuccess = this.translocoService.translate('userRole.messages.updateSuccess', {
           name: this.user.name,
         });
+
         this.messageError = '';
         this.isSuccess.set(true);
         this.show.set(true);
+
         setTimeout(() => {
           this.context.completeWith?.(true);
         }, 2000);
@@ -88,6 +93,7 @@ export class UserRole {
 
       error: () => {
         this.messageError = this.translocoService.translate('userRole.messages.updateError');
+
         this.messageSuccess = '';
         this.isSuccess.set(false);
         this.show.set(true);

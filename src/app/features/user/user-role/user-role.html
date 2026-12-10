@@ -46,6 +46,7 @@
       <tui-textfield
         tuiChevron
         class="user-role__select"
+        [stringify]="stringifyRole"
       >
         <input
           tuiSelect
@@ -60,7 +61,7 @@
         />
 
         <ng-template #roleTemplate let-item>
-          {{ item.label }}
+          {{ ('userRole.roles.' + item) | transloco }}
         </ng-template>
       </tui-textfield>
 
